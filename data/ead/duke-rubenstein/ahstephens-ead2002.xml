@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="urn:isbn:1-931666-22-9 http://www.loc.gov/ead/ead.xsd">
+  xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd">
   <eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="published"
     langencoding="iso639-2b" repositoryencoding="iso15511">
-    <eadid countrycode="US" mainagencycode="US-NcD"
-      url="https://library.duke.edu/rubenstein/findingaids/ahstephens/">ahstephens</eadid>
+    <eadid countrycode="US" mainagencycode="US-NcD" url="https://idn.duke.edu/ark:/87924/m1f30b"
+      >ahstephens</eadid>
     <filedesc>
       <titlestmt>
         <titleproper>Guide to the Alexander H. Stephens Papers, 1823-1954 (bulk 1823-1883)
@@ -19,10 +19,10 @@
           <addressline>411 Chapel Drive</addressline>
           <addressline>Duke University</addressline>
           <addressline>Durham 27708</addressline>
-          <addressline>special-collections@duke.edu</addressline>
-          <addressline>URL: <extptr xlink:href="http://library.duke.edu/rubenstein/"
-              xlink:show="new" xlink:title="http://library.duke.edu/rubenstein/" xlink:type="simple"
-            /></addressline>
+          <addressline>askRL@duke.edu</addressline>
+          <addressline>URL: <extptr xlink:href="https://library.duke.edu/rubenstein/"
+              xlink:show="new" xlink:title="https://library.duke.edu/rubenstein/"
+              xlink:type="simple"/></addressline>
         </address>
       </publicationstmt>
       <notestmt>
@@ -32,40 +32,41 @@
       </notestmt>
     </filedesc>
     <profiledesc>
-      <creation>This finding aid was produced using ArchivesSpace on <date>2019-08-21 12:18:42
-          -0400</date>.</creation>
-      <langusage>Description is in <language langcode="eng">English</language></langusage>
+      <creation>This finding aid was produced using ArchivesSpace on <date>2026-12-04 15:34:33
+          -0500</date>.</creation>
+      <langusage>English</langusage>
       <descrules>Describing Archives: A Content Standard</descrules>
     </profiledesc>
   </eadheader>
   <archdesc level="collection">
     <did>
-      <langmaterial>
-        <language langcode="eng">English</language>
-      </langmaterial>
       <repository>
         <corpname>David M. Rubenstein Rare Book &amp; Manuscript Library</corpname>
       </repository>
       <unittitle>Alexander H. Stephens papers</unittitle>
-      <origination label="creator">
+      <origination label="Creator">
         <persname source="ingest">Stephens, Alexander Hamilton, 1812-1883</persname>
       </origination>
       <unitid>RL.10096</unitid>
+
       <physdesc altrender="whole">
         <extent altrender="materialtype spaceoccupied">8 Linear Feet</extent>
       </physdesc>
-      <unitdate normal="1823/1954" type="inclusive">1823-1954 (bulk 1823-1883)</unitdate>
-      <physloc id="aspace_38e97c13005bd86e481006cee204cb70">For current information on the location
-        of these materials, please consult the Library's online catalog.</physloc>
-      <abstract id="aspace_849632dcb81574966843dcbe5b428838">Alexander H. Stephens (1812-1883) was a
-        Georgia lawyer, politician and Vice President of the Confederate States of
+      <unitdate datechar="creation" normal="1823/1954" type="inclusive">1823-1954 (bulk
+        1823-1883)</unitdate>
+      <abstract id="aspace_849632dcb81574966843dcbe5b428838" label="Abstract">Alexander H. Stephens
+        (1812-1883) was a Georgia lawyer, politician and Vice President of the Confederate States of
         America.</abstract>
-      <abstract id="aspace_c9c5c1283c14f11d61a94c6bb6711c7a">The collection includes a large amount
-        of correspondence as well as bills/receipts, financial papers, legal papers, political
-        papers, clippings and printed material. It ranges in date from 1823 to 1954, with the bulk
-        covering 1823-1883.</abstract>
-      <physdesc id="aspace_e2ff76387f73dc47cb7d74c81cc7c88f"><extent unit="items">approx. 3,000
-          Items</extent></physdesc>
+      <abstract id="aspace_c9c5c1283c14f11d61a94c6bb6711c7a" label="Abstract">The collection
+        includes a large amount of correspondence as well as bills/receipts, financial papers, legal
+        papers, political papers, clippings and printed material. It ranges in date from 1823 to
+        1954, with the bulk covering 1823-1883.</abstract>
+      <physdesc id="aspace_e2ff76387f73dc47cb7d74c81cc7c88f"
+        label="General Physical Description note"><extent unit="items">approx. 3,000
+        Items</extent></physdesc>
+      <langmaterial>
+        <language langcode="eng">English</language>
+      </langmaterial>
     </did>
     <accessrestrict id="aspace_b17e1c5ac0a881fd47f0d6e996a6eea0">
       <head>Access Restrictions</head>
@@ -266,13 +267,14 @@
       <c01 id="aspace_ref16_50m" level="series">
         <did>
           <unittitle>Correspondence</unittitle>
-          <unitdate normal="1823/1883" type="inclusive">1823-1883</unitdate>
-          <physdesc id="aspace_7bf44705133b80272d5cd0905c83c1c2"><extent>6 boxes</extent></physdesc>
+          <unitdate datechar="creation" normal="1823/1883" type="inclusive">1823-1883</unitdate>
+          <physdesc id="aspace_7bf44705133b80272d5cd0905c83c1c2"
+            label="General Physical Description note"><extent>6 boxes</extent></physdesc>
         </did>
         <c02 id="aspace_ref18_cc6" level="file">
           <did>
             <unittitle>Correspondence, 1823-1835</unittitle>
-            <container id="aspace_d0154375b8e5d129e7eaea1981d40722" label="Mixed Materials"
+            <container id="aspace_edc6d573a74f7edcfd0e60a354aff7f7" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3222rb2d"
               xlink:role="image-service" xlink:show="new"
@@ -399,7 +401,7 @@
         <c02 id="aspace_ref19_4g0" level="file">
           <did>
             <unittitle>Correspondence, 1836</unittitle>
-            <container id="aspace_d0aa62d0874e0231d87a5c09e516960f" label="Mixed Materials"
+            <container id="aspace_02cf6a8666b9ca2cbb432bc892df1c2f" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3ns0m30d"
               xlink:role="image-service" xlink:show="new"
@@ -514,7 +516,7 @@
         <c02 id="aspace_ref20_vxf" level="file">
           <did>
             <unittitle>Correspondence, 1837</unittitle>
-            <container id="aspace_9a247c24ccec51313be730601acc2b1b" label="Mixed Materials"
+            <container id="aspace_8ecb3de073646389caea058806e4b9d0" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3qb9vd2v"
               xlink:role="image-service" xlink:show="new"
@@ -623,7 +625,7 @@
         <c02 id="aspace_ref21_0s3" level="file">
           <did>
             <unittitle>Correspondence, 1838</unittitle>
-            <container id="aspace_54a0c29174950eef6e4ce0001c8f0e31" label="Mixed Materials"
+            <container id="aspace_c045a9ab989d4cf56feafa891b64bce6" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3vm43358"
               xlink:role="image-service" xlink:show="new"
@@ -735,7 +737,7 @@
         <c02 id="aspace_ref22_3xq" level="file">
           <did>
             <unittitle>Correspondence, 1839 Jan.-July</unittitle>
-            <container id="aspace_95cb4da30664f30cd0b67a9d19699d88" label="Mixed Materials"
+            <container id="aspace_28aa9ad5c0b8200dd06741ce84970776" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3tm7264j"
               xlink:role="image-service" xlink:show="new"
@@ -954,7 +956,7 @@
         <c02 id="aspace_ref23_njt" level="file">
           <did>
             <unittitle>Correspondence, 1839 Aug.-Dec.</unittitle>
-            <container id="aspace_6dbcc957241cbac2b5b7fcc83f00e81d" label="Mixed Materials"
+            <container id="aspace_5978cfbac14cdf1817588257136c7e52" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r37m04540"
               xlink:role="image-service" xlink:show="new"
@@ -1124,7 +1126,7 @@
         <c02 id="aspace_ref24_ytc" level="file">
           <did>
             <unittitle>Correspondence, 1840 Jan.-July</unittitle>
-            <container id="aspace_4d492794e5246412219ed2fbc118eed7" label="Mixed Materials"
+            <container id="aspace_e362a4a2cf388c4dbdbb9f2065cf3389" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r31v5bj8s"
               xlink:role="image-service" xlink:show="new"
@@ -1439,7 +1441,7 @@
         <c02 id="aspace_ref25_twv" level="file">
           <did>
             <unittitle>Correspondence, 1840 Aug.-Dec.</unittitle>
-            <container id="aspace_6f297a42231999e69c85fbbd16d548ce" label="Mixed Materials"
+            <container id="aspace_ba761ae2cbd4cb15981ec527f50cc0f5" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3c53f58j"
               xlink:role="image-service" xlink:show="new"
@@ -1576,7 +1578,7 @@
         <c02 id="aspace_ref26_8ts" level="file">
           <did>
             <unittitle>Correspondence, 1841 Jan.-April</unittitle>
-            <container id="aspace_d89e6a5d5f7f98059db3405cc9f0abeb" label="Mixed Materials"
+            <container id="aspace_933bb06f4035385fb9ea7689c93900f5" label="Mixed Materials"
               type="box">1</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3kp7tw7k"
               xlink:role="image-service" xlink:show="new"
@@ -1931,7 +1933,7 @@
         <c02 id="aspace_ref27_5hi" level="file">
           <did>
             <unittitle>Correspondence, 1841 May-Aug.</unittitle>
-            <container id="aspace_2acff8c24ff04f20f0dfb6b0c4c4395c" label="Mixed Materials"
+            <container id="aspace_fe29b7a75bef0b460ef0a2ce897ce278" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3v698h8x"
               xlink:role="image-service" xlink:show="new"
@@ -2173,7 +2175,7 @@
         <c02 id="aspace_ref28_pie" level="file">
           <did>
             <unittitle>Correspondence, 1841 Sept.-Dec.</unittitle>
-            <container id="aspace_8f51e85157cafc555e982efa85c69d4b" label="Mixed Materials"
+            <container id="aspace_c66a2d5c94c66994819bbb60af09b166" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3h12vd9m"
               xlink:role="image-service" xlink:show="new"
@@ -2440,7 +2442,7 @@
         <c02 id="aspace_ref29_jbm" level="file">
           <did>
             <unittitle>Correspondence, 1842 Jan.-Feb.</unittitle>
-            <container id="aspace_51347aab950236888bb5f141cf2bf649" label="Mixed Materials"
+            <container id="aspace_6cd64e9701586eb8734c4671ef08d0eb" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3bc3t37g"
               xlink:role="image-service" xlink:show="new"
@@ -2616,7 +2618,7 @@
         <c02 id="aspace_ref30_5pf" level="file">
           <did>
             <unittitle>Correspondence, 1842 Mar.-May</unittitle>
-            <container id="aspace_265e04e9a504d68635a634fb0e029570" label="Mixed Materials"
+            <container id="aspace_ec4e5b3db05ba2d823735f093865feab" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3736m94p"
               xlink:role="image-service" xlink:show="new"
@@ -2871,7 +2873,7 @@
         <c02 id="aspace_ref31_cl6" level="file">
           <did>
             <unittitle>Correspondence, 1842 June-July</unittitle>
-            <container id="aspace_5c74cc01a17e951d07caa720fdf7a019" label="Mixed Materials"
+            <container id="aspace_041c6415fbac4c568b8a7caf5ebcbac6" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r39w0967b"
               xlink:role="image-service" xlink:show="new"
@@ -3082,7 +3084,7 @@
         <c02 id="aspace_ref32_6js" level="file">
           <did>
             <unittitle>Correspondence, 1842 Aug.-Dec.</unittitle>
-            <container id="aspace_a0b6316b35b2e496e433ac4145e962a3" label="Mixed Materials"
+            <container id="aspace_94025b1ace86d13855c18c2fa21714f5" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r34x54p96"
               xlink:role="image-service" xlink:show="new"
@@ -3213,7 +3215,7 @@
         <c02 id="aspace_ref33_lke" level="file">
           <did>
             <unittitle>Correspondence, 1843 Jan.-Feb.</unittitle>
-            <container id="aspace_4258c3f0e282c2bda6f73f02391ed0b9" label="Mixed Materials"
+            <container id="aspace_fd59e66fc93c4b8d167b9819f804384f" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3cn6z72q"
               xlink:role="image-service" xlink:show="new"
@@ -3341,7 +3343,7 @@
         <c02 id="aspace_ref34_291" level="file">
           <did>
             <unittitle>Correspondence, 1843 Mar.-June</unittitle>
-            <container id="aspace_3747d969a3713d55d608a5703ec4355b" label="Mixed Materials"
+            <container id="aspace_46a7c43b2f5c39ac5472c3f72d5f102b" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3qn5zj8c"
               xlink:role="image-service" xlink:show="new"
@@ -3600,7 +3602,7 @@
         <c02 id="aspace_ref35_t8w" level="file">
           <did>
             <unittitle>Correspondence, 1843 July-Aug.</unittitle>
-            <container id="aspace_2092d5d3545aea69605701fbecba44ae" label="Mixed Materials"
+            <container id="aspace_b2bac65012cb44aedf75e5b68fcadc73" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3tq5rn7c"
               xlink:role="image-service" xlink:show="new"
@@ -3771,7 +3773,7 @@
         <c02 id="aspace_ref36_iuk" level="file">
           <did>
             <unittitle>Correspondence, 1843 Sept.-Dec.</unittitle>
-            <container id="aspace_47fa4622c6857d8953b7a4a18de245c2" label="Mixed Materials"
+            <container id="aspace_f27f11e423548a357eed31d736a68ae5" label="Mixed Materials"
               type="box">2</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r39p2wf19"
               xlink:role="image-service" xlink:show="new"
@@ -3990,7 +3992,7 @@
         <c02 id="aspace_ref37_u9l" level="file">
           <did>
             <unittitle>Correspondence, 1844-1845</unittitle>
-            <container id="aspace_199b2c95aa37bc88df107b068cfe7ecf" label="Mixed Materials"
+            <container id="aspace_7c72cad2dc0d03126c1bf04c65be5085" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r39g5gn13"
               xlink:role="image-service" xlink:show="new"
@@ -4171,7 +4173,7 @@
         <c02 id="aspace_ref38_6vd" level="file">
           <did>
             <unittitle>Correspondence, 1846-1847</unittitle>
-            <container id="aspace_a987fb386e556a693651cd5e65e9e602" label="Mixed Materials"
+            <container id="aspace_818e748f54ca03041808cfeaf001dd0d" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3xs5jp2j"
               xlink:role="image-service" xlink:show="new"
@@ -4346,7 +4348,7 @@
         <c02 id="aspace_ref39_4rt" level="file">
           <did>
             <unittitle>Correspondence, 1848</unittitle>
-            <container id="aspace_01e1e2bf6cec4b0e3bfabb2e96167c94" label="Mixed Materials"
+            <container id="aspace_d316cd184b4d8719652ae46be92d5255" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3794117t"
               xlink:role="image-service" xlink:show="new"
@@ -4500,7 +4502,7 @@
         <c02 id="aspace_ref40_gsy" level="file">
           <did>
             <unittitle>Correspondence, 1849</unittitle>
-            <container id="aspace_2fa7d84fef33f81d329ce4614827fd0b" label="Mixed Materials"
+            <container id="aspace_a506a7c41543f49f1c19868dbc93b37d" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3125qj11"
               xlink:role="image-service" xlink:show="new"
@@ -4684,7 +4686,7 @@
         <c02 id="aspace_ref41_fgp" level="file">
           <did>
             <unittitle>Correspondence, 1850-1851</unittitle>
-            <container id="aspace_e300a4efed21be016bcab1f894ee233b" label="Mixed Materials"
+            <container id="aspace_9a4d9676cbd669e0af0bf70fb2b9036e" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3ff3m85w"
               xlink:role="image-service" xlink:show="new"
@@ -4928,7 +4930,7 @@
         <c02 id="aspace_ref42_b4a" level="file">
           <did>
             <unittitle>Correspondence, 1852-1853</unittitle>
-            <container id="aspace_79828ec94edd967f4bb9338d234f453a" label="Mixed Materials"
+            <container id="aspace_4017df20e1435577b810fc2bdfa6b13f" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3cn6z793"
               xlink:role="image-service" xlink:show="new"
@@ -5079,7 +5081,7 @@
         <c02 id="aspace_ref43_oq8" level="file">
           <did>
             <unittitle>Correspondence, 1854-1856</unittitle>
-            <container id="aspace_fde1e2f44676f0a5e79e0c04c17e9c59" label="Mixed Materials"
+            <container id="aspace_ef45b9933373843dddff04ac2fdf8111" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3348gr18"
               xlink:role="image-service" xlink:show="new"
@@ -5170,7 +5172,7 @@
         <c02 id="aspace_ref44_crm" level="file">
           <did>
             <unittitle>Correspondence, 1857-1858</unittitle>
-            <container id="aspace_64d0c974186d927c8c49cf8dadba8578" label="Mixed Materials"
+            <container id="aspace_210c50d46c51321f98cd06f567ba0994" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3ws8hv45"
               xlink:role="image-service" xlink:show="new"
@@ -5324,7 +5326,7 @@
         <c02 id="aspace_ref45_76h" level="file">
           <did>
             <unittitle>Correspondence, 1859</unittitle>
-            <container id="aspace_6a7acb110f42f44e7268ee679412b38a" label="Mixed Materials"
+            <container id="aspace_6dad4fc140a76908b9b537e46a53e6df" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r38p5vj7z"
               xlink:role="image-service" xlink:show="new"
@@ -5514,7 +5516,7 @@
         <c02 id="aspace_ref46_f2u" level="file">
           <did>
             <unittitle>Correspondence, 1860 Jan.-Aug.</unittitle>
-            <container id="aspace_f4b8bca7c34418e6ff6e748643cd0dcd" label="Mixed Materials"
+            <container id="aspace_0cf45d4d9c0541e3306e0e398e36ec36" label="Mixed Materials"
               type="box">3</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r32r3p552"
               xlink:role="image-service" xlink:show="new"
@@ -5953,7 +5955,7 @@
         <c02 id="aspace_ref47_l1i" level="file">
           <did>
             <unittitle>Correspondence, 1860 Sept.-Dec.</unittitle>
-            <container id="aspace_665dd0168e3334ecfa1e05d2aad168b4" label="Mixed Materials"
+            <container id="aspace_b9494fe3354894622b2b601767c148f7" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3fn1114j"
               xlink:role="image-service" xlink:show="new"
@@ -6224,7 +6226,7 @@
         <c02 id="aspace_ref48_crh" level="file">
           <did>
             <unittitle>Correspondence, 1861</unittitle>
-            <container id="aspace_b59b56caf719592d9d64deb4c6a9d63c" label="Mixed Materials"
+            <container id="aspace_31034a3fbecb0d806f0499231cc378dd" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r38p5vj2j"
               xlink:role="image-service" xlink:show="new"
@@ -6603,7 +6605,7 @@
         <c02 id="aspace_ref49_45q" level="file">
           <did>
             <unittitle>Correspondence, 1862</unittitle>
-            <container id="aspace_ed304947c385599d886e887a2de91e1b" label="Mixed Materials"
+            <container id="aspace_fbed80f3cab3d5df693044c2d20e77ae" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3bg2hj8q"
               xlink:role="image-service" xlink:show="new"
@@ -6794,7 +6796,7 @@
         <c02 id="aspace_ref50_3ru" level="file">
           <did>
             <unittitle>Correspondence, 1863 Jan.-1865 Dec.</unittitle>
-            <container id="aspace_49d690bbba239a48565c422c2480e440" label="Mixed Materials"
+            <container id="aspace_4de8bbcc00ee19768e139c1aecff15a7" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3qj7868b"
               xlink:role="image-service" xlink:show="new"
@@ -7169,7 +7171,7 @@
         <c02 id="aspace_ref51_8a3" level="file">
           <did>
             <unittitle>Correspondence, 1866 Jan.-Aug.</unittitle>
-            <container id="aspace_8557020905ce637a4c0efcc306045f95" label="Mixed Materials"
+            <container id="aspace_32b0b9eb887b1ec4598bc8d7c6418c18" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3nv99m2g"
               xlink:role="image-service" xlink:show="new"
@@ -7412,7 +7414,7 @@
         <c02 id="aspace_ref52_9nl" level="file">
           <did>
             <unittitle>Correspondence, 1866 Sept.-1867 July</unittitle>
-            <container id="aspace_f41958afd534a5d3091431d0bd8ba33b" label="Mixed Materials"
+            <container id="aspace_0902555d970d0ab904dff53c1a62e983" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r30v89s0g"
               xlink:role="image-service" xlink:show="new"
@@ -7730,12 +7732,16 @@
               xlink:role="image-service" xlink:show="new"
               xlink:title="Correspondence, 1866 Sept-1867 July, letter 2039"
               xpointer="ark:/87924/r3736mb82"/>
+            <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3319sb2f"
+              xlink:role="image-service" xlink:show="new"
+              xlink:title="Correspondence, 1866 Sept.-1867 July, letter 80"
+              xpointer="ark:/87924/r3319sb2f"/>
           </did>
         </c02>
         <c02 id="aspace_ref53_vvg" level="file">
           <did>
             <unittitle>Correspondence, 1867 Aug.-1868 Dec.</unittitle>
-            <container id="aspace_31c76d6db0e53859819431f4544b090a" label="Mixed Materials"
+            <container id="aspace_a8617d7c64bdda88763608cfd0eea4f9" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3zk55w8t"
               xlink:role="image-service" xlink:show="new"
@@ -7793,10 +7799,6 @@
               xlink:role="image-service" xlink:show="new"
               xlink:title="Correspondence, 1867 Aug-1868 Dec, letter 2053"
               xpointer="ark:/87924/r36t0h479"/>
-            <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3319sb2f"
-              xlink:role="image-service" xlink:show="new"
-              xlink:title="Correspondence, 1867 Aug-1868 Dec, letter 2054"
-              xpointer="ark:/87924/r3319sb2f"/>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3dr2pj09"
               xlink:role="image-service" xlink:show="new"
               xlink:title="Correspondence, 1867 Aug-1868 Dec, letter 2055"
@@ -7910,7 +7912,7 @@
         <c02 id="aspace_ref54_v2p" level="file">
           <did>
             <unittitle>Correspondence, 1869</unittitle>
-            <container id="aspace_7fb72d11349bab3e93777b3a3d86ffb3" label="Mixed Materials"
+            <container id="aspace_faeb379db4cb343e0784a9244ce025cd" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r35717x04"
               xlink:role="image-service" xlink:show="new"
@@ -8101,7 +8103,7 @@
         <c02 id="aspace_ref55_wmp" level="file">
           <did>
             <unittitle>Correspondence, 1870</unittitle>
-            <container id="aspace_36f8457b3d2e439662367de522bc6459" label="Mixed Materials"
+            <container id="aspace_7d7fbcba2cbbecb05e95719a70ff452d" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r34747109"
               xlink:role="image-service" xlink:show="new"
@@ -8268,7 +8270,7 @@
         <c02 id="aspace_ref56_5va" level="file">
           <did>
             <unittitle>Correspondence, 1871</unittitle>
-            <container id="aspace_dfce8ce367646a40cb1ea1e3f628a8ae" label="Mixed Materials"
+            <container id="aspace_f673a6f6215eaaca403ff9441969c94d" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3h708874"
               xlink:role="image-service" xlink:show="new"
@@ -8471,7 +8473,7 @@
         <c02 id="aspace_ref57_ph9" level="file">
           <did>
             <unittitle>Correspondence, 1872</unittitle>
-            <container id="aspace_d10bb96916558198576a873ba3bb5207" label="Mixed Materials"
+            <container id="aspace_252d5d563b26c101829c434d571b0f4a" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3k931f8d"
               xlink:role="image-service" xlink:show="new"
@@ -8774,7 +8776,7 @@
         <c02 id="aspace_ref58_k4j" level="file">
           <did>
             <unittitle>Correspondence, 1873 Jan.-May</unittitle>
-            <container id="aspace_c94b128f4004c3b62772709e806a48b0" label="Mixed Materials"
+            <container id="aspace_7edfffcfd4e778a0fe21f3d90d85999d" label="Mixed Materials"
               type="box">4</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3542jh8p"
               xlink:role="image-service" xlink:show="new"
@@ -8993,7 +8995,7 @@
         <c02 id="aspace_ref59_7qz" level="file">
           <did>
             <unittitle>Correspondence, 1873 June-Sept.</unittitle>
-            <container id="aspace_6c2331dc6a0c6d296143c02f3594c9c8" label="Mixed Materials"
+            <container id="aspace_b9f18c86a2384b023c4fa6d0e43b13f1" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3sj1b11w"
               xlink:role="image-service" xlink:show="new"
@@ -9200,7 +9202,7 @@
         <c02 id="aspace_ref60_k2x" level="file">
           <did>
             <unittitle>Correspondence, 1873 Oct.-Dec.</unittitle>
-            <container id="aspace_f3c5f43d6d409b2e444e8fcb7ba215b0" label="Mixed Materials"
+            <container id="aspace_b39025db98547514b25b488c3ba36a8b" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3sq8qt0n"
               xlink:role="image-service" xlink:show="new"
@@ -9323,7 +9325,7 @@
         <c02 id="aspace_ref61_zzp" level="file">
           <did>
             <unittitle>Correspondence, 1874 Jan.-May</unittitle>
-            <container id="aspace_06a29971fcdc457c552dfe59f7fb3580" label="Mixed Materials"
+            <container id="aspace_27cb2f2551adb23e87c12521fff02dc5" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3tm7288c"
               xlink:role="image-service" xlink:show="new"
@@ -9610,7 +9612,7 @@
         <c02 id="aspace_ref62_q1z" level="file">
           <did>
             <unittitle>Correspondence, 1874 June-Dec.</unittitle>
-            <container id="aspace_546fe3dd427199d71c90fda71ae39366" label="Mixed Materials"
+            <container id="aspace_ceb61f82263d139243734954ff7fe912" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3kh0f70r"
               xlink:role="image-service" xlink:show="new"
@@ -9921,7 +9923,7 @@
         <c02 id="aspace_ref63_8vx" level="file">
           <did>
             <unittitle>Correspondence, 1875 Jan.-July</unittitle>
-            <container id="aspace_8fcffae3ce37685bcc410ba6a7a0c8f3" label="Mixed Materials"
+            <container id="aspace_73b3a5c123c5afc8e1c010ac5459c284" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3h70884p"
               xlink:role="image-service" xlink:show="new"
@@ -10248,7 +10250,7 @@
         <c02 id="aspace_ref64_xml" level="file">
           <did>
             <unittitle>Correspondence, 1875 Aug.-Oct.</unittitle>
-            <container id="aspace_b284926f757bcadc769901cf857215df" label="Mixed Materials"
+            <container id="aspace_45c47ba31d6caae3ca898c6c1e7865b9" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3w08wr0h"
               xlink:role="image-service" xlink:show="new"
@@ -10415,7 +10417,7 @@
         <c02 id="aspace_ref65_27r" level="file">
           <did>
             <unittitle>Correspondence, 1875 Nov.-Dec.</unittitle>
-            <container id="aspace_942a5e60a3ea9a002452d219679dc32d" label="Mixed Materials"
+            <container id="aspace_f9b2c8a76281c4c7a6a613b794cc2f2a" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3rx93p0j"
               xlink:role="image-service" xlink:show="new"
@@ -10546,7 +10548,7 @@
         <c02 id="aspace_ref66_zhd" level="file">
           <did>
             <unittitle>Correspondence, 1876</unittitle>
-            <container id="aspace_6db44f0052dcf4d5887912dcb8ae23a7" label="Mixed Materials"
+            <container id="aspace_a1ff41f0365a90cc450dde0644235925" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3sj1b08t"
               xlink:role="image-service" xlink:show="new"
@@ -10826,7 +10828,7 @@
         <c02 id="aspace_ref67_nr3" level="file">
           <did>
             <unittitle>Correspondence, 1877-1878</unittitle>
-            <container id="aspace_909509fe06c478d0b399f32c3ce63ef9" label="Mixed Materials"
+            <container id="aspace_19d73f712c7162d3266b44274bb3b0d2" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3pz51w0m"
               xlink:role="image-service" xlink:show="new"
@@ -11133,7 +11135,7 @@
         <c02 id="aspace_ref68_fkx" level="file">
           <did>
             <unittitle>Correspondence, 1879</unittitle>
-            <container id="aspace_420ecd0b2ae7943f9679f2882b69ce87" label="Mixed Materials"
+            <container id="aspace_60b58fab56527acedc547926b0b93cdb" label="Mixed Materials"
               type="box">5</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r36m33c43"
               xlink:role="image-service" xlink:show="new"
@@ -11314,7 +11316,7 @@
         <c02 id="aspace_ref69_g5m" level="file">
           <did>
             <unittitle>Correspondence, 1880-1881</unittitle>
-            <container id="aspace_d02804067754e314643b40d68a99531c" label="Mixed Materials"
+            <container id="aspace_0178c0f3f87e03441c18ba4e047e6773" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3g44j071"
               xlink:role="image-service" xlink:show="new"
@@ -11468,7 +11470,7 @@
         <c02 id="aspace_ref70_2uv" level="file">
           <did>
             <unittitle>Correspondence, 1882 Jan.-Sept.</unittitle>
-            <container id="aspace_ff64aa848b8b90d12958af99c93fa9db" label="Mixed Materials"
+            <container id="aspace_a1957a0b4958db2bf53146ceea7630b0" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r32j68d4t"
               xlink:role="image-service" xlink:show="new"
@@ -11703,7 +11705,7 @@
         <c02 id="aspace_ref71_ee3" level="file">
           <did>
             <unittitle>Correspondence, 1882 Oct.-Dec.</unittitle>
-            <container id="aspace_8018456bf03c166de34f98aeb1abd4d1" label="Mixed Materials"
+            <container id="aspace_9bcec14440252070bcf732309ea5a47d" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3hx1609z"
               xlink:role="image-service" xlink:show="new"
@@ -12190,7 +12192,7 @@
         <c02 id="aspace_ref72_scl" level="file">
           <did>
             <unittitle>Correspondence, 1883</unittitle>
-            <container id="aspace_bb40659dbffa3b40abd091206d16343a" label="Mixed Materials"
+            <container id="aspace_b15c55bb56bdfae94d0ccc344601dfb8" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3wd3q96r"
               xlink:role="image-service" xlink:show="new"
@@ -12428,8 +12430,9 @@
         <c02 id="aspace_ref73_o5m" level="file">
           <did>
             <unittitle>Correspondence, undated</unittitle>
-            <physdesc id="aspace_acd5ea2858ca082fa0ed170c8bfc0883">2 folders</physdesc>
-            <container id="aspace_2e30362de5f1e04ce7b44cac68f71526" label="Mixed Materials"
+            <physdesc id="aspace_acd5ea2858ca082fa0ed170c8bfc0883" label="Container Summary">2
+              folders</physdesc>
+            <container id="aspace_e9373a524287118260fb169080d6d446" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r39882x1s"
               xlink:role="image-service" xlink:show="new"
@@ -12788,13 +12791,14 @@
       <c01 id="aspace_ref74_ckc" level="series">
         <did>
           <unittitle>Financial Papers</unittitle>
-          <unitdate normal="1836/1880" type="inclusive">1836-1880</unitdate>
-          <physdesc id="aspace_fbea47c1d9a4bb46c7f8712b44661128"><extent>2 boxes</extent></physdesc>
+          <unitdate datechar="creation" normal="1836/1880" type="inclusive">1836-1880</unitdate>
+          <physdesc id="aspace_fbea47c1d9a4bb46c7f8712b44661128"
+            label="General Physical Description note"><extent>2 boxes</extent></physdesc>
         </did>
         <c02 id="aspace_ref76_zsd" level="file">
           <did>
             <unittitle>Bills/Receipts, 1836-1859</unittitle>
-            <container id="aspace_f3aadf8efe1f60bbdc8696f92f13c612" label="Mixed Materials"
+            <container id="aspace_a6804b8908e10d58a1c4104f236e04b5" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r33j3995j"
               xlink:role="image-service" xlink:show="new"
@@ -13137,7 +13141,7 @@
         <c02 id="aspace_ref77_jtx" level="file">
           <did>
             <unittitle>Bills/Receipts, 1860-1869</unittitle>
-            <container id="aspace_e3c515801b91b59aa3b244dc33960898" label="Mixed Materials"
+            <container id="aspace_1fc853cf56ad514277eb385748caf2e9" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3xw4855m"
               xlink:role="image-service" xlink:show="new"
@@ -13580,7 +13584,7 @@
         <c02 id="aspace_ref78_x84" level="file">
           <did>
             <unittitle>Bills/Receipts, 1871-1879</unittitle>
-            <container id="aspace_c2c039adabbecc2bb19eed26be806ea1" label="Mixed Materials"
+            <container id="aspace_aaeac39de74f5fbb1cc6b53a800cdfcf" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3kd1qv9t"
               xlink:role="image-service" xlink:show="new"
@@ -14155,7 +14159,7 @@
         <c02 id="aspace_ref79_9on" level="file">
           <did>
             <unittitle>Bills/Receipts, 1880-1883</unittitle>
-            <container id="aspace_47091ec502f980b70c2cc7ec88a46726" label="Mixed Materials"
+            <container id="aspace_7d3a98796b90636289b7ea1c2d5af76f" label="Mixed Materials"
               type="box">6</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3vq2sk34"
               xlink:role="image-service" xlink:show="new"
@@ -14246,7 +14250,7 @@
         <c02 id="aspace_ref80_f0q" level="file">
           <did>
             <unittitle>Financial Papers, 1840-1880, undated (2 folders)</unittitle>
-            <container id="aspace_1b2a1ca8c12adbf3241cd8a967192658" label="Mixed Materials"
+            <container id="aspace_18027d93c9625337e954be490b8984d3" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r32f7k13g"
               xlink:role="image-service" xlink:show="new"
@@ -14710,13 +14714,14 @@
       <c01 id="aspace_ref81_a08" level="series">
         <did>
           <unittitle>Political and Legal Papers</unittitle>
-          <unitdate normal="1836/1880" type="inclusive">1866-1882</unitdate>
-          <physdesc id="aspace_6e04b9c0a4f30665cc48f34efa8dc97d"><extent>1 box</extent></physdesc>
+          <unitdate datechar="creation" normal="1836/1880" type="inclusive">1866-1882</unitdate>
+          <physdesc id="aspace_6e04b9c0a4f30665cc48f34efa8dc97d"
+            label="General Physical Description note"><extent>1 box</extent></physdesc>
         </did>
         <c02 id="aspace_ref83_9h7" level="file">
           <did>
             <unittitle>Political Papers, 1866-1882, undated</unittitle>
-            <container id="aspace_4f02f044f0d38cbdb16172d0cc69d577" label="Mixed Materials"
+            <container id="aspace_5e5efce3dbfeff5f1c8bc2fec7b32c81" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3280580t"
               xlink:role="image-service" xlink:show="new"
@@ -14847,7 +14852,7 @@
         <c02 id="aspace_ref84_iet" level="file">
           <did>
             <unittitle>Legal Papers, 1837-1882, undated</unittitle>
-            <container id="aspace_dc012ec36a3a29621746bf6319c7014c" label="Mixed Materials"
+            <container id="aspace_2dc3574965916fd450aae796f3154dc0" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3ww7781f"
               xlink:role="image-service" xlink:show="new"
@@ -15059,13 +15064,14 @@
       <c01 id="aspace_ref85_bn9" level="series">
         <did>
           <unittitle>Printed Materials</unittitle>
-          <unitdate normal="1860/1883" type="inclusive">1860-1883</unitdate>
-          <physdesc id="aspace_8368158bdeffdd698f5b3cf61d00c06e"><extent>1 box</extent></physdesc>
+          <unitdate datechar="creation" normal="1860/1883" type="inclusive">1860-1883</unitdate>
+          <physdesc id="aspace_8368158bdeffdd698f5b3cf61d00c06e"
+            label="General Physical Description note"><extent>1 box</extent></physdesc>
         </did>
         <c02 id="aspace_ref87_ony" level="file">
           <did>
             <unittitle>Printed Material, 1871-1872, 1878-1879, 1882-1883, 1954</unittitle>
-            <container id="aspace_b3a6e64a51ca15e371afe3e3d3f59370" label="Mixed Materials"
+            <container id="aspace_ca831dce5a10e75e00b5576ff61a82b8" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r32v2cj9v"
               xlink:role="image-service" xlink:show="new"
@@ -15124,7 +15130,7 @@
         <c02 id="aspace_ref88_uky" level="file">
           <did>
             <unittitle>Clippings, 1860-1861, 1870, 1911, undated</unittitle>
-            <container id="aspace_8b5cdee215e4709a525b1d98937ea3db" label="Mixed Materials"
+            <container id="aspace_e2fc38447e9100f99a3b463bd9b666a6" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3tb0z39z"
               xlink:role="image-service" xlink:show="new"
@@ -15167,7 +15173,7 @@
         <c02 id="aspace_ref89_m6l" level="file">
           <did>
             <unittitle>Advertisements, circa 1870s-1880s</unittitle>
-            <container id="aspace_0433da884b5cf0f9ba971e8059d70692" label="Mixed Materials"
+            <container id="aspace_803896e48273bff76328bb261631e4d9" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3r785z0p"
               xlink:role="image-service" xlink:show="new"
@@ -15223,13 +15229,14 @@
       <c01 id="aspace_ref90_msz" level="series">
         <did>
           <unittitle>Miscellaneous Papers</unittitle>
-          <unitdate normal="1840/1916" type="inclusive">1840-1916</unitdate>
-          <physdesc id="aspace_306754a30d99e97ad445e263886f40ef"><extent>1 box</extent></physdesc>
+          <unitdate datechar="creation" normal="1840/1916" type="inclusive">1840-1916</unitdate>
+          <physdesc id="aspace_306754a30d99e97ad445e263886f40ef"
+            label="General Physical Description note"><extent>1 box</extent></physdesc>
         </did>
         <c02 id="aspace_ref92_pa8" level="file">
           <did>
             <unittitle>Miscellaneous, circa 1840s-1916 (2 folders)</unittitle>
-            <container id="aspace_076d2d7d4d95361c562cd5c8e18e02f8" label="Mixed Materials"
+            <container id="aspace_c3994d6e11fffe3f9b330b52c8594e29" label="Mixed Materials"
               type="box">7</container>
             <dao xlink:actuate="onRequest" xlink:href="https://idn.duke.edu/ark:/87924/r3vm43682"
               xlink:role="image-service" xlink:show="new"
@@ -15560,7 +15567,7 @@
         <c02 id="aspace_ref93_tll" level="file">
           <did>
             <unittitle>Preservation Originals (2 folders)</unittitle>
-            <container id="aspace_b9561ae0f23cea16b3f0418ea015783d" label="Mixed Materials"
+            <container id="aspace_ebca9e450f17fd71ce4a42a9c7b8bddb" label="Mixed Materials"
               type="box">7</container>
           </did>
         </c02>
