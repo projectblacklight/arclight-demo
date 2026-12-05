@@ -1,0 +1,1481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd">
+  <eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="published"
+    langencoding="iso639-2b" repositoryencoding="iso15511">
+    <eadid countrycode="US" mainagencycode="US-NcD" url="https://idn.duke.edu/ark:/87924/m1nw7s"
+      >mitchellsilas</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper>Guide to the Silas Weir Mitchell papers, 1819-1915 and undated, bulk 1854-1915
+            <num>RL.00901</num></titleproper>
+        <author>Paula Jeannet, Mary Mellon</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher>David M. Rubenstein Rare Book &amp; Manuscript Library</publisher>
+        <p><date>2013</date></p>
+        <address>
+          <addressline>411 Chapel Drive</addressline>
+          <addressline>Duke University</addressline>
+          <addressline>Durham 27708</addressline>
+          <addressline>askRL@duke.edu</addressline>
+          <addressline>URL: <extptr xlink:href="https://library.duke.edu/rubenstein/"
+              xlink:show="new" xlink:title="https://library.duke.edu/rubenstein/"
+              xlink:type="simple"/></addressline>
+        </address>
+      </publicationstmt>
+      <notestmt>
+        <note>
+          <p>Aleph Number: <num type="aleph">002169672</num></p>
+        </note>
+      </notestmt>
+    </filedesc>
+    <profiledesc>
+      <creation>This finding aid was produced using ArchivesSpace on <date>2026-12-04 15:30:11
+          -0500</date>.</creation>
+      <langusage>English</langusage>
+      <descrules>Describing Archives: A Content Standard</descrules>
+    </profiledesc>
+    <revisiondesc>
+      <change>
+        <date>2014</date>
+        <item>Converted from dtd to schema, transformed with AT-import-fixer.xsl, and imported to
+          Archivists Toolkit</item>
+      </change>
+    </revisiondesc>
+  </eadheader>
+  <archdesc level="collection">
+    <did>
+      <repository>
+        <corpname>David M. Rubenstein Rare Book &amp; Manuscript Library</corpname>
+      </repository>
+      <unittitle>Silas Weir Mitchell papers</unittitle>
+      <origination label="Creator">
+        <persname source="ingest">Mitchell, S. Weir (Silas Weir), 1829-1914</persname>
+      </origination>
+      <origination label="source">
+        <corpname authfilenumber="n2001127245" role="rps" source="naf">Josiah Charles Trent History
+          of Medicine Collections (Duke University)</corpname>
+      </origination>
+      <unitid>RL.00901</unitid>
+
+      <physdesc altrender="whole">
+        <extent altrender="materialtype spaceoccupied">1.2 Linear Feet</extent>
+        <extent altrender="carrier">2 boxes; 1 oversize folder</extent>
+      </physdesc>
+      <unitdate datechar="creation" normal="1819/1915" type="inclusive">1819-1915 and
+        undated</unitdate>
+      <unitdate datechar="creation" normal="1854/1915" type="bulk">1854-1915</unitdate>
+      <abstract id="aspace_0453277f816d15e498885c2dc676dcc4" label="Abstract">U.S. physician,
+        neurologist, and author. Papers date from 1809-1915 and include correspondence and documents
+        sent to Mitchell relating to matters personal and professional. Transcripts are often
+        present. Principal correspondents include his relative Mitchell Henry, his publisher Frank
+        H. Scott, Oliver Wendell Holmes, Jeffries Wyman, Charles-Edouard Brown-Séquard, Louis
+        Agassiz, Elizabeth Cabot Cary Agassiz, Anna Eliot Ticknor, Sir W. T. Gairdner, Louis Lee
+        Lawrence, Charles Leonard Moore, Julian Stafford Corbett, Harrison S. Morris, T. Lauder
+        Brunton, Sir William Osler, and Hideyo Noguchi, among others. A complete list of
+        correspondents is available in the collection. Papers are arranged chronologically. The
+        principal language is English, although there are some letters in French and German. Also
+        includes a set of Mitchell's diplomas. The papers form part of the Trent Manuscripts
+        Collection and were acquired as part of the History of Medicine Collections at Duke
+        University.</abstract>
+      <physdesc id="aspace_88dfdabad1ae990e432217b60ca74ba4"
+        label="General Physical Description note"><extent>747 Items</extent></physdesc>
+      <langmaterial id="aspace_59f782a92de6f9931199583c117c8b75">Materials primarily in English,
+        although there are a few letters in French and German.</langmaterial>
+    </did>
+    <accessrestrict id="aspace_a336ec65c6ca2d0a05c5e88f51fc3a66">
+      <head>Access Restrictions</head>
+      <p>Collection is open for research.</p>
+    </accessrestrict>
+    <acqinfo id="aspace_5c4eb98603aefe160142a20b9e093e24">
+      <head>Provenance</head>
+      <p>The Silas Weir Mitchell papers were received by the David M. Rubenstein Rare Book &amp;
+        Manuscript Library as a transfer in 2011.</p>
+    </acqinfo>
+    <bioghist id="aspace_d545102c41618cfcd0c9a91a135f9fc4">
+      <head>Biographical Note</head>
+      <p>Silas Weir Mitchell is considered a pioneer in the field of neurology. Born in Philadelphia
+        into a family of physicians, he earned his medical degree in 1850 at the Jefferson Medical
+        College, University of Pennsylvania. His interest in neurology grew out of his experience
+        treating nervous disorders in soldiers during the Civil War. He is well-known for his use of
+        the "rest cure" for hysteria and neurasthenia, particularly in women. He was Charlotte
+        Perkins Gilman's physician, who then indicted this treatment in <title render="italic">The
+          Yellow Wallpaper</title>; the treatment was also used on Virginia Woolf, who also
+        condemned the practice. He also promoted the use of electrotherapy and massage. Mitchell was
+        elected president of the Association of American Physicians in 1887 and served as a founder
+        and president of the American Neurological Association in 1908-1909. Mitchell was also a
+        patron of the arts and produced many literary works, including poetry, historical novels,
+        and short stories. He died in 1914 after contracting influenza.</p>
+    </bioghist>
+    <prefercite id="aspace_56025184608f5e16a2042ca25ccbf758">
+      <head>Preferred Citation</head>
+      <p>[Identification of item], Silas Weir Mitchell papers, 1809-1915, David M. Rubenstein Rare
+        Book &amp; Manuscript Library, Duke University.</p>
+    </prefercite>
+    <processinfo id="aspace_682f4cfaf2b3f03b576129fee040221b">
+      <head>Processing Information</head>
+      <p>Processed by Paula Jeannet, August 2013.</p>
+      <p>Encoded by Paula Jeannet, August 2013.</p>
+    </processinfo>
+    <scopecontent id="aspace_45f8e03838c3490379364dff29650574">
+      <head>Collection Overview</head>
+      <p>The papers of physician and neurologist Silas Weir Mitchell date from 1809-1915 and
+        comprise over 700 documents and correspondence sent to Dr. Mitchell relating to matters both
+        personal and professional. Transcripts are often included. Principal correspondents include
+        his relative Mitchell Henry, his publisher Frank H. Scott, Oliver Wendell Holmes, Jeffries
+        Wyman, Charles-Éduoard Brown-Séquard, Louis Agassiz, Elizabeth Cabot Cary Agassiz, Anna
+        Eliot Ticknor, Sir W. T. Gairdner, Louis Lee Lawrence, Charles Leonard Moore, Julian
+        Stafford Corbett, Harrison S. Morris, T. Lauder Brunton, Sir William Osler, and Hideyo
+        Noguchi, among others. A complete list of correspondents is available in the first box of
+        the collection. A set of Mitchell's diplomas is also included.</p>
+      <p>The Silas Weir Mitchell papers form part of the Trent Manuscripts Collection and were
+        acquired as part of the History of Medicine Collections at Duke University.</p>
+    </scopecontent>
+    <userestrict id="aspace_d9762ea0b8dd775424666fc5e6ea3461">
+      <head>Copyright Notice</head>
+      <p>The copyright interests in this collection have not been transferred to Duke University.
+        For more information, consult the copyright section of the Regulations and Procedures of the
+        David M. Rubenstein Rare Book &amp; Manuscript Library.</p>
+    </userestrict>
+    <arrangement id="aspace_ad1593168bf31e512361c66344b95fd3">
+      <head>Arrangement</head>
+      <p>Papers are arranged chronologically.</p>
+    </arrangement>
+    <controlaccess>
+      <subject source="lcsh">Medicine -- History</subject>
+      <subject source="lcsh">Medicine -- United States -- History -- 19th century</subject>
+      <subject source="lcsh">Neurology -- History</subject>
+      <subject source="lcsh">Physicians -- Correspondence</subject>
+      <subject source="lcsh">Physicians -- Pennsylvania</subject>
+      <geogname authfilenumber="n78095520" source="naf">Philadelphia (Pa.)</geogname>
+      <persname source="ingest">Agassiz, Elizabeth Cabot Cary, 1822-1907</persname>
+      <persname source="ingest">Agassiz, Louis, 1807-1873</persname>
+      <persname>Brown-Séquard, Charles-Edouard, 1817-1894</persname>
+      <persname>Brunton, T. Lauder (Thomas Lauder), 1844-1916</persname>
+      <persname>Corbett, Julian Stafford, 1854-1922</persname>
+      <persname audience="internal">Fields, Annie, 1834-1915</persname>
+      <persname source="naf">Gairdner, W. T. (William Tennant), Sir, 1824-1907</persname>
+      <persname source="ingest">Holmes, Oliver Wendell, 1809-1894</persname>
+      <persname>Irwin, Agnes, 1841-1914</persname>
+      <persname authfilenumber="n 86803051" source="naf">Mitchell, John Kearsley,
+        1793-1858</persname>
+      <persname source="ingest">Mitchell, S. Weir (Silas Weir), 1829-1914</persname>
+      <persname>Morris, Harrison S. (Harrison Smith), 1856-1948</persname>
+      <persname>Moore, Charles Leonard, 1854-</persname>
+      <persname>Noguchi, Hideyo, 1876-1928</persname>
+      <persname source="ingest">Osler, William, Sir, 1849-1919</persname>
+      <persname>Smith, William Farrar, 1824-1903</persname>
+      <persname source="naf">Thomas, Edith Matilda, 1854-1925</persname>
+      <persname source="ingest">Ticknor, Anna Eliot, 1823-1896</persname>
+      <persname>Tollemache, Beatrix L.</persname>
+      <persname>Trevelyan, George Otto, 1838-1928</persname>
+      <persname authfilenumber="n80033936" source="naf">Woodberry, George Edward,
+        1855-1930</persname>
+      <persname source="ingest">Wyman, Jeffries, 1814-1874</persname>
+      <corpname authfilenumber="n2001127245" role="rps" source="naf">Josiah Charles Trent History of
+        Medicine Collections (Duke University)</corpname>
+    </controlaccess>
+    <dsc>
+      <c01 id="aspace_ref14_u3n" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Brown-Séquard, Charles-Edouard,
+              1817-1894</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n 87150676" role="crp" source="naf"
+              >Duméril, Auguste Henri André, 1812-1870</persname></origination>
+          <origination label="Creator"><persname role="crp">Henry, Mitchell</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Soubeiran, J. Léon (Jean Léon),
+              1827-1892</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Wyman, Jeffries,
+              1814-1874</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1854/1862"
+            type="inclusive">1854-1862</unitdate>
+          <physdesc id="aspace_98a383716e342622eb4ff4369d866080"
+            label="General Physical Description note"><extent>20 items</extent></physdesc>
+          <container id="aspace_eda54876d928c3f68e2cdce0d2834f9c" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_af648b89e96eb46fab4186ac3e8243b5">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Mitchell Henry, Alexander Henry, William Elder, M.D. Mutter,
+            Oliver Wendell Holmes, Jeffries Wyman, Charles-Eduoard Brown-Séquard, Auguste Duméril,
+            and Jean Léon Soubeiran.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref16_pzo" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Dalton, John C. (John Call),
+              1795-1864</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Salisbury, James Henry,
+              1823-1905</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Wyman, Jeffries,
+              1814-1874</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1863/1865"
+            type="inclusive">1863-1865</unitdate>
+          <physdesc id="aspace_0a6828d468619d050ae1842aeb3283ad"
+            label="General Physical Description note"><extent>18 items</extent></physdesc>
+          <container id="aspace_7b714b508012aed225d2e186ddea5a7f" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_0aab6f6f9592b89286b2a1485de3a467">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Jeffries Wyman, Oliver Wendell Holmes, John Call Dalton, James
+            Henry Salisbury, Thomas Longmore, and Elisha Harris.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref18_k8y" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp" source="ingest">Agassiz, Louis,
+              1807-1873</persname></origination>
+          <origination label="Creator"><persname role="crp">Brown-Séquard, Charles-Edouard,
+              1817-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Clark, Thomas M. (Thomas March),
+              1812-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Gilmore, James R. (James Roberts),
+              1822-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Gould, Benjamin Apthorp,
+              1824-1896</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Owen, Richard,
+              1804-1892</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1866/1868"
+            type="inclusive">1866-1868</unitdate>
+          <physdesc id="aspace_094d399abd1d2b19667a3939ae5c2d65"
+            label="General Physical Description note"><extent>18 items</extent></physdesc>
+          <container id="aspace_fc3d01ff87863770e59a5abb518b9685" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_e4a0734e76e8f6907f3dce9807aa9d7b">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Jeffries Wyman, Thomas March Clark, James R. Gilmore, Richard
+            Owen, Henry Day, Charles-Eduoard Brown-Séquard, Benjamin Apthorp Gould, Louis Agassiz,
+            and Oliver Wendell Holmes.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref20_4jx" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Fayrer, Joseph, Sir,
+              1824-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Fraser, Thomas R. (Thomas Richard),
+              1841-1920</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Harley, John,
+              1833-1921</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, Goldwin,
+            1823-1910</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Wyman, Jeffries,
+              1814-1874</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1869/1877"
+            type="inclusive">1869-1877</unitdate>
+          <physdesc id="aspace_9fcd839199a9547363e8d4b5ee223d69"
+            label="General Physical Description note"><extent>18 items</extent></physdesc>
+          <container id="aspace_1c296568dd0fecc9bc12e27c8ef16bc9" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_2d30bf31feccaa0f55bb4e4d6a44f743">
+          <head>Scope and Contents</head>
+          <p>Correspondents include John Harley, Oliver Wendell Holmes, Goldwin Smith, Jeffries
+            Wyman, Thomas Richard Fraser, Katharine Sedgwick Minot, and Joseph Fayrer.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref22_zvp" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Brown-Séquard, Charles-Edouard,
+              1817-1894</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Lewis, Dio,
+            1823-1886</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1878/1879"
+            type="inclusive">1878-1879</unitdate>
+          <physdesc id="aspace_58cc3963c9999f59dc9a5ff5f0860d0d"
+            label="General Physical Description note"><extent>8 items</extent></physdesc>
+          <container id="aspace_44867c6562677026ca35cbbcb7dd7da8" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_4868cbdab39b1b7a54ddb062425554d5">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Charles-Eduoard Brown-Séquard, Oliver Wendell Holmes, and Dio
+            Lewis.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref24_kvk" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Barbour, B. Johnson (Benjamin Johnson),
+              1821-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Birney, William,
+            1819-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Crichton-Browne, James,
+              1840-1938</persname></origination>
+          <origination label="Creator"><persname role="crp">Gibbs, Wolcott,
+            1822-1908</persname></origination>
+          <origination label="Creator"><persname role="crp">Gowers, W. R. (William Richard),
+              1845-1915</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Meigs, John Forsyth,
+              1848-1924</persname></origination>
+          <origination label="Creator"><persname role="crp">Sedgwick, Leonard W. (Leonard
+              William)</persname></origination>
+          <origination label="Creator"><persname role="crp">Wells, Spencer,
+            1818-1897</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1880/1883"
+            type="inclusive">1880-1883</unitdate>
+          <physdesc id="aspace_c48ea2ed0f9c5baf10a819135662c73b"
+            label="General Physical Description note"><extent>26 items</extent></physdesc>
+          <container id="aspace_7cc67bb0a1f1f22bbe31df4259743cfa" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_ab06d07ac98c717c2671275bc60791c9">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Wolcott Gibbs, Oliver Wendell Holmes, James Crichton-Browne,
+            William Richard Gowers, Leonard W. Sedgwick, John Forsyth Meigs, Elisabeth Dwight
+            Woolsey Gilman, Anna Eliot Ticknor, W. W. Storey, Thomas Spencer Wells, B. Johnson
+            Barbour, and William Birney.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref26_6ls" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Barker, Fordyce,
+            1819-1891</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Fields, Annie,
+              1834-1915</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">McCormick, Nettie Fowler,
+              1835-1923</persname></origination>
+          <origination label="Creator"><persname role="crp">McMaster, John Bach,
+              1852-1932</persname></origination>
+          <origination label="Creator"><persname role="crp">Stillé, Alfred,
+            1813-1900</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1884/1885"
+            type="inclusive">1884-1885</unitdate>
+          <physdesc id="aspace_92eb8e2b0d0c5964307a30ac5cb8bbfe"
+            label="General Physical Description note"><extent>14 items</extent></physdesc>
+          <container id="aspace_06c97a40a1dd86bf7d4e0d95e823417b" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_c479148ccc77f126ce12c58b1d2413f6">
+          <head>Scope and Contents</head>
+          <p>Correspondents include James Stevenson, Oliver Wendell Holmes, Alfred Stillé, Annie
+            Fields, John Bach McMaster, Nettie Fowler McCormick, Benjamin Fordyce Barker, [Mrs.]
+            Playfair, David King, and Agnes Irwin.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref28_rmc" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Buzzard, Thomas,
+            1831-1919</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Fields, Annie,
+              1834-1915</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Lee, Charles Carroll,
+              1839-1893</persname></origination>
+          <origination label="Creator"><persname role="cre">Lewis, Dio,
+            1823-1886</persname></origination>
+          <origination label="Creator"><persname role="crp">Leyden, E. (Ernst),
+            1832-1910</persname></origination>
+          <origination label="Creator"><persname role="crp">Schahovskoy-Gleboff-Strechneff, Eugenie,
+              1846-1924</persname></origination>
+          <origination label="Creator"><persname role="crp">Stevens, William Bacon,
+              1815-1887</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <origination label="Creator"><persname role="crp">Tollemache, Beatrix
+            L.</persname></origination>
+          <origination label="Creator"><persname role="crp">Waller, Augustus Désiré (Augustus
+              Désiré), 1856-1922</persname></origination>
+          <origination label="Creator"><persname role="crp">Yeo, I. Burney (Isaac Burney),
+              1835-1914</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1886/1886"
+            type="inclusive">1886</unitdate>
+          <physdesc id="aspace_24d3bebbde5b518c5c5070fc2237ec33"
+            label="General Physical Description note"><extent>22 items</extent></physdesc>
+          <langmaterial id="aspace_d6640e7e1759f7fa9d3083407485ecd1">Some letters are in French and
+            German.</langmaterial>
+          <container id="aspace_cbbfd7d2c84d14ea4ee06bae7c8ae329" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_ff56ebb76f5c2a0f3a3b644ba3f0e55f">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Charles Carroll Lee, Anna Eliot Ticknor, A. S. Green, I. Burney
+            Yeo, Ernst von Leyden, William Bacon Stevens, Augustus Désiré Waller, G. [Georg?]
+            Klemperer, Thomas Buzzard, Beatrix Tollemache, Eugenie Schahovskoy-Gleboff-Strechneff,
+            A. [Alexander?] Agassiz, Charles L. Austin, George Lee Schuyler, Oliver Wendell Holmes,
+            Annie Fields, and Dio Lewis.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref30_jsz" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Agassiz, Alexander,
+            1835-1910</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Bowditch, Henry I.
+              (Henry Ingersoll), 1808-1892</persname></origination>
+          <origination label="Creator"><persname role="crp">Crane, Thomas Frederick,
+              1844-1927</persname></origination>
+          <origination label="Creator"><persname role="crp">Crawford, Samuel Wylie,
+              1827-1892</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Harley, John,
+              1833-1921</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Playfair, Lyon Playfair, Baron,
+              1818-1898</persname></origination>
+          <origination label="Creator"><persname role="crp">Schuyler, Louisa
+            Lee</persname></origination>
+          <origination label="Creator"><persname role="crp">Stillé, Alfred,
+            1813-1900</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Thomas, Edith Matilda,
+              1854-1925</persname></origination>
+          <origination label="Creator"><persname role="crp">Thomas, T. Gaillard (Theodore Gaillard),
+              1832-1903</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1887/1889"
+            type="inclusive">1887-1889</unitdate>
+          <physdesc id="aspace_314c4b1729e343a1746a4b91b1b8ccca"
+            label="General Physical Description note"><extent>32 items</extent></physdesc>
+          <container id="aspace_0ac70784b6c53b7f4133d567c1a06b0f" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_9bb44b5ba421afc0cedb1822754e1036">
+          <head>Scope and Contents</head>
+          <p>Correspondents include T. Gaillard Thomas, Oliver Wendell Holmes, George Meade, Henry
+            I. Bowditch, Alfred Stillé, Lyon Playfair, Alexander Agassiz, J. William Smith, Jonathan
+            Hutchinson, Thomas Frederick Crane, Anna Eliot Ticknor, Solomon Solis Crane, Edith
+            Matilda Thomas, Florence K. Howland, Louisa Lee Schuyler, Catharine C. Hunt, Samuel
+            Wylie Crawford, W. W. Storey, and John Harley.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref32_1vo" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Billings, John S. (John Shaw),
+              1838-1913</persname></origination>
+          <origination label="Creator"><persname role="crp">Clark, Thomas M. (Thomas March),
+              1812-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Gould, Benjamin Apthorp,
+              1824-1896</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Meigs, John Forsyth,
+              1848-1924</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Thomas, Edith Matilda,
+              1854-1925</persname></origination>
+          <origination label="Creator"><persname role="crp">Tollemache, Beatrix
+            L.</persname></origination>
+          <origination label="Creator"><persname role="crp">Tuke, Daniel Hack,
+            1827-1895</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n80033936" role="crp" source="naf"
+              >Woodberry, George Edward, 1855-1930</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1890/1890"
+            type="inclusive">1890</unitdate>
+          <physdesc id="aspace_36b844b1edee687c9a1febc177b0753a"
+            label="General Physical Description note"><extent>16 items</extent></physdesc>
+          <container id="aspace_78746cf3370080dbc1f8ba4dcd2b4c76" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_06f89414c9ed928f5fc3eee3e6ceb9f1">
+          <head>Scope and Contents</head>
+          <p>Correspondents include John Forsyth Meigs, Thomas Schuyler, Mitchell Henry, Daniel Hack
+            Tuke, Beatrix Tollemache, Benjamin Apthorp Gould, George Edward Woodbury, John Shaw
+            Billings, Oliver Wendell Holmes, T. M. Clark, William Farrar Smith, Edith Matilda
+            Thomas, and Asaph Hall.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref34_3gl" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Billings, John S. (John Shaw),
+              1838-1913</persname></origination>
+          <origination label="Creator"><persname role="crp">Buzzard, Thomas,
+            1831-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Clark, Thomas M. (Thomas March),
+              1812-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Crawford, Samuel Wylie,
+              1827-1892</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Gairdner, W. T. (William
+              Tennant), Sir, 1824-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Kronecker, Hugo,
+            1839-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Moore, Bloomfield H., Mrs.,
+              1824-1899</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Thomas, Edith Matilda,
+              1854-1925</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n80033936" role="crp" source="naf"
+              >Woodberry, George Edward, 1855-1930</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1891/1891"
+            type="inclusive">1891</unitdate>
+          <physdesc id="aspace_f62800cf7f705265a233a98a1a77b005"
+            label="General Physical Description note"><extent>24 items</extent></physdesc>
+          <langmaterial id="aspace_dcf12c3493db39978d1259ac435287d3">Contains two letters in
+            German.</langmaterial>
+          <container id="aspace_b088d986ccaca1827b3d4f0a8ccb002f" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_3a0e7d417c596c28ea1ecbba7d59a1a3">
+          <head>Scope and Contents</head>
+          <p>Correspondents include J. C. Daily, John Shaw Billings, Thomas Schuyler, Edith Matilda
+            Thomas, Anna Eliot Ticknor, Thomas March Clark, George Edward Woodberry, Hugo Kronecker,
+            William Tennant Gairdner, Thomas Frederick Crane, Thomas Buzzard, Benjamin Ball, W.
+            Kühne, Thomas Hugh Bryant, Clara Jessup Moore, W. McCormac, and Samuel Wylie
+            Crawford.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref38_2gi" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Barbour, B. Johnson (Benjamin Johnson),
+              1821-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Claiborne, John Herbert,
+              1828-1905</persname></origination>
+          <origination label="Creator"><persname role="crp">Dawbarn, Robert H. M. (Robert Hugh
+              Mackay), 1860-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Gilman, Daniel C. (Daniel Coit),
+              1831-1908</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Marcy, Henry O. (Henry Orlando),
+              1837-1924</persname></origination>
+          <origination label="Creator"><persname role="crp">Moore, Charles Leonard,
+            1854-</persname></origination>
+          <origination label="Creator"><persname role="crp">Scudder, Horace Elisha,
+              1838-1902</persname></origination>
+          <origination label="Creator"><persname role="crp">Suydam, J. Howard (John Howard),
+              1832-1908</persname></origination>
+          <origination label="Creator"><persname role="crp">Trumbull, H. Clay (Henry Clay),
+              1830-1903</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1892/1892"
+            type="inclusive">1892</unitdate>
+          <physdesc id="aspace_b87af8cb44c1e97d2d5ed84211ff1f76"
+            label="General Physical Description note"><extent>43 items</extent></physdesc>
+          <container id="aspace_0dbb94470451c9754ee10308d6cb65a6" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_2919ab9965004db00d5775290bbe1a7e">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Gilbert H. Stewart, A. H. Mason, Francis Palgrave, J. Howard
+            Suydam, Aleide Beets (to Mrs. Mitchell), Robert H. M. Dawbarn, B. Johnson Barbour,
+            Arthur Young, William W. Polk, A. T. Chur, Florence K. Howland, Horace Elisha Scudder,
+            Charles Leonard Moore, Mrs. John D. Early, Oliver Wendell Holmes, Henry Clay Trumbull,
+            Emily B. Peck, John Herbert Claiborne, Mrs. J. W. McElravy, Isaac H. Cathier(?), Henry
+            O. Marcy, George E. Gibbon, Dickson, Daniel C. Gilman, and J. M. Ashley.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref40_f71" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Agassiz, Alexander,
+            1835-1910</persname></origination>
+          <origination label="Creator"><persname role="crp">Brown-Séquard, Charles-Edouard,
+              1817-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Corbett, Julian Stafford,
+              1854-1922</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp">Lounsbury, Thomas R.,
+              1838-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Moore, Charles Leonard,
+            1854-</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Thomas, Edith Matilda,
+              1854-1925</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <physdesc altrender="whole"><extent altrender="materialtype spaceoccupied">19
+              items</extent></physdesc>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1893/1893"
+            type="inclusive">1893</unitdate>
+          <container id="aspace_51c916bfe383c1d38f8dd30bab79107b" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_f86bd86aa2488148a4adffac4f27bb72">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Anna Eliot Ticknor, Edith M. Thomas, Oliver Wendell Holmes,
+            Charles Leonard Moore, Julian Stafford Corbett, T. R. Lounsbury, H. B. Whipple, Francis
+            C. Lowell, A. Bruce-Joy, Charles-Eduoard Brown-Séquard, A. [Alexander] Biddle, and
+            Alexander Agassiz (to Mrs. Mitchell).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref42_ewx" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Blaikie, John
+            Arthur</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Corbett, Julian Stafford,
+              1854-1922</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Holmes, Oliver Wendell,
+              1809-1894</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Morris, Harrison S. (Harrison Smith),
+              1856-1948</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Vernon, Horace Middleton,
+              1870-</persname></origination>
+          <physdesc altrender="whole"><extent altrender="materialtype spaceoccupied">14
+              items</extent></physdesc>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1894/1894"
+            type="inclusive">1894</unitdate>
+          <container id="aspace_e8452c0942446122f41646c49f80a5ab" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_8dd2863a24d8d0ba4b314b635974fa21">
+          <head>Scope and Contents</head>
+          <p>Correspondents include William Farrar Smith, Elizabeth Fuller Eliott Drake, Oliver
+            Wendell Holmes, Harrison S. Morris, Julian Stafford Corbett, Hermann Weber, T. Lauder
+            Brunton, Horace Middleton Vernon, Louisa E. Lawrence, Coleman Sellers, and John Arthur
+            Blaikie.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref44_dfb" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Blaikie, John
+            Arthur</persname></origination>
+          <origination label="Creator"><persname role="crp">Corbett, Julian Stafford,
+              1854-1922</persname></origination>
+          <origination label="Creator"><persname role="crp">Duckworth, Dyce, Sir,
+              1840-1928</persname></origination>
+          <origination label="Creator"><persname role="crp">Fayrer, Joseph, Sir,
+              1824-1907</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Fields, Annie,
+              1834-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Fraser, Thomas R. (Thomas Richard),
+              1841-1920</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Gairdner, W. T. (William
+              Tennant), Sir, 1824-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Meigs, James Aitken,
+              1829-1879</persname></origination>
+          <origination label="Creator"><persname role="crp">Moore, Charles Leonard,
+            1854-</persname></origination>
+          <origination label="Creator"><persname role="crp">Morris, Harrison S. (Harrison Smith),
+              1856-1948</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Thomas, Edith Matilda,
+              1854-1925</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n80033936" role="crp" source="naf"
+              >Woodberry, George Edward, 1855-1930</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1895/1895"
+            type="inclusive">1895</unitdate>
+          <physdesc id="aspace_1e3a57cd57d6de871fa87ee2a9783444"
+            label="General Physical Description note"><extent>26 items</extent></physdesc>
+          <container id="aspace_f9f6c4acf1dcd28f7aedb066bdc2122a" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_b9e1bb6db2a90e55cb0642ee098ace7d">
+          <head>Scope and Contents</head>
+          <p>Correspondents include John Forsyth Meigs, Louisa E. Lawrence, Joseph Fayrer, William
+            Tennant Gairdner, Thomas Richard Fraser, Coleman Sellers, Charles Leonard Moore, John
+            Arthur Blaikie, Anna Eliot Ticknor, Edith Matilda Thomas, Annie Fields, Julian Stafford
+            Corbett, George Edward Woodberry, Harrison S. Morris, Blennshapett, Agnes Irwin, John
+            Kirkpatrick, E. Marion Bryce, Dyce Duckworth, [Horace], and William Farrar Smith.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref46_qoz" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Acland, Henry W. (Henry Wentworth),
+              1815-1900</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Doane, William Croswell,
+              1832-1913</persname></origination>
+          <origination label="Creator"><persname role="crp">Fraser, Thomas R. (Thomas Richard),
+              1841-1920</persname></origination>
+          <origination label="Creator"><persname role="crp">Gilman, Daniel C. (Daniel Coit),
+              1831-1908</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Maury, Dabney Herndon,
+              1822-1900</persname></origination>
+          <origination label="Creator"><persname role="crp">Moore, Charles Leonard,
+            1854-</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Warren, John Collins,
+              1842-1927</persname></origination>
+          <origination label="Creator"><persname role="crp">Wistar, Isaac J. (Isaac Jones),
+              1827-1905</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n80033936" role="crp" source="naf"
+              >Woodberry, George Edward, 1855-1930</persname></origination>
+          <origination label="Creator"><persname role="crp">Yeo, I. Burney (Isaac Burney),
+              1835-1914</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1896/1896"
+            type="inclusive">1896</unitdate>
+          <physdesc id="aspace_eaea4004156f1c59c52877d451872001"
+            label="General Physical Description note"><extent>22 items</extent></physdesc>
+          <container id="aspace_6c933ac2ef85c36aa4ad1a160dd1eaef" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_c4b57843250b6f4311735439e35263e7">
+          <head>Scope and Contents</head>
+          <p>Correspondents include T. Lauder Brunton, Agnes Irwin, I. Burney Yeo, Dabney Herndon
+            Maury, Emily Hare, Thomas Richard Fraser, William Croswell Doane, Henry Thompson, Daniel
+            C. Gilman, William Farrar Smith, W. H. Welch, Charles Leonard Moore, Henry W. Acland,
+            Isaac Jones Wistar, John Collins Warren, George Edward Woodberry, John A. Kasson, Jane
+            Marsh Parker, and John T. Morse.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref48_pbv" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Allen, Edward Jay,
+            1830-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Buck, Albert H. (Albert Henry),
+              1842-1922</persname></origination>
+          <origination label="Creator"><persname role="crp">Champlin, John Denison,
+              1834-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Duckworth, Dyce, Sir,
+              1840-1928</persname></origination>
+          <origination label="Creator"><persname role="crp">Eggleston, George Cary,
+              1839-1911</persname></origination>
+          <origination label="Creator"><persname role="crp" source="naf">Gairdner, W. T. (William
+              Tennant), Sir, 1824-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Gates, Lewis E. (Lewis Edwards),
+              1860-1924</persname></origination>
+          <origination label="Creator"><persname role="crp">Gibbs, Wolcott,
+            1822-1908</persname></origination>
+          <origination label="Creator"><persname role="crp">Lister, Joseph, Baron,
+              1827-1912</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Wistar, Isaac J. (Isaac Jones),
+              1827-1905</persname></origination>
+          <origination label="Creator"><persname role="crp">Yarnall, Ellis,
+            1817-1905</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1897/1897"
+            type="inclusive">1897</unitdate>
+          <physdesc id="aspace_6b11fade57bbbb7f3c6fda4c8af39f91"
+            label="General Physical Description note"><extent>27 items</extent></physdesc>
+          <container id="aspace_ad8aaead77144b2059f5cc35ce6201a8" label="Mixed Materials" type="box"
+            >1</container>
+        </did>
+        <scopecontent id="aspace_b1deb89fde032c707a3e2c23ee5da990">
+          <head>Scope and Contents</head>
+          <p>Correspondents include William Farrar Smith, Joseph Lister, William Tennant Gairdner,
+            William Allan Neilson, Edward Jay Allen, Lewis Edwards Gates, S. D. Irwin, A. B. Bayes,
+            T. Lauder Brunton, Dyce Duckworth, Benjamin Franklin Stevens, John Denison Champlin,
+            Helen A. Hawley, George Cary Eggleston, Ellis Yarnall, Isaac Jones Wistar, J. Sterling
+            Morth, Wolcott Gibbs, Dana, Albert Henry Buck, Felix F. Schilling, and Alma Parker
+            [Pruse?].</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref50_h4g" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Corbett, Julian Stafford,
+              1854-1922</persname></origination>
+          <origination label="Creator"><persname role="crp">Doane, William Croswell,
+              1832-1913</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Fields, Annie,
+              1834-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Hutchinson, Thomas,
+            1856-1938</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Trumbull, Sarah
+            Heywood</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n80033936" role="crp" source="naf"
+              >Woodberry, George Edward, 1855-1930</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1898/1898"
+            type="inclusive">1898</unitdate>
+          <physdesc id="aspace_e7116a3700bc7d449f63479ea426db40"
+            label="General Physical Description note"><extent>24 items</extent></physdesc>
+          <container id="aspace_67f6ada8ef727bab19a0ac5f0c0dada2" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_6df1c82bea253bd661ee382715cde1be">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Alice Wright Eaton, George Edward Woodberry, Caroline E.
+            Stephen, Emma A. Edwards, Saul W. Whitman, Sarah Wilson Butts, Julia E. Test, Agnes
+            Irwin, William Croswell Doane, Henry M. Simpson, Lily Millet, Sarah Heywood Trumbull,
+            Thomas Stewardson, Robert L. Winkley, Julian Stafford Corbett, Paul Lemperly, Catherine
+            K. Meredith, Thomas Schuyler, Thomas Hutchinson, M. Wedgwood, and Annie Fields</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref52_0am" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Acland, Sarah Angelina,
+              1849-1930</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Agassiz, Elizabeth Cabot
+              Cary, 1822-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Ainger, Alfred,
+            1837-1904</persname></origination>
+          <origination label="Creator"><persname role="crp">Allbutt, T. Clifford (Thomas Clifford),
+              1836-1925</persname></origination>
+          <origination label="Creator"><persname role="crp">Brownson, Willard H. (Willard Herbert),
+              1845-1935</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Elcho, Mary,
+            1862-1937</persname></origination>
+          <origination audience="internal" label="Creator"><persname role="crp">Fields, Annie,
+              1834-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Jacobi, Mary Putnam,
+              1842-1906</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Tollemache, Beatrix
+            L.</persname></origination>
+          <origination label="Creator"><persname role="crp">Tollemache, Lionel A. (Lionel Arthur),
+              1838-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Trevelyan, George Otto,
+              1838-1928</persname></origination>
+          <origination label="Creator"><persname authfilenumber="n80033936" role="crp" source="naf"
+              >Woodberry, George Edward, 1855-1930</persname></origination>
+          <origination label="Creator"><persname role="rcp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1899/1900"
+            type="inclusive">1899-1900</unitdate>
+          <physdesc id="aspace_a93e7d52d4a550b3151d1f09f3235967"
+            label="General Physical Description note"><extent>33 items</extent></physdesc>
+          <container id="aspace_5cd65ec615273fdab472c15a531392fa" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_0ee8bedb0230cf9fe975333927db2897">
+          <head>Scope and Contents</head>
+          <p>Correspondents include William Markby, John S. Goodwin, William Farrar Smith, S. D.
+            Irwin, Alfred Ainger, Edward Willard, Lionel A. Tollemache, George Otto Trevelyan,
+            Beatrix L. Tollemache, Mary Elcho, Sarah Angelina Acland, George Edward Woodberry, Annie
+            Fields, Elizabeth Cabot Cary Agassiz, Louisa E. Lawrence, Catherine K. Meredith,
+            Alexander R. Becker, Eleanor Jay Schieffelin, T. Lauder Brunton, Mary Putnam Jacobi, T.
+            Clifford Allbutt, J. S. Carpenter, Willard H. Brownson, and William Osler
+            (recipient).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref54_mtr" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Ainger, Alfred,
+            1837-1904</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Wendell, Barrett,
+            1855-1921</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1901/1901"
+            type="inclusive">1901</unitdate>
+          <physdesc id="aspace_d39b61844cb5e70ea390528936deb9d2"
+            label="General Physical Description note"><extent>10 items</extent></physdesc>
+          <container id="aspace_96c76c00cc612f980dae288cfe5632ad" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_bf2fe8b65f56f464169c0c40da6ceb63">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Moncure Biddle, Barrett Wendell, K. F. Horwill, Louisa E.
+            Lawrence, William Farrar Smith, Lawrence J. Burpee, and Alfred Ainger.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref58_tan" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp" source="ingest">Agassiz, Elizabeth Cabot
+              Cary, 1822-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Alexander, Edward Porter,
+              1835-1910</persname></origination>
+          <origination label="Creator"><corpname role="crp">Century Company</corpname></origination>
+          <origination label="Creator"><persname role="crp">Clark, Thomas M. (Thomas March),
+              1812-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Corbett, Julian Stafford,
+              1854-1922</persname></origination>
+          <origination label="Creator"><persname role="crp">Crichton-Browne, James,
+              1840-1938</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Maxwell, Patrick,
+            1826-1906</persname></origination>
+          <origination label="Creator"><persname role="crp">McQueen, J. W. (John
+            Withers)</persname></origination>
+          <origination label="Creator"><persname role="crp">Scott, C. P. G. (Charles Payson Gurley),
+              1853-1936</persname></origination>
+          <origination label="Creator"><persname role="crp">Scott, Frank Hall,
+            1848-1912</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, Joseph Lindon,
+              1863-1950</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="rcp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1902/1902"
+            type="inclusive">1902</unitdate>
+          <physdesc id="aspace_f04c582f17107d35853eda5627d6f756"
+            label="General Physical Description note"><extent>25 items</extent></physdesc>
+          <container id="aspace_06094945241696f46a8bdaa93dceb79e" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_b3f2da7a30ed7d8f0198ae9512927a07">
+          <head>Scope and Contents</head>
+          <p>Correspondents include William Farrar Smith, Joseph Wheeler, James Crichton-Browne,
+            Philip Schuyler, Lily Millet, Frank H. Scott (The Century Co.), Lyle Eastman (Mrs. Henry
+            L. Eastman), W. D. McKinley, D. B. Ogden, George C. Wilkins (to Theodore N. Ely),
+            General Patrick Maxwell, Winfield Scott Meehan, J. W. McQueen, Julian Stafford Corbett,
+            Edward Porter Alexander, E. W. Lummis, Elizabeth Cabot Cary Agassiz, Thomas March Clark,
+            Louisa E. Lawrence, Charles P. G. Scott, Joseph Lindon Smith, and William Osler
+            (recipient).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref60_ysa" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Baer, George F. (George Frederick),
+              1842-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Brinton, John H. (John Hill),
+              1832-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Brownson, Willard H. (Willard Herbert),
+              1845-1935</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Claiborne, John Herbert,
+              1828-1905</persname></origination>
+          <origination label="Creator"><persname role="crp">Flexner, Simon,
+            1863-1946</persname></origination>
+          <origination label="Creator"><corpname role="crp">Free Library of
+            Philadelphia</corpname></origination>
+          <origination label="Creator"><persname role="crp">Hutchinson, Thomas,
+            1856-1938</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">McKim, Charles Follen,
+              1847-1909</persname></origination>
+          <origination label="Creator"><persname role="crp">Noguchi, Hideyo,
+            1876-1928</persname></origination>
+          <origination label="Creator"><persname role="crp">Rosengarten, J. G. (Joseph George),
+              1835-1921</persname></origination>
+          <origination label="Creator"><persname role="crp">Trevelyan, George Otto,
+              1838-1928</persname></origination>
+          <origination label="Creator"><corpname role="crp">University of Pennsylvania.
+              Trustees</corpname></origination>
+          <origination label="Creator"><persname role="crp">Yarnall, Ellis,
+            1817-1905</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1903/1903"
+            type="inclusive">1903</unitdate>
+          <physdesc id="aspace_cc69ccf87506c5c03cd9cad4165789c3"
+            label="General Physical Description note"><extent>18 items</extent></physdesc>
+          <container id="aspace_b1487d22a0b47deaa076389519277d85" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_3ed12e277850684c5a8219903cbd4c39">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Fannie C. Tucker, John Thomson (Free Library of Philadelphia),
+            J. G. Rosengarten (Free Library of Philadelphia), [Simon] Flexner (recipient), Thomas
+            Hutchinson, George F. Baer, Ellis Yarnall, Jesse B. Burk (University of Pennsylvania
+            Board of Trustees), George Otto Trevelyan, Willard H. Brownson, John Hill Brinton,
+            Hideyo Noguchi, T. Lauder Brunton, Charles F. McKim, Louisa E. Lawrence, and John
+            Herbert Claiborne.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref62_umi" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Atlee, Walter F. (Walter Franklin),
+              1828-1910</persname></origination>
+          <origination label="Creator"><persname role="crp">Billings, John S. (John Shaw),
+              1838-1913</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Ford, Worthington Chauncey,
+              1858-1941</persname></origination>
+          <origination label="Creator"><persname role="crp">Hudson, James F. (James Fairchild),
+              1846-1915</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Lounsbury, Thomas R.,
+              1838-1915</persname></origination>
+          <origination label="Creator"><persname role="crp">Magnan, V. (Jacques Joseph Valentin),
+              1835-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Noguchi, Hideyo,
+            1876-1928</persname></origination>
+          <origination label="Creator"><persname role="rcp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Solis-Cohen, Solomon,
+              1857-1948</persname></origination>
+          <origination label="Creator"><persname role="crp">Trevelyan, George Otto,
+              1838-1928</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1904/1904"
+            type="inclusive">1904</unitdate>
+          <physdesc id="aspace_185257920f9b8686af19a96fe03d1317"
+            label="General Physical Description note"><extent>21 items</extent></physdesc>
+          <container id="aspace_ccd73c800a04977b416de13fe3b9561a" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_dbd5019c65ea688b8bdac38c490a710c">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Margaret P. Givens, John Lee Carroll, John Shaw Billings, J. W.
+            Holland, George Otto Trevelyan, T. R. Lounsbury, Louisa E. Lawrence, Joseph Packard,
+            Hideyo Noguchi, Walter F. Atlee, Elisha Root, [Valentin] Magnan (in French), William
+            Osler (recipient), T. Lauder Brunton, Solomon Solis Cohen (typescript copy, addressed to
+            William Osler), Kate Cabill Claiborne, James Fairchild Hudson, and Worthington Chauncey
+            Ford.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref64_8yx" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Alden, Henry Mills,
+            1836-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Durand, H. Mortimer (Henry Mortimer),
+              1850-1924</persname></origination>
+          <origination label="Creator"><persname role="crp">Flügel, Ewald,
+            1863-1914</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Müller, W. Max (Wilhelm Max),
+              1862-1919</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Sternburg, Hermann Speck von, Freiherr,
+              1852-1908</persname></origination>
+          <origination label="Creator"><persname role="crp">Wendell, Barrett,
+            1855-1921</persname></origination>
+          <origination label="Creator"><persname role="crp">Wormeley, Katharine
+            Prescott</persname></origination>
+          <origination label="Creator"><persname role="crp">Yarnall, Ellis,
+            1817-1905</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1905/1905"
+            type="inclusive">1905</unitdate>
+          <physdesc id="aspace_da5c280f16a048a062787152348eb369"
+            label="General Physical Description note"><extent>18 items</extent></physdesc>
+          <container id="aspace_a9aa65dbb4cfe84583bc68cf75c6dee9" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_945d61916ef3467e8204180a7f878a99">
+          <head>Scope and Contents</head>
+          <p>Correspondents include W. Max Müller, Barrett Wendell, Ewald Flügel, Hermann Speck von
+            Sternburg, Henry Mortimer Durand, Louisa E. Lawrence, William Osler, Henry Mills Alden,
+            Ellis Yarnall, T. Lauder Brunton, and Katharine Prescott Wormeley.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref66_kyu" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Chapman, John Jay,
+            1862-1933</persname></origination>
+          <origination label="Creator"><persname role="crp">Doane, William Croswell,
+              1832-1913</persname></origination>
+          <origination label="Creator"><persname role="crp">Head, Henry,
+            1861-1940</persname></origination>
+          <origination label="Creator"><persname role="crp">Horsbrugh, Boyd Robert,
+              1871-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Jusserand, J. J. (Jean Jules),
+              1855-1932</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Scott, Frank Hall,
+            1848-1912</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1906/1907"
+            type="inclusive">1906-1907</unitdate>
+          <physdesc id="aspace_f11c6aa6f20c034d3b63d00cd3c8c806"
+            label="General Physical Description note"><extent>35 items</extent></physdesc>
+          <container id="aspace_b66f3c60de356e7611f0b83dfe1e9d28" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_23a12f1985e87f25d23bb6007a9b07fa">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Henry Head, Louisa E. Lawrence, Frank H. Scott, Ewald Flügel,
+            Matilda Markoe, W. C. Doane, J. J. Jusserand, Alexander Smith, William Osler, Agnes
+            Irwin, G. G. Coulton, John Jay Chapman, Boyd Horsbrugh, and Porter(?) Schwartz</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref68_tqc" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Beevor, Charles, E. (Charles Edward),
+              1854-1908</persname></origination>
+          <origination label="Creator"><persname role="crp">Ferrier, David,
+            1843-1928</persname></origination>
+          <origination label="Creator"><persname role="crp">Kelly, Howard A. (Howard Atwood),
+              1858-1943</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Learned, Marion Dexter,
+              1857-1917</persname></origination>
+          <origination label="Creator"><corpname role="crp">Macmillan &amp;
+            Co</corpname></origination>
+          <origination label="Creator"><persname role="crp">McMaster, John Bach,
+              1852-1932</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Peterson, William,
+            1856-1921</persname></origination>
+          <origination label="Creator"><corpname role="crp">Royal Society (Great
+            Britain)</corpname></origination>
+          <origination label="Creator"><persname role="crp">Scott, Frank Hall,
+            1848-1912</persname></origination>
+          <origination label="Creator"><persname role="crp">Waterhouse,
+            Elizabeth</persname></origination>
+          <origination label="Creator"><persname role="crp">Worcester, Elwood,
+            1862-1940</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1908/1908"
+            type="inclusive">1908</unitdate>
+          <physdesc id="aspace_fe74d94a2230e0384cf1abcd67cba565"
+            label="General Physical Description note"><extent>26 items</extent></physdesc>
+          <container id="aspace_9d1ec278669b9ffa903644fed8c76f4f" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_3812b4e8083e771365fd3faf9a33bfdd">
+          <head>Scope and Contents</head>
+          <p>Correspondents include George Barr Baker, MacMillan &amp; Co., Louisa E. Lawrence,
+            Frank H. Scott, Harriet L. Medbery, William Osler, Elwood Worcester, William Peterson,
+            David Ferrier, Charles Edward Beevor, Marion Dexter Learned, John Bach McMaster,
+            Elizabeth Waterhouse, Isabel Dodd, Howard Atwood Kelly, John Rose Bradford (as Secretary
+            of the Royal Society), and William H. Bennett (Incorporated Institute of Hygiene,
+            London).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref70_mn8" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Jones, J.
+            Levering</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Mitchell, John K. (John Kearsley),
+              1859-1917</persname></origination>
+          <origination label="Creator"><persname role="crp">Scott, Frank Hall,
+            1848-1912</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1909/1909"
+            type="inclusive">1909</unitdate>
+          <physdesc id="aspace_8195c587251221fd86d97094e7b72212"
+            label="General Physical Description note"><extent>24 items</extent></physdesc>
+          <container id="aspace_cc2681695461fb4c5a4365bbd692ff72" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_986ef01d367db67a05d3e9163a67bd21">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Henry Schofield, W. Markby, Frank H. Scott, Agnes Irwin, James
+            Tyson, J. M. B., J. Levering Jones, Louisa E. Lawrence, E. Waterhouse, Margaret Liddell,
+            Francis Galton, T. Lauder Brunton, John Kearsley Mitchell, A. B. MacCullum, Robert
+            Simpson Woodward, and W. H. Welch.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref72_iqm" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Baer, George F. (George Frederick),
+              1842-1914</persname></origination>
+          <origination label="Creator"><persname role="crp">Billings, John S. (John Shaw),
+              1838-1913</persname></origination>
+          <origination label="Creator"><persname role="crp">Brunton, T. Lauder (Thomas Lauder),
+              1844-1916</persname></origination>
+          <origination label="Creator"><persname role="crp">Flexner, Simon,
+            1863-1946</persname></origination>
+          <origination label="Creator"><persname role="crp">Irwin, Agnes,
+            1841-1914</persname></origination>
+          <origination label="Creator"><persname role="crp" rules="dacs" source="local">Lawrence,
+              Louisa E.</persname></origination>
+          <origination label="Creator"><persname role="crp">Morris, Harrison S. (Harrison Smith),
+              1856-1948</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Power, D'Arcy, Sir,
+            1855-1941</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1910/1910"
+            type="inclusive">1910</unitdate>
+          <physdesc id="aspace_eaec26185ed23df48fafbdc59877d3be"
+            label="General Physical Description note"><extent>25 items</extent></physdesc>
+          <container id="aspace_1e914a7026f88a208d7972d4a7fc2b45" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_2e3161f13976f2ebe60bac64cca0f525">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Matilda Markoe, A. B. MacCullum, Agnes Irwin, Henry Lee
+            Higginson, D'Arcy Power, John Shaw Billings, E. Waterhouse, Louisa E. Lawrence, Harrison
+            S. Morris, R. L. Agassiz, W. H. Welch, Henry Schofield, T. Lauder Brunton, William
+            Osler, Simon Flexner, and George F. Baer.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref74_d32" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Ashhurst, Richard Lewis,
+              1838-1911</persname></origination>
+          <origination label="Creator"><persname role="crp">Pennypacker, Isaac Rusling,
+              1852-1935</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1911/1911"
+            type="inclusive">1911</unitdate>
+          <physdesc id="aspace_b0a214e1a0c056a80f3db52b6f53b5b6"
+            label="General Physical Description note"><extent>15 items</extent></physdesc>
+          <container id="aspace_18ef73ccc52f7d9f28dafe54ee44fafd" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_d3321558deeff038851803f7322208ec">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Richard Lewis Ashhurst, F. R. Lombery, Elizabeth Fuller Elliot
+            Drake, Alexander MacKay Smith, Henry Lee Higginson, and Isaac Rusling Pennypacker.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref76_lsf" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Pennypacker, Isaac Rusling,
+              1852-1935</persname></origination>
+          <origination label="Creator"><persname role="crp">Trevelyan, George Otto,
+              1838-1928</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1912/1912"
+            type="inclusive">1912</unitdate>
+          <physdesc id="aspace_18e0d9f72bd7e0dd44edad4ba434f217"
+            label="General Physical Description note"><extent>12 items</extent></physdesc>
+          <container id="aspace_a0fa7225c4095c62ce65964e1b1e6c2a" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_a8b25399d314db56b764317ec601ae5c">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Isaac Rusling Pennypacker, Emily M. Deland, Theodore Marburg,
+            John Henry Kelley Shannahan, William B. Howland, George Otto Trevelyan, and Landon
+            Carter Gray.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref78_95k" level="file">
+        <did>
+          <origination label="Creator"><persname role="crp">Fisher, Sydney George,
+              1856-1927</persname></origination>
+          <origination label="Creator"><persname role="crp">Flick, Lawrence F. (Lawrence Francis),
+              1856-1938</persname></origination>
+          <origination label="Creator"><persname role="crp">Godlee, Rickman John, Sir,
+              1849-1925</persname></origination>
+          <origination label="Creator"><persname role="crp">Hubbard, Thomas H. (Thomas Hamlin),
+              1838-1915</persname></origination>
+          <origination label="Creator"><persname role="rcp">Mitchell, John K. (John Kearsley),
+              1859-1917</persname></origination>
+          <origination label="Creator"><persname role="crp">Morris, Harrison S. (Harrison Smith),
+              1856-1948</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Tucker, Beverley R. (Beverley Randolph),
+              1874-1945</persname></origination>
+          <origination label="Creator"><persname role="crp">Wheelock, John Hall,
+              1886-1978</persname></origination>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1913/1913"
+            type="inclusive">1913</unitdate>
+          <unitdate datechar="creation" normal="1915/1915" type="inclusive">1915</unitdate>
+          <physdesc id="aspace_fc2e1ff5e97ccdb91326fd0daa9a3858"
+            label="General Physical Description note"><extent>34 items</extent></physdesc>
+          <container id="aspace_e4161efb8dff448827356175bb2aef84" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_e189ab3059b82d739f7b3926440fe4a5">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Sydney George Fisher, Theodore J. Lewis, A. M. Carpenter, James
+            H. Wilson, Mary Stuart, John Hall Wheelock, Lawrence F. Flick, Thomas Hamlin Hubbard,
+            Harrison S. Morris, F. B. Gummer, William Thomas Manning, James Harrison Wilson, William
+            Osler, John F. Graff, Max L. Marghis, Rudolph Brinnow, Rickman John Godlee, W. L. Bliss,
+            and Beverley Randolph Tucker. All of the correspondence is from 1913, with the exception
+            of a typescript copy of a 1915 letter from Mitchell's son John K. Mitchell (1859–1917)
+            to Osler.</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_ref80_wmx" level="file">
+        <did>
+          <unittitle>Undated, A-M</unittitle>
+          <origination label="Creator"><persname role="crp" source="ingest">Agassiz, Elizabeth Cabot
+              Cary, 1822-1907</persname></origination>
+          <origination label="Creator"><persname role="crp">Alden, Henry Mills,
+            1836-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Flemming,
+            Harford</persname></origination>
+          <origination label="Creator"><persname role="crp">Jones, C. Handfield (Charles Handfield),
+              1819-1890</persname></origination>
+          <origination label="Creator"><persname role="crp">Lodge, George Cabot,
+              1873-1909</persname></origination>
+          <origination label="Creator"><persname role="crp">Meigs, John Forsyth,
+              1848-1924</persname></origination>
+          <container id="aspace_32b642fba6e82469ec9506884a1ecf9b" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_29f2a23ae5ff64e41a64ebb8358451d7">
+          <head>Scope and Contents</head>
+          <p>Correspondents include Elizabeth Cabot Cary Agassiz, Henry Mills Alden, Harriet S.
+            Blaire, Alice J. Bronson, Marianne Brinner, [J. H. or D. G.?] Brinton, Walter Buell,
+            Louisa [A. or N.?] Bullard, Charles H. [Cramp?], L. A. D. (?), Georgianna Hall, S. D.
+            Irwin, C. Handfield Jones, Martha G. Lindsay, George Cabot Lodge, [Lylela Lotulla?],
+            Elizabeth Marsh, Harriet Hare McClellan, S. C. McConnell, John Forsyth Meigs, and
+            Frances J. Morgan.</p>
+        </scopecontent>
+        <arrangement id="aspace_daf07743a7c4ca973811df18868f2666">
+          <head>Arrangement</head>
+          <p>Arranged alphabetically by last name.</p>
+        </arrangement>
+      </c01>
+      <c01 id="aspace_72cc592a2021e659b3991a0ff608e27e" level="file">
+        <did>
+          <unittitle>Undated, O-W</unittitle>
+          <origination label="Creator"><persname role="crp" source="ingest">Osler, William, Sir,
+              1849-1919</persname></origination>
+          <origination label="Creator"><persname role="crp">Schauffler, Robert Haven,
+              1879-1964</persname></origination>
+          <origination label="Creator"><persname role="crp">Smith, William Farrar,
+              1824-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Thomas, T. Gaillard (Theodore Gaillard),
+              1832-1903</persname></origination>
+          <origination label="Creator"><persname role="crp" source="ingest">Ticknor, Anna Eliot,
+              1823-1896</persname></origination>
+          <origination label="Creator"><persname role="crp">Wells, Spencer,
+            1818-1897</persname></origination>
+          <origination label="Creator"><persname role="crp">White, Frances Emily,
+              1832-1903</persname></origination>
+          <origination label="Creator"><persname role="crp">Worcester, Elwood,
+            1862-1940</persname></origination>
+          <container id="aspace_01f7a1c3458f23a86673cc564ef1e9c8" label="Mixed Materials" type="box"
+            >2</container>
+        </did>
+        <scopecontent id="aspace_c3d5681a3907e2b239e4e0013c4ef891">
+          <head>Scope and Contents</head>
+          <p>Correspondents include William Osler (including typescript copies of letters from
+            Mitchell to Osler), Miss Phelps, Angela L. Power, Morris Schaff, Robert Haven
+            Schauffler, Felix Schilling, Caroline Sinkler, William Farrar Smith, T. Gaillard Thomas,
+            Anna Eliot Ticknor, Thomas Spencer Wells, K. J. Wheaton, Frances Emily White, Florence
+            Wilkinson, Mary J. Merrick Williams, Kitty Wingate, and Elwood Worcester.</p>
+        </scopecontent>
+        <arrangement id="aspace_d1cfbe0f46e9cbae7daf34bb5e6484fc">
+          <head>Arrangement</head>
+          <p>Arranged alphabetically by last name.</p>
+        </arrangement>
+      </c01>
+      <c01 id="aspace_e296b797b1032e3793667d09d01ff37c" level="file">
+        <did>
+          <unittitle>Diplomas and certificates</unittitle>
+          <physdesc altrender="whole"><extent altrender="materialtype spaceoccupied">9
+              items</extent></physdesc>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1819/1878"
+            type="inclusive">1819-1878</unitdate>
+          <physdesc id="aspace_b249ba1c28b3d329b3c8d451bd93740f">oversize, 16 x 20 inches or
+            smaller</physdesc>
+          <langmaterial id="aspace_a13144c8bb8eb510ea7640820263ff6a">Materials in English, Latin,
+            and French.</langmaterial>
+          <container id="aspace_b407d9a84bff09c90c673134aaf22dbe" label="Mixed Materials"
+            type="oversize-folder">1</container>
+        </did>
+        <scopecontent id="aspace_f60ea004ffa19bf3d235c4a5935645a5">
+          <head>Scope and Contents</head>
+          <p>This folder includes John K. Mitchell diplomas and certificates from the Medical
+            Society of Philadelphia (membership, 1819), the American Philosophical Society
+            (membership, 1827), the Medical College of Philadelphia (doctor of medicine diploma,
+            1827), the Philadelphia College of Pharmacy (honorary fellowship, 1832), and la Société
+            Vésalienne (Brussels) (membership, 1843); and Silas Weir Mitchell diplomas and
+            certificates from the Academy of Natural Sciences of Philadelphia (membership, 1853),
+            St. Andrews Society, Pennsylvania (1857), the Boston Society of Natural History
+            (corresponding membership, 1861), and the Medical Society of London (1878).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_9bdc7f899e9ca140c9758af38e3a210a" level="file">
+        <did>
+          <unittitle>Diplomas and certificates</unittitle>
+          <physdesc altrender="whole"><extent altrender="materialtype spaceoccupied">16
+              items</extent></physdesc>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1881/1914"
+            type="inclusive">1881-1914</unitdate>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+            >undated</unitdate>
+          <physdesc id="aspace_33ad6d0aab55bb4c4fc6af3e8d766a95">oversize, 16 x 20 inches or
+            smaller</physdesc>
+          <langmaterial id="aspace_65ad35763f88dcb71cfddc4c514277fa">Materials in English, German,
+            Italian, and Latin.</langmaterial>
+          <container id="aspace_6c915fb2d8aeca5886d6422f88f2cced" label="Mixed Materials"
+            type="oversize-folder">2</container>
+        </did>
+        <scopecontent id="aspace_3941161150812bdb6fb4b993275d3bc4">
+          <head>Scope and Contents</head>
+          <p>This folder includes diplomas and certificates from the St. Andrews Society
+            (Pennsylvania) (resident membership, 1881), the Clinical Society of London (honorary
+            membership, 1889), Der Verein für innere Medizin in Berlin (1889), the Academy of
+            Sciences of the Institute of Bologna (2 items) (1894), the University of Edinburgh
+            (honorary doctorate, 1895), the Royal Medical and Chirurgical Society of London (1896),
+            the Maine Academy of Medicine and Science (honorary membership, 1897), the American
+            Electro-Therapeutic Association (honorary membership, 1903), the University of Aberdeen
+            (1906), the University of Toronto (honorary doctorate, 1906), Die Gesellschaft Deutscher
+            Nervenärzte (corresponding membership, 1909), the Navy League of the United States
+            (1909), Johns Hopkins University (honorary doctorate, 1912), the Royal Society (1914),
+            and the Museum of the University of Pennsylvania (undated).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_393db604d545c18efb69ad8eedd74a42" level="file">
+        <did>
+          <unittitle>Diplomas and certificates</unittitle>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1865/1891"
+            type="inclusive">1865-1891</unitdate>
+          <physdesc id="aspace_6a50ced92144cc64c894dd0dca21163b">oversize, between approximately 16
+            x 20 inches and 20 x 24 inches</physdesc>
+          <langmaterial id="aspace_6c706e771461a9017ff192be4d0ddaeb">Materials in English, Latin,
+            and Italian.</langmaterial>
+          <container id="aspace_23c4dee33567571b0809d1160e3d68a3" label="Mixed Materials"
+            type="oversize-folder">3</container>
+        </did>
+        <scopecontent id="aspace_079c5cc86c015a9546c891e86c10b6e0">
+          <head>Scope and Contents</head>
+          <p>This folder includes diplomas and certificates from the National Academy of Sciences
+            (U.S.) (membership, 1865), Pennsylvania Hospital (membership, 1854), the American
+            Philosophical Society (membership, 1862), New York Academy of Medicine (1874), the
+            Commonwealth of Pennsylvania (commission "to investigate and report on the laws of this
+            Commonwealth relating to insane persons", 1885), Harvard College (honorary doctorate,
+            1886), Reale Academia Medica de Roma (2 items) (1891).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_7b5105660198225ec022609d2d44cb4f" level="file">
+        <did>
+          <unittitle>Diplomas and certificates</unittitle>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1896/1911"
+            type="inclusive">1896-1911</unitdate>
+          <physdesc id="aspace_e773a723a253bd291a784944fd28233c">oversize, between approximately 16
+            x 20 inches and 20 x 24 inches</physdesc>
+          <langmaterial id="aspace_62646132584cd0066ce4da3aded7568d">Materials in English and
+            Latin.</langmaterial>
+          <container id="aspace_bc6a61aeecc12b27524b9b8ad7a004b7" label="Mixed Materials"
+            type="oversize-folder">4</container>
+        </did>
+        <scopecontent id="aspace_2750e462ac1717a8d33b9582915a92af">
+          <head>Scope and Contents</head>
+          <p>This folder includes diplomas and certificates from Princeton University (honorary
+            doctorate, 1896), the Association for the Preservation of Virginia Antiquities (1899),
+            the Royal Society (London) (1908), the Royal Society of Literature of the United Kingdom
+            (fellowship, 1909), Jefferson Medical College of Pennsylvania (honorary doctorate,
+            1910), and the Medical Club of Philadelphia (membership, 1911).</p>
+        </scopecontent>
+      </c01>
+      <c01 id="aspace_1bed91f850eaee2426d4456aff51e292" level="file">
+        <did>
+          <unittitle>Diplomas and certificates</unittitle>
+          <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1819/1819"
+            type="inclusive">1819</unitdate>
+          <unitdate datechar="creation" normal="1850/1850" type="inclusive">1850</unitdate>
+          <unitdate datechar="creation" normal="1890/1908" type="inclusive">1890-1908</unitdate>
+          <physdesc id="aspace_abe7d5b4451fb00ad1f4561262e1b218">oversize, between approximately 20
+            x 24 inches and 24 x 36 inches</physdesc>
+          <langmaterial id="aspace_163723dc5b0867bf712309e20a569f6c">Materials in English and
+            Latin.</langmaterial>
+          <container id="aspace_8b608ac00dc880b1c4ab085da3bcb827" label="Mixed Materials"
+            type="oversize-folder">5</container>
+        </did>
+        <scopecontent id="aspace_ab9fa4ca206992290e554b2cef7062b0">
+          <head>Scope and Contents</head>
+          <p>This folder includes John K. Mitchell's University of Pennsylvania diploma (doctor of
+            medicine, 1819), and Silas Weir Mitchell's diplomas and certificates from Jefferson
+            Medical College of Pennsylvania (doctor of medicine, 1850), Philadelphia County Medical
+            Soceity (membership, 1879), American Academy in Rome (1905), University of Pennsylvania
+            (honorary degree, 1906), and the American Physio-Therapeutic Association (honorary
+            fellowship, 1908).</p>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>

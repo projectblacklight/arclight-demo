@@ -1,0 +1,3186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ead xmlns="urn:isbn:1-931666-22-9" xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="urn:isbn:1-931666-22-9 https://www.loc.gov/ead/ead.xsd">
+  <eadheader countryencoding="iso3166-1" dateencoding="iso8601" findaidstatus="published"
+    langencoding="iso639-2b" repositoryencoding="iso15511">
+    <eadid countrycode="US" mainagencycode="US-NcD" url="https://idn.duke.edu/ark:/87924/m13d70"
+      >uabaldwin</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper>Guide to the Alice Mary Baldwin Papers, 1863 - 1961
+          <num>UA.29.02.0055</num></titleproper>
+        <author>Processed by: Valerie Gillispie; machine-readable finding aid created by: Valerie
+          Gillispie</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher>David M. Rubenstein Rare Book &amp; Manuscript Library</publisher>
+        <p><date>2004</date></p>
+        <address>
+          <addressline>411 Chapel Drive</addressline>
+          <addressline>Duke University</addressline>
+          <addressline>Durham 27708</addressline>
+          <addressline>askRL@duke.edu</addressline>
+          <addressline>URL: <extptr xlink:href="https://library.duke.edu/rubenstein/"
+              xlink:show="new" xlink:title="https://library.duke.edu/rubenstein/"
+              xlink:type="simple"/></addressline>
+        </address>
+      </publicationstmt>
+      <notestmt>
+        <note>
+          <p>Aleph Number: <num type="aleph">003396388</num></p>
+        </note>
+      </notestmt>
+    </filedesc>
+    <profiledesc>
+      <creation>This finding aid was produced using ArchivesSpace on <date>2026-12-04 15:33:05
+          -0500</date>.</creation>
+      <langusage>English</langusage>
+      <descrules>Describing Archives: A Content Standard</descrules>
+    </profiledesc>
+    <revisiondesc>
+      <change>
+        <date>2014</date>
+        <item>Converted from dtd to schema, transformed with AT-import-fixer.xsl, and imported to
+          Archivists Toolkit</item>
+      </change>
+    </revisiondesc>
+  </eadheader>
+  <archdesc level="collection">
+    <did>
+      <repository>
+        <corpname>David M. Rubenstein Rare Book &amp; Manuscript Library</corpname>
+      </repository>
+      <unittitle>Alice Mary Baldwin papers</unittitle>
+      <origination label="Creator">
+        <persname source="ingest">Baldwin, Alice M. (Alice Mary), 1879-1960</persname>
+      </origination>
+      <unitid>UA.29.02.0055</unitid>
+
+      <physdesc altrender="whole">
+        <extent altrender="materialtype spaceoccupied">13.25 Linear Feet</extent>
+      </physdesc>
+      <unitdate datechar="creation" normal="1863/1961" type="inclusive">1863-1961</unitdate>
+      <abstract id="aspace_1ca5e7db64d38cdfbf5b3d1e966835f9" label="Abstract">Alice Mary Baldwin
+        (1879-1960) was a professor of history and administrator at the Woman's College of Duke
+        University for almost 25 years. She researched and published widely, made many speeches, and
+        served as a national advocate for women's education. The Alice Mary Baldwin Papers include
+        correspondence, personal materials, speeches, photographs, clippings, printed materials,
+        artifacts, and other materials documenting her personal and professional life. Major
+        subjects include women's education, women in higher education, administration of a woman's
+        college, vocational guidance, and employment for women. Baldwin's major research interest
+        was the colonial clergy in the United States, and she also took an active interest in
+        contemporary labor issues. Several organizations with which Baldwin took a major interest
+        were the U.S. Navy Waves, the American Association of University Women, the Southern School
+        for Workers, and the Duke University Woman's College as a whole. English.</abstract>
+      <langmaterial id="aspace_65b20c65961a9f6d0300b980f86fa990">English.</langmaterial>
+    </did>
+    <accessrestrict id="aspace_d046dba11c7759511a9b660f0e8ee176">
+      <head>Access Restrictions</head>
+      <p>Records, such as search committee files or others pertaining to employment where
+        individuals are identified, are closed for 70 years.</p>
+    </accessrestrict>
+    <userestrict id="aspace_d4cf36725fcbe0a8871d22e7612ef067">
+      <head>Use Restrictions</head>
+      <p>Copyright for Official University records is held by Duke University; all other copyright
+        is retained by the authors of items in these papers, or their descendants, as stipulated by
+        United States copyright law.</p>
+    </userestrict>
+    <prefercite id="aspace_f17157d20e4e0511fa6a9094bf7f3e90">
+      <head>Preferred Citation</head>
+      <p>[Identification of item], Alice Mary Baldwin Papers, University Archives, Duke
+        University.</p>
+    </prefercite>
+    <acqinfo id="aspace_01c40e36de9f148f1568517ae48f3f13">
+      <head>Provenance</head>
+      <p>The Alice Mary Baldwin Papers were received by the University Archives as a gift in 1955
+        (A48-2121); in 1960 (A60-234); in 1965 (A65-179, A67-65); in 1966 (A66-132); in 1972
+        (A72-31); and in 1973 (A73-136). Items were also received as a transfer in 1969
+        (A48-1831).</p>
+    </acqinfo>
+    <processinfo id="aspace_9ee5d83970aea5b3b7ed8f12997e4cf8">
+      <head>Processing Information</head>
+      <p>Processed by Valerie Gillispie</p>
+      <p>Completed June 11, 2004</p>
+      <p>Encoded by Valerie Gillispie, June 22, 2004</p>
+    </processinfo>
+    <bioghist id="aspace_6fc97918a0a2fe2a9f84f4317050c766">
+      <head>Biographical Note</head>
+      <p>[This biography was written by the Historical Society of North Carolina after the death of
+        Alice Mary Baldwin in 1960.]</p>
+      <p>Miss Baldwin was the eldest of the five children of the Reverend Fritz Walter and Sarah
+        Bingham Lyman Baldwin. She was born on January 24, 1879, at Lewiston, Maine, where her
+        father was head of the Latin School. Within a year her family moved to Massachusetts, and
+        when she was nine years of age her father accepted the pastorate of the Trinity
+        Congregational Church in East Orange, New Jersey, which he served until his retirement in
+        1915. Coming from a long line of Congregational ministers and educators, she grew up in a
+        family environment of strong religious, moral, and educational principles.</p>
+      <p>Following her graduation from a private school in East Orange, Miss Baldwin entered Bates
+        College in 1896, the Alma Mater of her father, and won the first prize of her class for
+        scholarship. After one year there she transferred to Cornell University, where she earned
+        membership in Phi Beta Kappa and graduated with a Bachelor of Arts degree in 1900, with a
+        major in history. During the next two years she was a graduate student and assistant in
+        history at Cornell. After receiving her master's degree there in June, 1902, she went on a
+        traveling fellowship to Europe for study at the Sorbonne and research in Sweden. She also
+        spent time in Germany and England. The subject of her master's thesis had been, "Gustavus
+        III of Sweden: A Study in Enlightened Despotism." </p>
+      <p>In December, 1903 she began teaching French, German, and English at the Glen Ridge (New
+        Jersey) High School. The following September she went to Fargo College, Fargo, North Dakota,
+        as Dean of Women and Instructor in History. In addition she also taught German and American
+        literature. She remained there only two years, going in 1906 to the Baldwin School at Bryn
+        Mawr, Pennsylvania, as Instructor of History. In 1912 she was appointed head of the
+        Department of History, and economics was added to her teaching schedule. During these years
+        she also studied in the graduate schools of Bryn Mawr College, Columbia University, and the
+        University of Pennsylvania, and the Teachers College of Columbia University.</p>
+      <p>She remained at the Baldwin School until 1921, when she took a leave of absence and entered
+        the University of Chicago to study toward the doctor's degree. She was a fellow in history,
+        and since she was specializing under Professor Andrew C. McLaughlin, she was his assistant.
+        Her second year there she was president of the Graduate Club.</p>
+      <p>In 1923 Miss Baldwin went as Acting Dean of Women to Trinity College in Durham, North
+        Carolina, for the summer. She had been given an assistantship in the history department of
+        the University of Chicago for the coming year which involved teaching. While she was at
+        Trinity President Few invited her to accept the position of Dean of Women and Assistant
+        Professor of History. Professor McLaughlin would have preferred that she become a permanent
+        member of the history department at Chicago, but since he saw no possibility of a woman
+        being added to the department in the foreseeable future, he encouraged her to accept
+        President Few's offer. She worked out an arrangement with the University of Chicago whereby
+        she might return to Trinity after teaching there only one semester on her assistant-ship. It
+        was in January, 1924, therefore, that she assumed her duties as Dean of Women and began
+        teaching history to two classes of freshman women. She was the first woman to have full
+        faculty status at Trinity College.</p>
+      <p>When she left Chicago she had only to finish her dissertation, which was on the New England
+        clergy and the American Revolution. This she did in time to graduate in June, 1926. Her
+        degree was awarded magna cum laude.</p>
+      <p>In December after Miss Baldwin returned to Trinity, James B. Duke signed the indenture
+        which provided for the expansion of that college into a major university. There was to be a
+        co-ordinate college for women among the several colleges to comprise Duke University. In
+        1926 Miss Baldwin was named Dean of the Woman's College, a post she held until she retired
+        in 1947. As dean it was her responsibility to help launch and administer the college, and to
+        her much credit is due for the high academic and social standards which it has
+        maintained.</p>
+      <p>Feeling that the position of a dean was strengthened by class-room and faculty connection,
+        Miss Baldwin continued to teach a section of the introductory course in history for a number
+        of years. Finally, however, her other responsibilities made it necessary for her to give up
+        teaching altogether.</p>
+      <p>In addition to her duties on the campus, Miss Baldwin held numerous offices in national,
+        state, and local organizations. Some of these organizations were: the National Association
+        of Deans of Women, the North Carolina Association of Deans, the American Association of
+        University Women, the League of Women Voters, the National Federation of Business and
+        Professional Women's Clubs, the North Carolina Art Society, and the North Carolina
+        Vocational Guidance Association. She was on the Durham Advisory Council of the North
+        Carolina Unemployment Compensation Committee, the Advisory Committee of the Southern Summer
+        School for Workers, and a director of the Alliance for the Guidance of Rural Youth. During
+        the second World War she served with seven other distinguished women educators of the United
+        States on the Educational Advisory Council which worked with the Bureau of Naval Personnel
+        in organizing and directing the WAVES. She was a member of several honorary organizations
+        other than Phi Beta Kappa, and of the Daughters of the American Revolution and the Colonial
+        Dames. Her professional memberships also included the American Historical Association and
+        the National Education Association.</p>
+      <p>One of Miss Baldwin's strong interests was the Historical Society of North Carolina. She
+        was a member of the group which revived and reorganized the Society in the fall of 1945. As
+        stated earlier, she served as its first president after the reorganization and her tactful,
+        energetic leadership was in no small way responsible for the successful rejuvenation of this
+        ancient and venerable body. Her presidential address on New Light Presbyterianism delivered
+        at Greensboro College in the fall of 1946 was a model of scholarly effort and lucid
+        presentation. Perhaps no member of the Society was more conscientious and regular in
+        attending meetings than she, and probably no one attended with more enthusiasm and
+        enjoyment.</p>
+      <p>Her writings include: The New England Clergy and the American Revolution, "The Clergy of
+        Connecticut in Revolutionary Days," "The Development and Place of the Co-ordinate College,"
+        "College Bound," and "The Woman's College As I Remember It," and contributions to various
+        magazines and to an unpublished history of the North Carolina State Division of the A.A.U.W.
+        At the time of her death she had almost completed a study of what women were reading in the
+        American Colonies before 1750.</p>
+      <p>As a tribute to her work in promoting higher education for women, and in recognition of her
+        many other achievements, the Class of 1943 of the Woman's College established the annual
+        Alice M. Baldwin Scholarship Fund. In 1946 she was awarded the degree of Doctor of Laws by
+        the Woman's College of the University of North Carolina, and two years after she retired
+        Duke University bestowed the same honor upon her. In 1958 she was presented the ninth annual
+        North Carolina Distinguished Service Award for Women by the chapter of the Chi Omega
+        sorority at the University of North Carolina.</p>
+      <p>Except for the first year and half of her retirement, Miss Baldwin spent the remainder of
+        her life in Durham. She continued to work as much as her health would permit in a number of
+        the organizations with which she was affiliated. She was also active in research and
+        writing. It was during this period that she wrote the history of the Woman's College.</p>
+      <p>Two days after her death memorial services were conducted in the Duke Chapel by her pastor,
+        Dr. Kelsey Regen of the First Presbyterian Church (there was no Congregational church in
+        Durham when she went there), and by her friend of many years, Dr. Hersey E. Spence,
+        Professor Emeritus of the Duke Divinity School. Her ashes were placed in the family plot at
+        Lenox, Massachusetts. In the memories of countless students, associates, and friends, Miss
+        Baldwin will continue to live as a woman of gracious dignity, unquestioned integrity, and
+        superior intellect, and characterized by a strong sense of duty, a compassion for mankind, a
+        fine appreciation of spiritual and artistic values, and an ardent love of life and nature.
+      </p>
+    </bioghist>
+    <scopecontent id="aspace_0e8d6efed3b6774e340a96bd72e37f71">
+      <head>Collection Overview</head>
+      <p> The Alice M. Baldwin Papers contain materials relating to Dean Baldwin's career as an
+        educator, historian, and administrator, especially during her tenure at Duke University. Her
+        papers include official, personal, and professional correspondence, printed matter,
+        photographs, clippings, and other materials concerning the development and administration of
+        the Woman's College at Duke University, the role of women's colleges in society, and the
+        activities of business and professional women. Correspondents include other women educators,
+        administrators of government offices and charitable and social organizations, former
+        students, and Duke University faculty and staff. Among the major subjects besides the
+        Woman's College are the Southern School for Workers, Inc., North Carolina and Southern labor
+        issues, the U.S. Navy Waves program, and the education of women in general. The collection
+        is organized into several series. The first series, Personal, includes documents related to
+        Baldwin's family, genealogy, and education. The second series, Correspondence, consists of
+        materials concerning her research and publications as well as general correspondence. Major
+        correspondents include Nora C. Chaffin, Charles C. Crittenden, Katherine E. Gilbert, Meta
+        Glass, Orie L. Hatcher, Louise McLaren, and Belle Rankin. The series is organized
+        chronologically.</p>
+      <p>The third series, the Alphabetical File, is the largest series of the collection, and
+        consists of professional and personal correspondence, student papers, and the office files
+        of Baldwin. The file is arranged alphabetically by subject. Among the organizations Baldwin
+        had an interest in were the American Association of University Women, the Institute of
+        Women's Professional Relations, the National Association of Deans of Women, and the North
+        Carolina Council of Women in Education. She also served on the boards of various state and
+        federal commissions and committees dealing with the role of women's colleges in society. Her
+        participation in the U.S. Navy Waves program is well-documented, as is her interest in the
+        Southern School for Workers and other progressive organizations. The fourth series is
+        Writings, which includes final versions, drafts and notes for a number of monographs and
+        articles. Included are extensive notes from her graduate research on New England clergy. Of
+        particular interest in this series is a 90-page manuscript, "The Woman's College As I
+        Remember It," Baldwin's account of her hiring as the first woman with faculty rank at Duke,
+        and the academic challenges involved in the establishment of the Coordinate College for
+        Women there.</p>
+      <p>The fifth series is Speeches and Addresses, and is comprised primarily of notecards used by
+        Baldwin in making presentations to a variety of groups. The next series is Photographs, and
+        includes photographs of a European trip and excursions to the New England shore, as well as
+        other personal photos. The sixth series is Clippings, and includes clippings on churches,
+        labor relations, and prohibition. The following series is Printed Materials, and consists of
+        several bound volumes, including the "Baldwin Annual" of the Baldwin School, dedicated to
+        Alice Mary Baldwin, and J.B. Rhine's New World of the Mind, dedicated to Baldwin by the
+        author. The final series, Artifacts, consists of two pins given to Baldwin Delta Gamma Kappa
+        and Phi Beta Kappa, and a key from Duke University's White Duchy. </p>
+    </scopecontent>
+    <arrangement id="aspace_222c830f154f97329edd807b47ef5f58">
+      <head>Arrangement Note</head>
+      <p>The original order of the Alice Mary Baldwin Papers was maintained whenever possible. Items
+        were placed in series in chronological or alphabetical order. Oversized materials have been
+        placed in oversized boxes; they are noted in the finding aid.</p>
+    </arrangement>
+    <relatedmaterial id="aspace_8ac4da81faace7b1debb42e8ca5441de">
+      <head>Related Material</head>
+      <p><archref><unittitle>Records of the Woman's College</unittitle><repository>Duke University
+            Archives</repository>
+        </archref></p>
+    </relatedmaterial>
+    <controlaccess>
+      <subject source="lcsh">Labor -- North Carolina</subject>
+      <genreform source="aat">Clippings (information artifacts)</genreform>
+      <subject source="lcsh">Vocational guidance</subject>
+      <subject source="lcsh">Women college administrators -- North Carolina</subject>
+      <subject source="lcsh">Women college administrators -- United States</subject>
+      <genreform authfilenumber="http://vocab.getty.edu/page/aat/300026695" source="aat">Photograph
+        albums</genreform>
+      <subject source="lcsh">Clergy -- United States</subject>
+      <genreform authfilenumber="300127104" source="aat">Photographic prints</genreform>
+      <genreform source="aat">Speeches</genreform>
+      <subject source="lcsh">Women -- Education (Higher) -- North Carolina -- Durham</subject>
+      <subject source="lcsh">Women -- Employment</subject>
+      <subject source="lcsh">Women in higher education -- North Carolina -- Durham</subject>
+      <corpname source="ingest">United States. Naval Reserve. Women's Reserve</corpname>
+      <corpname source="ingest">New York (N.Y.). Southern School for Workers, Inc.</corpname>
+      <corpname source="ingest">Duke University. Woman's College -- History</corpname>
+      <corpname source="ingest">American Association of University Women</corpname>
+      <persname source="ingest">Baldwin, Alice M. (Alice Mary), 1879-1960</persname>
+      <corpname source="ingest">Duke University. Woman's College</corpname>
+      <corpname source="ingest">Duke University -- Administration</corpname>
+    </controlaccess>
+    <dsc>
+      <c01 id="aspace_ref13_tqs" level="series">
+        <did>
+          <unittitle>Personal, 1862-1963</unittitle>
+        </did>
+        <scopecontent id="aspace_c9e9cfb250be91afdf27de02406e3aba">
+          <head>Scope and Contents note</head>
+          <p>The Personal series contains materials related to Baldwin's life outside of her Duke
+            career. It includes awards and honors, biographical information, materials pertaining to
+            her education, family and genealogical documents, and articles, tributes, and other
+            documents created after Baldwin's death in 1960. Other personal materials related to
+            this series may be found in the Photographs and the Artifacts series. Baldwin's writings
+            completed during her education are filed in the Education series. Materials are arranged
+            in alphabetical order.</p>
+        </scopecontent>
+        <c02 id="aspace_ref14_jnc" level="file">
+          <did>
+            <unittitle>Awards and Honors, 1946-1955, undated</unittitle>
+            <container id="aspace_450e3725f12cbfd85cfdb04301243cb5" label="Mixed Materials"
+              type="box">1</container>
+            <container id="aspace_5ab3c506275b709a5dea36b967ce2659"
+              parent="aspace_450e3725f12cbfd85cfdb04301243cb5" type="folder">1</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref15_bqn" level="file">
+          <did>
+            <unittitle>Biographical Information, 1934-1946, undated</unittitle>
+            <container id="aspace_20be9b2cc02015d76b88eba890e9f6de" label="Mixed Materials"
+              type="box">1</container>
+            <container id="aspace_16d485299e1f2824e539b46360080e9d"
+              parent="aspace_20be9b2cc02015d76b88eba890e9f6de" type="folder">2</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref16_4od" level="file">
+          <did>
+            <unittitle>Church Materials</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_64f46dbe2a3064c558945bd07a72ce6e" label="Mixed Materials"
+              type="box">1</container>
+            <container id="aspace_3345524fbbc4f2bc0aa789f46f1c64cd"
+              parent="aspace_64f46dbe2a3064c558945bd07a72ce6e" type="folder">3</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref17_f6w" level="file">
+          <did>
+            <unittitle>Composition Book in handwriting of Alice Mary Baldwin</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_f6a6dfc67aca64f415ecec69339f6741" label="Mixed Materials"
+              type="box">1</container>
+            <container id="aspace_5197d3c767a0668769b5098b4c945fee"
+              parent="aspace_f6a6dfc67aca64f415ecec69339f6741" type="folder">4</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref18_354" level="file">
+          <did>
+            <unittitle>Correspondence</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_8b18cc2d21b4d15c0c292074b401ec5f" label="Mixed Materials"
+              type="box">1</container>
+            <container id="aspace_399485c39aaab67b3fd22b71d2278c2a"
+              parent="aspace_8b18cc2d21b4d15c0c292074b401ec5f" type="folder">5</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref19_ena" level="subseries">
+          <did>
+            <unittitle>Education</unittitle>
+          </did>
+          <c03 id="aspace_ref20_fzv" level="file">
+            <did>
+              <unittitle>Assignments, 1922-1923, undated</unittitle>
+              <container id="aspace_878ca33fc25799f900da0c826c18b888" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_351e3138eafa7a931530775b78887659"
+                parent="aspace_878ca33fc25799f900da0c826c18b888" type="folder">6</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref21_7fb" level="file">
+            <did>
+              <unittitle>Bibliographies</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_fef087a5f5e99825ab5ceac781f68d95" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_1234e13906cea8f8cfa21439359ca19a"
+                parent="aspace_fef087a5f5e99825ab5ceac781f68d95" type="folder">7</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref22_8v3" level="file">
+            <did>
+              <unittitle>Certificates and Applications, 1915-1921</unittitle>
+              <container id="aspace_a782ec6802624bacd95200136cdcdd2f" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_10639b9dd3d076bda5473cd05951a25e"
+                parent="aspace_a782ec6802624bacd95200136cdcdd2f" type="folder">8</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref23_1wq" level="file">
+            <did>
+              <unittitle><title render="doublequote">The Congregational Clergy of New England in the
+                  American Revolution</title></unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_cea7e462bc6dba8e69754eb87fc1bd21" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_ef4fb1ca5d80cd9383d04317cc24c675"
+                parent="aspace_cea7e462bc6dba8e69754eb87fc1bd21" type="folder">9</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref24_d2p" level="file">
+            <did>
+              <unittitle>Examination Books</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_0047714284e918ebc9289ccfa5fc32e8" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_23044b85baa44e243813e71d853003a4"
+                parent="aspace_0047714284e918ebc9289ccfa5fc32e8" type="folder">10</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref25_0g6" level="file">
+            <did>
+              <unittitle>Master of Arts Thesis</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_04819d601cad24a9b6f3c1b42c2fb1df" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_640ec2162c4119d0945cecc426f48d0c"
+                parent="aspace_04819d601cad24a9b6f3c1b42c2fb1df" type="folder">11</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref26_578" level="file">
+            <did>
+              <unittitle>"The Ministers of the Gospel in Revolutionary Days," August,
+                1922</unittitle>
+              <container id="aspace_7801b10093f69d5e70a05871b3c78c33" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_f5a15a9d3a6fcc3bf70160a764891c12"
+                parent="aspace_7801b10093f69d5e70a05871b3c78c33" type="folder">12</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref27_ssc" level="file">
+            <did>
+              <unittitle>Notes and Clippings</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_e74caba31e583f128ed618d9080c3939" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_226fcc17a19df6f97f03f5e72de709e0"
+                parent="aspace_e74caba31e583f128ed618d9080c3939" type="folder">13</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref28_z39" level="file">
+            <did>
+              <unittitle>Notes and Drafts</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_d1d0b577a7d1a22f39a6d3c6d322b946" label="Mixed Materials"
+                type="box">1</container>
+              <container id="aspace_faa3b269a2e5ab5aa269b4bbe3730145"
+                parent="aspace_d1d0b577a7d1a22f39a6d3c6d322b946" type="folder">14</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref29_lto" level="file">
+            <did>
+              <unittitle>Notes and Examination Questions, 1923, undated</unittitle>
+              <container id="aspace_ef29ba77a469064fd84186102be0fa16" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_8f84114455941c1af58c9b5dd350790d"
+                parent="aspace_ef29ba77a469064fd84186102be0fa16" type="folder">15</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref30_5tf" level="file">
+            <did>
+              <unittitle>Notes for History 20</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_f25efaf959c5310ad8130ad3fc4438e0" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_e4a775727509cbd00f15b031ecae62f7"
+                parent="aspace_f25efaf959c5310ad8130ad3fc4438e0" type="folder">16</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref31_uv7" level="file">
+            <did>
+              <unittitle>Paper written in application of fellowship</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_46b328248f132d6ce7a034d299e4eb95" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_2b77bcde477f863031c34589ad26e2b8"
+                parent="aspace_46b328248f132d6ce7a034d299e4eb95" type="folder">17</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref32_269" level="file">
+            <did>
+              <unittitle>Reprints</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_bb29ad5c98592066286b6e3b02175d8d" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_9e3420adc7d89c773987d6c8365d78a7"
+                parent="aspace_bb29ad5c98592066286b6e3b02175d8d" type="folder">18</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref33_hmv" level="subseries">
+          <did>
+            <unittitle>Family</unittitle>
+          </did>
+          <c03 id="aspace_ref34_k1y" level="file">
+            <did>
+              <unittitle>Covenant, 1862</unittitle>
+              <container id="aspace_8222ed05c86afb6d3a3a9c1a1de8597d" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_c92e204f57a453ea7c6dfc8d57ed91bf"
+                parent="aspace_8222ed05c86afb6d3a3a9c1a1de8597d" type="folder">19</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref35_pui" level="file">
+            <did>
+              <unittitle>Diary of Sarah L. Baldwin [mother of A.M.B.], 1877-1885</unittitle>
+              <container id="aspace_756af9d1f9a852b67dbcabf5b58b1c26" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_cd15a5fe5b887bbfe8bc2b7860223bbe"
+                parent="aspace_756af9d1f9a852b67dbcabf5b58b1c26" type="folder">20</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref36_q7o" level="file">
+            <did>
+              <unittitle>Sermon by Fritz Walter Baldwin [father of A.M.B.], January 17,
+                1904</unittitle>
+              <container id="aspace_79563bef3c6c0dc39db361897c02e00a" label="Mixed Materials"
+                type="box">2</container>
+              <container id="aspace_16adb62f7533fdf2b61d35f25b76ca77"
+                parent="aspace_79563bef3c6c0dc39db361897c02e00a" type="folder">21</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref37_24j" level="file">
+          <did>
+            <unittitle>Genealogy</unittitle>
+            <container id="aspace_99b01fa0cffb46277a1b8222e3d505e0" label="Mixed Materials"
+              type="box">2</container>
+            <container id="aspace_a4ab90f30a084c98501c6240bd9666e7"
+              parent="aspace_99b01fa0cffb46277a1b8222e3d505e0" type="folder">22-26</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref38_kzt" level="subseries">
+          <did>
+            <unittitle>Memorial</unittitle>
+          </did>
+          <c03 id="aspace_ref39_v1t" level="file">
+            <did>
+              <unittitle>Clippings, 1960-1963</unittitle>
+              <container id="aspace_8ac661d9875b78ddae58d2e0455cbc68" label="Mixed Materials"
+                type="box">3</container>
+              <container id="aspace_0dd6b8d336703feaf6c455f90b859c78"
+                parent="aspace_8ac661d9875b78ddae58d2e0455cbc68" type="folder">27</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref40_bhm" level="file">
+            <did>
+              <unittitle>Statements, 1960-1961</unittitle>
+              <container id="aspace_12df87d2b21bda2cb710728a7ff44a77" label="Mixed Materials"
+                type="box">3</container>
+              <container id="aspace_6ecb75aa680d5e1b1525e7e044e6650f"
+                parent="aspace_12df87d2b21bda2cb710728a7ff44a77" type="folder">28</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref41_nc2" level="file">
+          <did>
+            <unittitle>Photos, Writings, and Correspondence donated by Louise Seabolt, circa
+              1920-1960</unittitle>
+            <container id="aspace_8f77033ef713e91a8347c0acf21e5bdd" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_811c76e398295556032363f3c66127f6"
+              parent="aspace_8f77033ef713e91a8347c0acf21e5bdd" type="folder">29</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref42_myi" level="file">
+          <did>
+            <unittitle><title render="doublequote">Possessions of Alice M.
+              Baldwin</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_5ecbcf439b1b17203a3043b24d30f039" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_c0aba3250c8a1ac0a046d45e2374ead0"
+              parent="aspace_5ecbcf439b1b17203a3043b24d30f039" type="folder">30</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref43_xgr" level="file">
+          <did>
+            <unittitle>Miscellaneous Materials</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_bdfb2f8ec4d116cc1a14fd8054212f33" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_4ad9cecb40a9e6e1068f66d812bce74b"
+              parent="aspace_bdfb2f8ec4d116cc1a14fd8054212f33" type="folder">31</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref45_b88" level="series">
+        <did>
+          <unittitle>Correspondence, 1897, 1921-1960</unittitle>
+        </did>
+        <scopecontent id="aspace_d85b1e9a89c819d2a01233ecf793d4b8">
+          <head>Scope and Contents note</head>
+          <p>The Correspondence series contains chronologically arranged letters to and from
+            Baldwin. It contains both personal correspondence with friends and professional
+            correspondence with colleagues. This series is closely related to the Alphabetical Files
+            series, but the Correspondence series contains only correspondence, and is classified
+            only by date, not by name.</p>
+        </scopecontent>
+        <c02 id="aspace_ref46_3tl" level="file">
+          <did>
+            <unittitle>1897, 1921-1928</unittitle>
+            <container id="aspace_ee6b0796b11b6eadd50628c1fb4ecb5b" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_c6ae71392e1b3fce68b7f0e29f44fa9a"
+              parent="aspace_ee6b0796b11b6eadd50628c1fb4ecb5b" type="folder">32</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref47_ipj" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1929/1931"
+              type="inclusive">1929-1931</unitdate>
+            <container id="aspace_78e9ae9e9bd5ba41ef99dabc07415e04" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_2939149f997b56407e0dd1b5d3a556e5"
+              parent="aspace_78e9ae9e9bd5ba41ef99dabc07415e04" type="folder">33</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref48_vb9" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1929/1931"
+              type="inclusive">1929-1931</unitdate>
+            <container id="aspace_698ad24cf9b484cdda3aca671d7c0adc" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_ab9eeaf1fa4f667bea62c37b276b8474"
+              parent="aspace_698ad24cf9b484cdda3aca671d7c0adc" type="folder">34</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref49_ezc" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1932/1932"
+              type="inclusive">1932</unitdate>
+            <container id="aspace_bc6632c3da440f2b316b8c4ca83666a6" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_87f50275d30e9818dc9b595de72bfb7a"
+              parent="aspace_bc6632c3da440f2b316b8c4ca83666a6" type="folder">35</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref50_hyy" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1933/1933"
+              type="inclusive">1933</unitdate>
+            <container id="aspace_b6036284bc967b0dd2020d6e9af0ee88" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_12ebd6761aef1887e7e3dae4d5c83ec1"
+              parent="aspace_b6036284bc967b0dd2020d6e9af0ee88" type="folder">36</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref51_6dh" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1934/1935"
+              type="inclusive">1934-1935</unitdate>
+            <container id="aspace_eac750631063106248b53e13f33291bc" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_c12b2621a313ffcc2f9fffc40da1d32f"
+              parent="aspace_eac750631063106248b53e13f33291bc" type="folder">37</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref52_kcw" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1936/1936"
+              type="inclusive">1936</unitdate>
+            <container id="aspace_ffdef0001a2fa10ffee2fedb0c9ff4f5" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_d35c8e3a01c3d3a84832211c6823bbf4"
+              parent="aspace_ffdef0001a2fa10ffee2fedb0c9ff4f5" type="folder">38</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref53_m4a" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1935-01/1935-06"
+              type="inclusive">1935 January-June</unitdate>
+            <container id="aspace_0f07cd9b06bf939e7f3ba1d6c322b416" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_ad6fcc9d30c6ed496f1c421eb7065d49"
+              parent="aspace_0f07cd9b06bf939e7f3ba1d6c322b416" type="folder">39</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref54_5c3" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1937-07/1937-12"
+              type="inclusive">1937 July-December</unitdate>
+            <container id="aspace_3c6ae5a60d52d92b6d76b68dab1491df" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_d9f53662724ea778dc47eaaad35cc466"
+              parent="aspace_3c6ae5a60d52d92b6d76b68dab1491df" type="folder">40</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref55_iky" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1938/1938"
+              type="inclusive">1938</unitdate>
+            <container id="aspace_9986390d132a536a210c08ff64ee0268" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_f9ea132f83d252ad152f68f7e77a876e"
+              parent="aspace_9986390d132a536a210c08ff64ee0268" type="folder">41</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref56_fbj" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1939/1939"
+              type="inclusive">1939</unitdate>
+            <container id="aspace_03673ccb1caedfcbc5cdd8db669e2dfb" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_8fcbd5fd93ad95b17e143c354e3a5936"
+              parent="aspace_03673ccb1caedfcbc5cdd8db669e2dfb" type="folder">42</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref57_fau" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1940-01/1940-06"
+              type="inclusive">1940 January-June</unitdate>
+            <container id="aspace_533316ad25ef21b486a5198c866fc720" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_4983f51a9acad999f64d09301c9395b3"
+              parent="aspace_533316ad25ef21b486a5198c866fc720" type="folder">43</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref58_l73" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1940-07/1940-12"
+              type="inclusive">1940 July-December</unitdate>
+            <container id="aspace_b85035d9d8559d20dd2f084b470a6a67" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_5881b74b534eb7b72638f12d97a8e84e"
+              parent="aspace_b85035d9d8559d20dd2f084b470a6a67" type="folder">44</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref59_qu4" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1941-01/1941-06"
+              type="inclusive">1941 January-June</unitdate>
+            <container id="aspace_dde073d26055df0c4f8c6424dff1652f" label="Mixed Materials"
+              type="box">3</container>
+            <container id="aspace_7ff6d44d36e589d8a064e7b62ea56790"
+              parent="aspace_dde073d26055df0c4f8c6424dff1652f" type="folder">45</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref60_o8c" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1941-07/1941-12"
+              type="inclusive">1941 July-December</unitdate>
+            <container id="aspace_dc5d7cde467b4a3896239bde226078a0" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_f66b0d2379e654f69e7b25e6ef7f8502"
+              parent="aspace_dc5d7cde467b4a3896239bde226078a0" type="folder">46</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref61_rij" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1942-01/1942-06"
+              type="inclusive">1942 January-June</unitdate>
+            <container id="aspace_a318992e25d9bbd8ac018deebc478c98" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_3ab159af2d9b52f7dcefa210526972b4"
+              parent="aspace_a318992e25d9bbd8ac018deebc478c98" type="folder">47</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref62_ebn" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1942-07/1942-12"
+              type="inclusive">1942 July-December</unitdate>
+            <container id="aspace_ba64ff098d0d697af4738d8c37f153ef" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_695bb4276ddca0872ac2dd8f2ca77ad3"
+              parent="aspace_ba64ff098d0d697af4738d8c37f153ef" type="folder">48</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref63_fkl" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1943/1943"
+              type="inclusive">1943</unitdate>
+            <container id="aspace_fce2269dabe69fb02313744ee1b67b7b" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_0431223cec28c60d7cb58585c3f684cb"
+              parent="aspace_fce2269dabe69fb02313744ee1b67b7b" type="folder">49</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref64_jdy" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1944/1944"
+              type="inclusive">1944</unitdate>
+            <container id="aspace_f3dc4fade14063a013aab7d6391fba00" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_66e82aeca2a140039c7954043b012a33"
+              parent="aspace_f3dc4fade14063a013aab7d6391fba00" type="folder">50</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref65_ztf" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1945-01/1945-06"
+              type="inclusive">1945 January-June</unitdate>
+            <container id="aspace_885a910be285df748c0bda87da7453f6" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_12d563f4791e45fd3e1a344768dec8e3"
+              parent="aspace_885a910be285df748c0bda87da7453f6" type="folder">51</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref66_my0" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1945-07/1945-12"
+              type="inclusive">1945 July-December</unitdate>
+            <container id="aspace_846198831c63104bc82929d10504aec1" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_c900905c345becfbcb535dbfa7debea9"
+              parent="aspace_846198831c63104bc82929d10504aec1" type="folder">52</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref67_wdz" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1946-01/1946-06"
+              type="inclusive">1946 January-June</unitdate>
+            <container id="aspace_9d5edfc5a018954b48586166b246a919" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_762d90df910afaa0a7561b243959c2be"
+              parent="aspace_9d5edfc5a018954b48586166b246a919" type="folder">53</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref68_vyi" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1946-07/1946-12"
+              type="inclusive">1946 July-December</unitdate>
+            <container id="aspace_7f3a2a01ae5fcb5ddc406b07a9a6c179" label="Mixed Materials"
+              type="box">4</container>
+            <container id="aspace_5d272c40f82d577bc7d6b6a1b21cf67f"
+              parent="aspace_7f3a2a01ae5fcb5ddc406b07a9a6c179" type="folder">54</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref69_tmq" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1947-01/1947-06"
+              type="inclusive">1947 January-June</unitdate>
+            <container id="aspace_9253a2b4ffdf45914019f9f77778abc7" label="Mixed Materials"
+              type="box">5</container>
+            <container id="aspace_3e3998d5f0c9462c80925153264d8036"
+              parent="aspace_9253a2b4ffdf45914019f9f77778abc7" type="folder">55</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref70_w9c" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1947-07/1947-12"
+              type="inclusive">1947 July-December</unitdate>
+            <container id="aspace_719fd2b355274cf0f46844af2ffe3371" label="Mixed Materials"
+              type="box">5</container>
+            <container id="aspace_eea06d07fb6bef4530f0574f792de09d"
+              parent="aspace_719fd2b355274cf0f46844af2ffe3371" type="folder">56</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref71_ddg" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1948/1956"
+              type="inclusive">1948-1956</unitdate>
+            <container id="aspace_7f6aaa1057b9d325dc53e96c6eff7074" label="Mixed Materials"
+              type="box">5</container>
+            <container id="aspace_abdf4eac96c4371d35deea1f4c09920c"
+              parent="aspace_7f6aaa1057b9d325dc53e96c6eff7074" type="folder">57</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref72_xib" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1957/1960"
+              type="inclusive">1957-1960</unitdate>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_f226ac4a674597b57d4b1665aeb09935" label="Mixed Materials"
+              type="box">5</container>
+            <container id="aspace_bc43bbb8247b0b796d962ebace0ad081"
+              parent="aspace_f226ac4a674597b57d4b1665aeb09935" type="folder">58</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref74_aw0" level="series">
+        <did>
+          <unittitle>Alphabetical Files, 1924-1958</unittitle>
+        </did>
+        <scopecontent id="aspace_3f214e62628a288ed0fd74acffb94b54">
+          <head>Scope and Contents note</head>
+          <p>The Alphabetical Files series is organized by the name of the person or organization
+            with whom Baldwin corresponded. The materials in this series were mainly collected
+            during Baldwin's career at Duke. Topics include Duke policies and problems, especially
+            related to the Woman's College; Baldwin's participation in national and regional
+            professional organizations; World War II and Baldwin's participation in the U.S. Navy
+            Waves program; Baldwin's participation in progressive organizations such as the Southern
+            School for Workers and the Southern Conference on Human Welfare.</p>
+        </scopecontent>
+        <c02 id="aspace_ref75_eoz" level="file">
+          <did>
+            <unittitle>Addoms, Ruth Margery, <title render="doublequote">Science in a Woman's
+                College</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_743e891b9e1aa0874be0e47f89e4e0bf" label="Mixed Materials"
+              type="box">5</container>
+            <container id="aspace_f5b0cc0f8d84d872235e7353b59f0a9d"
+              parent="aspace_743e891b9e1aa0874be0e47f89e4e0bf" type="folder">59</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref76_lt3" level="file">
+          <did>
+            <unittitle>Address List</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_63fa6b1c26db4f6d67f49bfa8586d073" label="Mixed Materials"
+              type="box">5</container>
+            <container id="aspace_b7bcd3a8f0ce4cf86fcf4e96439303b8"
+              parent="aspace_63fa6b1c26db4f6d67f49bfa8586d073" type="folder">60</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref77_b1j" level="subseries">
+          <did>
+            <unittitle>American Association of University Women</unittitle>
+          </did>
+          <c03 id="aspace_ref78_lzh" level="subseries">
+            <did>
+              <unittitle>Correspondence</unittitle>
+            </did>
+            <c04 id="aspace_ref79_u9k" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1924/1925"
+                  type="inclusive">1924-1925</unitdate>
+                <container id="aspace_025831f3795c688af6b7db1a568e9c13" label="Mixed Materials"
+                  type="box">5</container>
+                <container id="aspace_33a3c07a0a20b224bc47a1ba37a0c2bf"
+                  parent="aspace_025831f3795c688af6b7db1a568e9c13" type="folder">61</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref80_5cm" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1926/1926"
+                  type="inclusive">1926</unitdate>
+                <container id="aspace_3715bf990063cd4e083beadd2b119822" label="Mixed Materials"
+                  type="box">5</container>
+                <container id="aspace_a3acce34ad9dc92f0ca32a42668d903b"
+                  parent="aspace_3715bf990063cd4e083beadd2b119822" type="folder">62</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref81_kxk" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1927/1927"
+                  type="inclusive">1927</unitdate>
+                <container id="aspace_5084dcbe2924cf5428e9a3085f8ee57b" label="Mixed Materials"
+                  type="box">5</container>
+                <container id="aspace_08bef0b9eead997b8139820ca76e3ffd"
+                  parent="aspace_5084dcbe2924cf5428e9a3085f8ee57b" type="folder">63</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref82_1xn" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1928/1928"
+                  type="inclusive">1928</unitdate>
+                <container id="aspace_acea9ed6f84072b0b72adae846919a8f" label="Mixed Materials"
+                  type="box">5</container>
+                <container id="aspace_ab1dbcd027e065260b1494f8e0f1a1c7"
+                  parent="aspace_acea9ed6f84072b0b72adae846919a8f" type="folder">64</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref83_c99" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1929/1930"
+                  type="inclusive">1929-1930</unitdate>
+                <container id="aspace_04f399ac8a7f14bb11da380b694ef1b1" label="Mixed Materials"
+                  type="box">5</container>
+                <container id="aspace_30d5520bbf51edc87ee546c8d309c725"
+                  parent="aspace_04f399ac8a7f14bb11da380b694ef1b1" type="folder">65</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref84_i9t" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1931/1934"
+                  type="inclusive">1931-1934</unitdate>
+                <container id="aspace_0debf9b8197a0b424d80c9b1034bfb09" label="Mixed Materials"
+                  type="box">5</container>
+                <container id="aspace_0e0f6511de4be17df4c9fc12f315e87f"
+                  parent="aspace_0debf9b8197a0b424d80c9b1034bfb09" type="folder">66</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref85_fuc" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1935/1947"
+                  type="inclusive">1935-1947</unitdate>
+                <container id="aspace_6fcf4ae9f56fc03e6e7c27c9b035734b" label="Mixed Materials"
+                  type="box">6</container>
+                <container id="aspace_ccb68b0622cfc2539bea6b72404d1ffb"
+                  parent="aspace_6fcf4ae9f56fc03e6e7c27c9b035734b" type="folder">67</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref86_wkw" level="file">
+            <did>
+              <unittitle>North Carolina Division, 1929-1936, undated</unittitle>
+              <container id="aspace_34b6584e1c2f1a166545179141eec115" label="Mixed Materials"
+                type="box">6</container>
+              <container id="aspace_2092b7c1e17169020439fe5e8cccb412"
+                parent="aspace_34b6584e1c2f1a166545179141eec115" type="folder">68</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref87_l18" level="file">
+            <did>
+              <unittitle>Other Material, 1924-1934, undated</unittitle>
+              <container id="aspace_8b8a871f8157b5d6aab816c7eca648fc" label="Mixed Materials"
+                type="box">6</container>
+              <container id="aspace_74d870f7fbb0b5d5f70fa518b3b4455c"
+                parent="aspace_8b8a871f8157b5d6aab816c7eca648fc" type="folder">69-70</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref88_391" level="subseries">
+          <did>
+            <unittitle>American Council of Guidance and Personnel Associations</unittitle>
+          </did>
+          <c03 id="aspace_ref89_hpi" level="file">
+            <did>
+              <unittitle>Correspondence, 1936-1938</unittitle>
+              <container id="aspace_e206987dbb143d5e4f2302d0696e0be2" label="Mixed Materials"
+                type="box">6</container>
+              <container id="aspace_53ead7307bfe2dc767e857eb6ad7875e"
+                parent="aspace_e206987dbb143d5e4f2302d0696e0be2" type="folder">71</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref90_17w" level="file">
+            <did>
+              <unittitle>Correspondence, 1939</unittitle>
+              <container id="aspace_e8086cedfc8afa00d3ea089d801dcce1" label="Mixed Materials"
+                type="box">6</container>
+              <container id="aspace_e53d1e78172d9a55e5eac3cb685547f6"
+                parent="aspace_e8086cedfc8afa00d3ea089d801dcce1" type="folder">72</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref91_mqx" level="file">
+            <did>
+              <unittitle>Other Materials, 1936-1939</unittitle>
+              <container id="aspace_7befe2250c02b9910ace9abee0d37ad6" label="Mixed Materials"
+                type="box">6</container>
+              <container id="aspace_b499a2eaead33a127f51ab095a2bb004"
+                parent="aspace_7befe2250c02b9910ace9abee0d37ad6" type="folder">73</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref92_k0p" level="file">
+          <did>
+            <unittitle>American Council on Education - War Service Opportunities,
+              1942-1943</unittitle>
+            <container id="aspace_18a57957fff19405e232a649a71b1744" label="Mixed Materials"
+              type="box">6</container>
+            <container id="aspace_83263b5eb6c6bd0b7ce9d2aef803bd98"
+              parent="aspace_18a57957fff19405e232a649a71b1744" type="folder">74</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref93_3x9" level="file">
+          <did>
+            <unittitle>American Council on Education - War Service Opportunities,
+              1942-1943</unittitle>
+            <container id="aspace_fc9eb71df2b07bf47ca2c1db039db2d1" label="Mixed Materials"
+              type="box">7</container>
+            <container id="aspace_978d25fa9aa9cc4479730c0b423e2402"
+              parent="aspace_fc9eb71df2b07bf47ca2c1db039db2d1" type="folder">75</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref94_tpf" level="file">
+          <did>
+            <unittitle>Balayan, Beatrice, 1934-1942</unittitle>
+            <container id="aspace_49730fbf17968b888fa108f01e2fa833" label="Mixed Materials"
+              type="box">7</container>
+            <container id="aspace_899b641511d3ffd5d87a39460bc00f08"
+              parent="aspace_49730fbf17968b888fa108f01e2fa833" type="folder">76</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref95_vgd" level="file">
+          <did>
+            <unittitle>Bibliographies</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_7f278a86d320e3d359c557e2d45245c3" label="Mixed Materials"
+              type="box">7</container>
+            <container id="aspace_eb84369f25051479aa7176215a0f180b"
+              parent="aspace_7f278a86d320e3d359c557e2d45245c3" type="folder">77</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref96_ykl" level="file">
+          <did>
+            <unittitle>Brinkley, Roberta Florence, 1948-1958</unittitle>
+            <container id="aspace_b39b3d3e271b7a68a35bd702e8e4a8c2" label="Mixed Materials"
+              type="box">7</container>
+            <container id="aspace_c2ed2536148b005f03da016ab697bf78"
+              parent="aspace_b39b3d3e271b7a68a35bd702e8e4a8c2" type="folder">78</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref97_uxe" level="subseries">
+          <did>
+            <unittitle>Business and Professional Women's Club</unittitle>
+          </did>
+          <c03 id="aspace_ref98_n97" level="subseries">
+            <did>
+              <unittitle>Correspondence</unittitle>
+            </did>
+            <c04 id="aspace_ref99_uy8" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1930/1944"
+                  type="inclusive">1930-1944</unitdate>
+                <container id="aspace_be46dd4cd3f900667dbdb6ccebf94eae" label="Mixed Materials"
+                  type="box">7</container>
+                <container id="aspace_19c1e787c725bf29aaa3bf4a2df7e2ed"
+                  parent="aspace_be46dd4cd3f900667dbdb6ccebf94eae" type="folder">79</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref100_cwg" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1945/1947"
+                  type="inclusive">1945-1947</unitdate>
+                <container id="aspace_9445cf579fb31e2a51281184662ebba8" label="Mixed Materials"
+                  type="box">7</container>
+                <container id="aspace_183593112d1c2389850b7f81c7b186b7"
+                  parent="aspace_9445cf579fb31e2a51281184662ebba8" type="folder">80</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref101_aa6" level="subseries">
+            <did>
+              <unittitle>Other Material, circa 1930s - 1940s</unittitle>
+              <container id="aspace_5f6dc4786961c65752f20e86f5718053" label="Mixed Materials"
+                type="box">7</container>
+              <container id="aspace_d84e771d5c6517b10d5f32d03e017a58"
+                parent="aspace_5f6dc4786961c65752f20e86f5718053" type="folder">81-82</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref102_d53" level="file">
+          <did>
+            <unittitle>Chapter Scholarship Committee [Delta Kappa Gamma], 1934-1953</unittitle>
+            <container id="aspace_6081e25b3ba3a1827c47f2c9c0b850dc" label="Mixed Materials"
+              type="box">8</container>
+            <container id="aspace_ba0ee1e6ab3dac5c536f4fa299a11970"
+              parent="aspace_6081e25b3ba3a1827c47f2c9c0b850dc" type="folder">83</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref103_s4s" level="file">
+          <did>
+            <unittitle>Chicago University, History Department</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_dec761d55a1845472346861cb2220829" label="Mixed Materials"
+              type="box">8</container>
+            <container id="aspace_cbe3e22681ab90d4fb2d2c0ad4156100"
+              parent="aspace_dec761d55a1845472346861cb2220829" type="folder">84</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref104_ks5" level="file">
+          <did>
+            <unittitle>China's Children Fund, Inc., 1939</unittitle>
+            <container id="aspace_bc2b62447962ed99d4555f806e7ce762" label="Mixed Materials"
+              type="box">8</container>
+            <container id="aspace_533548edf06e7ef199d6fc5c940ec5bb"
+              parent="aspace_bc2b62447962ed99d4555f806e7ce762" type="folder">85</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref105_hkq" level="subseries">
+          <did>
+            <unittitle>"College Bound" [Pamplet for Rural Girls]</unittitle>
+          </did>
+          <c03 id="aspace_ref106_viw" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1934/1936"
+                type="inclusive">1934-1936</unitdate>
+              <container id="aspace_c76e57bb7da976e90c603db9d70ab812" label="Mixed Materials"
+                type="box">8</container>
+              <container id="aspace_6259cadea9e5b4e05c46d3ceb7450363"
+                parent="aspace_c76e57bb7da976e90c603db9d70ab812" type="folder">86</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref107_s3l" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1937/1937"
+                type="inclusive">1937</unitdate>
+              <container id="aspace_00b7a8df633a2a2bb0a9e59868b08ccf" label="Mixed Materials"
+                type="box">8</container>
+              <container id="aspace_f240e9a5b378b75ad430554f1c4f144e"
+                parent="aspace_00b7a8df633a2a2bb0a9e59868b08ccf" type="folder">87</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref108_r1o" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1938/1945"
+                type="inclusive">1938-1945</unitdate>
+              <container id="aspace_26c9d68e77379809bd57f7f439a8559a" label="Mixed Materials"
+                type="box">8</container>
+              <container id="aspace_c8b1feea2035f6b804dee7d063a641c6"
+                parent="aspace_26c9d68e77379809bd57f7f439a8559a" type="folder">88</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref109_mt4" level="file">
+          <did>
+            <unittitle>Council of Guidance and Personnel, 1940-1946</unittitle>
+            <container id="aspace_8156dd886b77e9a39f6199bc72a3f8e4" label="Mixed Materials"
+              type="box">8</container>
+            <container id="aspace_73cb4a03d0f45969f62423d189534bbe"
+              parent="aspace_8156dd886b77e9a39f6199bc72a3f8e4" type="folder">89</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref110_a2h" level="file">
+          <did>
+            <unittitle>Craighead Ministers</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_6d94f4d4b5ec7ffc1eaba0a51a688f36" label="Mixed Materials"
+              type="box">8</container>
+            <container id="aspace_025dc4511cf87f19a31354d072ac9037"
+              parent="aspace_6d94f4d4b5ec7ffc1eaba0a51a688f36" type="folder">90</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref111_w59" level="file">
+          <did>
+            <unittitle>Daughters of the American Revolution, 1946</unittitle>
+            <container id="aspace_4770d43acca152c59a371d43259a9a92" label="Mixed Materials"
+              type="box">8</container>
+            <container id="aspace_b71b07acb14b39511375a8a604bc369f"
+              parent="aspace_4770d43acca152c59a371d43259a9a92" type="folder">91</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref112_4en" level="subseries">
+          <did>
+            <unittitle>Duke University</unittitle>
+          </did>
+          <c03 id="aspace_ref113_06z" level="subseries">
+            <did>
+              <unittitle>Centennial Celebration, Women's Symposium</unittitle>
+            </did>
+            <c04 id="aspace_ref114_ymb" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1938/1938"
+                  type="inclusive">1938</unitdate>
+                <container id="aspace_2494b83cbafc8f0665fab8d907204d66" label="Mixed Materials"
+                  type="box">8</container>
+                <container id="aspace_4bc5339f053dc0e181b591f07a90ff91"
+                  parent="aspace_2494b83cbafc8f0665fab8d907204d66" type="folder">92</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref115_wpu" level="file">
+              <did>
+                <unittitle>January, 1939-February, 1939</unittitle>
+                <container id="aspace_93f4df4b47b92ef96e86a5b21952252e" label="Mixed Materials"
+                  type="box">9</container>
+                <container id="aspace_ba7c8f4dc30f5e2dcb5c317595f73ee8"
+                  parent="aspace_93f4df4b47b92ef96e86a5b21952252e" type="folder">93</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref116_3sr" level="file">
+              <did>
+                <unittitle>March, 1939</unittitle>
+                <container id="aspace_6f526d54254603fa0c2f2a2c54f0c09a" label="Mixed Materials"
+                  type="box">9</container>
+                <container id="aspace_253f7b0f1ba429cc4fa4cbe2e2acc518"
+                  parent="aspace_6f526d54254603fa0c2f2a2c54f0c09a" type="folder">94</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref117_uvi" level="file">
+              <did>
+                <unittitle>April, 1939-1940, undated</unittitle>
+                <container id="aspace_e76d1c5a54d016eec28fd61171f15057" label="Mixed Materials"
+                  type="box">9</container>
+                <container id="aspace_febabe0382616d1de047fe11f5861604"
+                  parent="aspace_e76d1c5a54d016eec28fd61171f15057" type="folder">95</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref118_t2w" level="file">
+            <did>
+              <unittitle>Committee of the Co-Ordinate College for Women, 1925-1931,
+                undated</unittitle>
+              <container id="aspace_2d7899852534da66518d2f295f40e3bd" label="Mixed Materials"
+                type="box">9</container>
+              <container id="aspace_54273df0d983c27bfa48fea19ee173df"
+                parent="aspace_2d7899852534da66518d2f295f40e3bd" type="folder">96</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref119_pli" level="file">
+            <did>
+              <unittitle>Committee on Intellectual Cooperation [between Duke and UNC],
+                1934-1937</unittitle>
+              <container id="aspace_e33cad8b0e68073636636521acaac401" label="Mixed Materials"
+                type="box">9</container>
+              <container id="aspace_e0d9569d8fb04a9b02d07824669716f8"
+                parent="aspace_e33cad8b0e68073636636521acaac401" type="folder">97</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref120_29n" level="file">
+            <did>
+              <unittitle>Committee on Promotion of Student Scholarship, 1937</unittitle>
+              <container id="aspace_029b67ce13e22b893cb79cacc98ec3b9" label="Mixed Materials"
+                type="box">9</container>
+              <container id="aspace_6a51108363c1e3a448acebe80d9addb4"
+                parent="aspace_029b67ce13e22b893cb79cacc98ec3b9" type="folder">98</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref121_6me" level="file">
+            <did>
+              <unittitle>Committees, 1928-1932, undated</unittitle>
+              <container id="aspace_41ec702b65a03e30c37989c2485eb101" label="Mixed Materials"
+                type="box">9</container>
+              <container id="aspace_564cbdf46bc3d3e648df67d0aef2f90e"
+                parent="aspace_41ec702b65a03e30c37989c2485eb101" type="folder">99</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref122_16d" level="file">
+            <did>
+              <unittitle>Conference on Education as Guidance, 1939</unittitle>
+              <container id="aspace_c18b84543e5914d4d45badee40046072" label="Mixed Materials"
+                type="box">9</container>
+              <container id="aspace_ed55f83ece88cfc1ee0d599930ff62ef"
+                parent="aspace_c18b84543e5914d4d45badee40046072" type="folder">100</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref123_7nz" level="subseries">
+            <did>
+              <unittitle>Council on Education for Women</unittitle>
+            </did>
+            <c04 id="aspace_ref124_6to" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1925/1945"
+                  type="inclusive">1925-1945</unitdate>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                  >undated</unitdate>
+                <container id="aspace_86166fcc93b34c23893950a9befe6729" label="Mixed Materials"
+                  type="box">9</container>
+                <container id="aspace_a495c9f6dc7c08cdf9137737d0733ed3"
+                  parent="aspace_86166fcc93b34c23893950a9befe6729" type="folder">101</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref125_5jn" level="file">
+              <did>
+                <unittitle>Minutes, 1930-1943</unittitle>
+                <container id="aspace_99eee24d30d17a6efeb84652a424ff2e" label="Mixed Materials"
+                  type="box">9</container>
+                <container id="aspace_553de0a540981aab90ade1da7ed2b3ed"
+                  parent="aspace_99eee24d30d17a6efeb84652a424ff2e" type="folder">102</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref126_dqf" level="file">
+            <did>
+              <unittitle>Council on Undergraduate Teaching, 1936-1942, undated</unittitle>
+              <container id="aspace_4950faf4c22050e9d4face386acb1b1a" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_6aa6812bb401cc639b4fe2fe4fd21c48"
+                parent="aspace_4950faf4c22050e9d4face386acb1b1a" type="folder">103</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref127_crk" level="file">
+            <did>
+              <unittitle>Duke Players, 1934-1947</unittitle>
+              <container id="aspace_689151f9347b5f02734e68850fc410d7" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_812db5cd2b6bfaa3e0617524e44ecc31"
+                parent="aspace_689151f9347b5f02734e68850fc410d7" type="folder">104</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref128_b35" level="file">
+            <did>
+              <unittitle>Educational Research Committee, 1941</unittitle>
+              <container id="aspace_8b603193f999bcffeb50f440b5cd0697" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_88a5dc68a92bbad63c8c303d23ea45f2"
+                parent="aspace_8b603193f999bcffeb50f440b5cd0697" type="folder">105</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref129_7f6" level="file">
+            <did>
+              <unittitle>EKO-L, circa 1936</unittitle>
+              <container id="aspace_717a8c57bd708986f4c0734bbbaa6f4a" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_6dd0e8ff3d3cd9cda44605906760eca9"
+                parent="aspace_717a8c57bd708986f4c0734bbbaa6f4a" type="folder">106</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref130_oee" level="file">
+            <did>
+              <unittitle>Explorer's Club, circa 1931-1938, 1964 [includes photographs]</unittitle>
+              <container id="aspace_320e8ad5830911d17c0616b1f90b9cf8" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_76a1fbe8eea365376b1ec96adddb2e3d"
+                parent="aspace_320e8ad5830911d17c0616b1f90b9cf8" type="folder">107</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref131_2ug" level="file">
+            <did>
+              <unittitle>Faculty, 1944-1947</unittitle>
+              <container id="aspace_de311836db19dbca5c9667de949a6249" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_dbc60d387528d9c573fb7c32aa07e5ef"
+                parent="aspace_de311836db19dbca5c9667de949a6249" type="folder">108</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref132_ava" level="file">
+            <did>
+              <unittitle>Fine Arts Department, 1928-1942, undated</unittitle>
+              <container id="aspace_1667344035a216fb3ee1651f4e8ae09a" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_e4eaa1115fe8ec7c7abe59ef39381196"
+                parent="aspace_1667344035a216fb3ee1651f4e8ae09a" type="folder">109</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref133_fm5" level="file">
+            <did>
+              <unittitle>ISOTES, circa 1938-1939</unittitle>
+              <container id="aspace_59b5f85afeee022feaf94eb77971e989" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_e9f09b11b87639bf1ac2f7892efa1ac7"
+                parent="aspace_59b5f85afeee022feaf94eb77971e989" type="folder">110</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref134_u11" level="file">
+            <did>
+              <unittitle>National Council, 1947-1960</unittitle>
+              <container id="aspace_b30c36f4ccb9c32abe4d4008c422bf05" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_0dcb044a3e71be8b330b0e53d6d6b0d8"
+                parent="aspace_b30c36f4ccb9c32abe4d4008c422bf05" type="folder">111</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref135_v1i" level="subseries">
+            <did>
+              <unittitle>Nursing School</unittitle>
+            </did>
+            <c04 id="aspace_ref136_j0g" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1944/1946"
+                  type="inclusive">1944-1946</unitdate>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                  >undated</unitdate>
+                <container id="aspace_0057f22d76dc6ae438b463393f23b3c0" label="Mixed Materials"
+                  type="box">10</container>
+                <container id="aspace_7a361c4db0b78026f9fe64882a484402"
+                  parent="aspace_0057f22d76dc6ae438b463393f23b3c0" type="folder">112</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref137_v4z" level="file">
+              <did>
+                <unittitle>[no date]</unittitle>
+                <container id="aspace_6226758618ebde72fc2f9a15667603b5" label="Mixed Materials"
+                  type="box">10</container>
+                <container id="aspace_b0ff388890cdfa05e81f40d2d35f5e14"
+                  parent="aspace_6226758618ebde72fc2f9a15667603b5" type="folder">113</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref138_zpl" level="file">
+            <did>
+              <unittitle>Parapsychology Laboratory, 1935-1945, undated</unittitle>
+              <container id="aspace_c582366d50eb3883a20ab89be780f07a" label="Mixed Materials"
+                type="box">10</container>
+              <container id="aspace_0490ede5a0e1c99655a2d0dace209192"
+                parent="aspace_c582366d50eb3883a20ab89be780f07a" type="folder">114</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref139_w5y" level="file">
+            <did>
+              <unittitle>(Department of) Physical Education for Women, 1931-1946,
+                undated</unittitle>
+              <container id="aspace_83bb8df53a80cb5e297e8b210e42dc80" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_c2e2604b0fb978c4e6082211b0756e94"
+                parent="aspace_83bb8df53a80cb5e297e8b210e42dc80" type="folder">115</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref140_450" level="file">
+            <did>
+              <unittitle>Presbyterian Student Association, 1941-1945</unittitle>
+              <container id="aspace_b1bdc4765f103fbb84900d2628199e04" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_4f2048d580414c3e3d533e99c7689b70"
+                parent="aspace_b1bdc4765f103fbb84900d2628199e04" type="folder">116</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref141_1of" level="file">
+            <did>
+              <unittitle>Schedule Committee, 1934-1942, undated</unittitle>
+              <container id="aspace_291d19bdbd72f36a10c0f531d0db4e02" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_e082fa6321124f1aeda54bd6d0916bff"
+                parent="aspace_291d19bdbd72f36a10c0f531d0db4e02" type="folder">117</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref142_f4p" level="file">
+            <did>
+              <unittitle>Sociology Department, "Marriage and Family" Course, 1934-1938</unittitle>
+              <container id="aspace_b09c92d4de7d4e69269c63f10e384324" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_ed568de97e4dbb2d7958eb6a7e548afa"
+                parent="aspace_b09c92d4de7d4e69269c63f10e384324" type="folder">118</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref143_zms" level="subseries">
+            <did>
+              <unittitle>Sororities</unittitle>
+            </did>
+            <c04 id="aspace_ref144_i08" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1926/1942"
+                  type="inclusive">1926-1942</unitdate>
+                <container id="aspace_266beaf89603e9cd24cf9dd193437bcb" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_7dbad0909983db26cc84158a6b29bfe1"
+                  parent="aspace_266beaf89603e9cd24cf9dd193437bcb" type="folder">119</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref145_mw0" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1943/1946"
+                  type="inclusive">1943-1946</unitdate>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                  >undated</unitdate>
+                <container id="aspace_1b0a83271a87dbc8b5977dfaf3bf3e03" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_4b512d0a1775f1914eb9e6b065e6d5b4"
+                  parent="aspace_1b0a83271a87dbc8b5977dfaf3bf3e03" type="folder">120</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref146_ptg" level="file">
+            <did>
+              <unittitle>Trinity College Historical Society, 1944</unittitle>
+              <container id="aspace_dc3c7124c3fe7076abc5a71250abdb8c" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_c5d46c5f814114d9d58087e7f2b9ee8e"
+                parent="aspace_dc3c7124c3fe7076abc5a71250abdb8c" type="folder">121</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref147_mr7" level="file">
+            <did>
+              <unittitle>War Time Schedule, 1942-1943</unittitle>
+              <container id="aspace_6e2d684c10dc1b6b6c5b8f84bd494bdb" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_ae74267a5a7dbd1c27ddb1104856342a"
+                parent="aspace_6e2d684c10dc1b6b6c5b8f84bd494bdb" type="folder">122</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref148_i7w" level="file">
+            <did>
+              <unittitle>White Duchy, 1938-1948</unittitle>
+              <container id="aspace_d2460ec4380d463aca37e54486663d97" label="Mixed Materials"
+                type="box">11</container>
+              <container id="aspace_b2fce12c5053fbf19e5b9fd7c03bd3af"
+                parent="aspace_d2460ec4380d463aca37e54486663d97" type="folder">123</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref149_ghr" level="subseries">
+            <did>
+              <unittitle>Woman's College</unittitle>
+            </did>
+            <c04 id="aspace_ref150_q2f" level="file">
+              <did>
+                <unittitle>Admissions, circa 1954</unittitle>
+                <container id="aspace_d4b61a817b571984da99b47996f2bfb0" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_5d9b05a73ea8b7368f49e30405d3aa82"
+                  parent="aspace_d4b61a817b571984da99b47996f2bfb0" type="folder">124</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref151_d99" level="file">
+              <did>
+                <unittitle>Debating Club, 1934-1939, undated</unittitle>
+                <container id="aspace_9cb4d9868e6540b179d2763b40f97c94" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_816c3f49f0d36589244a0a7a099cce03"
+                  parent="aspace_9cb4d9868e6540b179d2763b40f97c94" type="folder">125</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref152_t4u" level="file">
+              <did>
+                <unittitle>Dormitories, 1925-1933, undated</unittitle>
+                <container id="aspace_7ca70c33b97d7f6a4ff004e0aa8b09b3" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_d0ea1828d35b523feb3ea666c08887cc"
+                  parent="aspace_7ca70c33b97d7f6a4ff004e0aa8b09b3" type="folder">126</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref153_7bk" level="file">
+              <did>
+                <unittitle>Faculty Minutes, 1932-1934</unittitle>
+                <container id="aspace_f94d80a4bfb8a08ab633a329a4b03515" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_fba36d1312fd106e9e72aa5255acbaa1"
+                  parent="aspace_f94d80a4bfb8a08ab633a329a4b03515" type="folder">127</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref154_ki6" level="file">
+              <did>
+                <unittitle>Gifts, 1935-1942</unittitle>
+                <container id="aspace_1562d1995ef65c6e60fb9b55615ab661" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_f9a07ea4c8d1c04f39faeb9dcf7dc15f"
+                  parent="aspace_1562d1995ef65c6e60fb9b55615ab661" type="folder">128</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref155_w1u" level="file">
+              <did>
+                <unittitle>Health Committee, 1936-1942</unittitle>
+                <container id="aspace_e18052be35640eca30f65f97b5ae300a" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_6ac849c0cef21b4811348566b5ea11d0"
+                  parent="aspace_e18052be35640eca30f65f97b5ae300a" type="folder">129</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref156_7sc" level="file">
+              <did>
+                <unittitle>May Day Program, 1928-1938, undated</unittitle>
+                <container id="aspace_d8ccb6cbfe241f0997f579095ea7ef2c" label="Mixed Materials"
+                  type="box">11</container>
+                <container id="aspace_62997f6cf3be691f3050a144792a7f21"
+                  parent="aspace_d8ccb6cbfe241f0997f579095ea7ef2c" type="folder">130</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref157_eq6" level="subseries">
+              <did>
+                <unittitle>Miscellany</unittitle>
+                <container id="aspace_53a93bc1b8408cfe812b3bba70853a91" label="Mixed Materials"
+                  type="box">12</container>
+              </did>
+              <c05 id="aspace_ref158_m09" level="file">
+                <did>
+                  <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1925/1933"
+                    type="inclusive">1925-1933</unitdate>
+                  <container id="aspace_73c5be2ccb551380476c3629028a957a" label="Mixed Materials"
+                    type="box">12</container>
+                  <container id="aspace_d47ab24981cab49bd23de687690c065f"
+                    parent="aspace_73c5be2ccb551380476c3629028a957a" type="folder">131</container>
+                </did>
+              </c05>
+              <c05 id="aspace_ref159_g4m" level="file">
+                <did>
+                  <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1934/1958"
+                    type="inclusive">1934-1958</unitdate>
+                  <container id="aspace_71282e859046df20c167ce5604920108" label="Mixed Materials"
+                    type="box">12</container>
+                  <container id="aspace_c1a6d9f7a982938793955f336fb1bfcd"
+                    parent="aspace_71282e859046df20c167ce5604920108" type="folder">132</container>
+                </did>
+              </c05>
+              <c05 id="aspace_ref160_up7" level="file">
+                <did>
+                  <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                    >undated</unitdate>
+                  <container id="aspace_62faac96a25f76064afcd71829d1abf7" label="Mixed Materials"
+                    type="box">12</container>
+                  <container id="aspace_50d1d3b433e3e1145fa6d17599bdbdcc"
+                    parent="aspace_62faac96a25f76064afcd71829d1abf7" type="folder">133</container>
+                </did>
+              </c05>
+            </c04>
+            <c04 id="aspace_ref161_f37" level="file">
+              <did>
+                <unittitle>Music Study Club, 1931-1945, undated</unittitle>
+                <container id="aspace_40084549258a61dd850dfcc08eda24ba" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_7d786f33c630b62f6843ac1d07b06ef5"
+                  parent="aspace_40084549258a61dd850dfcc08eda24ba" type="folder">134</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref162_rg0" level="file">
+              <did>
+                <unittitle>Programs, 1938-1941, undated</unittitle>
+                <container id="aspace_24b054dce7d70cceda9fcb5980e24df5" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_e3efbf5d05e0692c2a4e48cd972ad52d"
+                  parent="aspace_24b054dce7d70cceda9fcb5980e24df5" type="folder">135</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref163_06j" level="file">
+              <did>
+                <unittitle>Social Regulations, 1930-1944, undated</unittitle>
+                <container id="aspace_e114f08cae0eebdd390926e7814d2938" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_80c92571cb35c3500b856855137ba049"
+                  parent="aspace_e114f08cae0eebdd390926e7814d2938" type="folder">136</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref164_shh" level="file">
+              <did>
+                <unittitle>Student Forum Committee, 1934-1948</unittitle>
+                <container id="aspace_5beeff221f8834d2c2e45daa9063344a" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_ad66386d52ced92937e2a389a2953ceb"
+                  parent="aspace_5beeff221f8834d2c2e45daa9063344a" type="folder">137</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref165_1pt" level="file">
+              <did>
+                <unittitle>Student Publications, 1931</unittitle>
+                <container id="aspace_fd45ab7cfdafb569cf1a148332b044f6" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_55530a6a6f1968ba56917f2a069c8c18"
+                  parent="aspace_fd45ab7cfdafb569cf1a148332b044f6" type="folder">138</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref166_pxj" level="subseries">
+            <did>
+              <unittitle>Woman's Student Government Association</unittitle>
+            </did>
+            <c04 id="aspace_ref167_sfo" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1924/1939"
+                  type="inclusive">1924-1939</unitdate>
+                <container id="aspace_9f83e5deaf5eb6d676cea10650ec5257" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_390e07e170bb4d503cb901c34553c9f8"
+                  parent="aspace_9f83e5deaf5eb6d676cea10650ec5257" type="folder">139</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref168_8dd" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1940/1947"
+                  type="inclusive">1940-1947</unitdate>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                  >undated</unitdate>
+                <container id="aspace_ff962c77b0481de63da68a15a308210d" label="Mixed Materials"
+                  type="box">12</container>
+                <container id="aspace_a10227977c19dfe39517fefbae4b1a1f"
+                  parent="aspace_ff962c77b0481de63da68a15a308210d" type="folder">140</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref169_dh1" level="file">
+            <did>
+              <unittitle>Young Men's Christian Association, 1937</unittitle>
+              <container id="aspace_22017b274963100270be58afb2aecafb" label="Mixed Materials"
+                type="box">12</container>
+              <container id="aspace_4f0bfec56241a31c765ce18c85a063d6"
+                parent="aspace_22017b274963100270be58afb2aecafb" type="folder">141</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref170_yrp" level="file">
+          <did>
+            <unittitle>Duke University Church, 1946-1947, undated</unittitle>
+            <container id="aspace_d74549292e15194a1c2bc1eba272257f" label="Mixed Materials"
+              type="box">12</container>
+            <container id="aspace_db358f8b6f45539848fc62653252070d"
+              parent="aspace_d74549292e15194a1c2bc1eba272257f" type="folder">142</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref171_lit" level="file">
+          <did>
+            <unittitle>Durham, N.C., Girls Guardian Club, 1943</unittitle>
+            <container id="aspace_ccfa953fde91e48fdfd2a730f42d9e06" label="Mixed Materials"
+              type="box">12</container>
+            <container id="aspace_fa5a75b7055389fd50bfc5a97fdca08a"
+              parent="aspace_ccfa953fde91e48fdfd2a730f42d9e06" type="folder">143</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref172_yuj" level="file">
+          <did>
+            <unittitle>English Speaking Union, 1940-1941</unittitle>
+            <container id="aspace_e1581c0cd88bf5038ed453eb9344e69a" label="Mixed Materials"
+              type="box">12</container>
+            <container id="aspace_ed04f518a2cbc86d9b188587cc0e0744"
+              parent="aspace_e1581c0cd88bf5038ed453eb9344e69a" type="folder">144</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref173_6pp" level="file">
+          <did>
+            <unittitle>Ewha College, Seoul, Korea, 1935-1947, undated</unittitle>
+            <container id="aspace_dbbbd300c60ee40fac6f79c992e2cb75" label="Mixed Materials"
+              type="box">12</container>
+            <container id="aspace_efc204deeb71d5ff0d72527c28deb84d"
+              parent="aspace_dbbbd300c60ee40fac6f79c992e2cb75" type="folder">145</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref174_gqw" level="file">
+          <did>
+            <unittitle>Gilbert, Katherine Everett</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_e2a51ea1c29477c55283eec4cc8763e8" label="Mixed Materials"
+              type="box">13</container>
+            <container id="aspace_2343e4e0616520b2da5c230d4bfa9576"
+              parent="aspace_e2a51ea1c29477c55283eec4cc8763e8" type="folder">146</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref175_bfh" level="file">
+          <did>
+            <unittitle>Historical Society of North Carolina, 1940-1946</unittitle>
+            <container id="aspace_9270e2c04a8057534b1855501a5da5cf" label="Mixed Materials"
+              type="box">13</container>
+            <container id="aspace_23397f6ccc8f9f7b54c8f945a811e28a"
+              parent="aspace_9270e2c04a8057534b1855501a5da5cf" type="folder">147</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref176_gbf" level="file">
+          <did>
+            <unittitle>Institute of Women's Professional Relations, 1927-1944</unittitle>
+            <container id="aspace_6c17dc3a3a0983fc46ffa74671da7b45" label="Mixed Materials"
+              type="box">13</container>
+            <container id="aspace_5c1c0242371c4bcd8fa647ae5970d4aa"
+              parent="aspace_6c17dc3a3a0983fc46ffa74671da7b45" type="folder">148</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref177_jy0" level="file">
+          <did>
+            <unittitle>International Student Service, 1938-1941</unittitle>
+            <container id="aspace_8388fe9e56884091ed11c5be86f4fde3" label="Mixed Materials"
+              type="box">13</container>
+            <container id="aspace_f5257bc5862cf5de137e3e63c9b54dbd"
+              parent="aspace_8388fe9e56884091ed11c5be86f4fde3" type="folder">149</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref178_t8y" level="file">
+          <did>
+            <unittitle>League of Nations Association, 1931-1932</unittitle>
+            <container id="aspace_915b0c49212c89eb543f7175f9bf26c5" label="Mixed Materials"
+              type="box">13</container>
+            <container id="aspace_68bd8d14acb29eae5bd48fd21e5e8d2e"
+              parent="aspace_915b0c49212c89eb543f7175f9bf26c5" type="folder">150</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref179_9wf" level="subseries">
+          <did>
+            <unittitle>League of Women Voters</unittitle>
+          </did>
+          <c03 id="aspace_ref180_yif" level="file">
+            <did>
+              <unittitle>Correspondence, 1926-1934, undated</unittitle>
+              <container id="aspace_a0c09c11f5e194e0001e73a0cda8a92e" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_6c781836f0abf9ab90782f01fac19681"
+                parent="aspace_a0c09c11f5e194e0001e73a0cda8a92e" type="folder">151</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref181_25h" level="file">
+            <did>
+              <unittitle>Clippings and Other Materials, 1932-1934, undated</unittitle>
+              <container id="aspace_5fbbb258f0d4c265ad0bf5334b637cc6" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_415a48af967cc7959a0a42487da12f40"
+                parent="aspace_5fbbb258f0d4c265ad0bf5334b637cc6" type="folder">152</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref182_h53" level="subseries">
+          <did>
+            <unittitle>National Association of Deans of Women</unittitle>
+          </did>
+          <c03 id="aspace_ref183_3k4" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1926/1937"
+                type="inclusive">1926-1937</unitdate>
+              <container id="aspace_678b03ae763d1731743fb625eb573f99" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_ac08b5d44019ee93ac15a3e78f0b6561"
+                parent="aspace_678b03ae763d1731743fb625eb573f99" type="folder">153</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref184_2ag" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1938/1947"
+                type="inclusive">1938-1947</unitdate>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_d6dda80ac5ce8e7bf615a2dbc1f1f3b2" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_45bed53f0c8ca7b08b540f941b840934"
+                parent="aspace_d6dda80ac5ce8e7bf615a2dbc1f1f3b2" type="folder">154</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref185_n3s" level="file">
+          <did>
+            <unittitle>National Vocational Guidance Association, 1939, undated</unittitle>
+            <container id="aspace_cd1761f0af72d201cdc3eab5ac72af0a" label="Mixed Materials"
+              type="box">13</container>
+            <container id="aspace_183c16ecdbd00fd1ff856a6873c8cce2"
+              parent="aspace_cd1761f0af72d201cdc3eab5ac72af0a" type="folder">155</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref186_wdz" level="subseries">
+          <did>
+            <unittitle>North Carolina Association of Deans of Women</unittitle>
+          </did>
+          <c03 id="aspace_ref187_igt" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1924/1929"
+                type="inclusive">1924-1929</unitdate>
+              <container id="aspace_a8b3b9fbd0768636599d909368636831" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_575619750c5a05e44a0d5ac5e307c047"
+                parent="aspace_a8b3b9fbd0768636599d909368636831" type="folder">156</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref188_mee" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1930/1942"
+                type="inclusive">1930-1942</unitdate>
+              <container id="aspace_f37081668d349f6d5f0954444dffd735" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_941cc2376a3bd9356060e3df7ca64d41"
+                parent="aspace_f37081668d349f6d5f0954444dffd735" type="folder">157</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref189_m5v" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_7c33202b7da0ffa5804d0b2a1cc37e87" label="Mixed Materials"
+                type="box">13</container>
+              <container id="aspace_809c6645092eedc576642919f9648077"
+                parent="aspace_7c33202b7da0ffa5804d0b2a1cc37e87" type="folder">158</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref190_uk4" level="file">
+          <did>
+            <unittitle>North Carolina College Conference, 1939-1946, undated</unittitle>
+            <container id="aspace_8974fbec96bbf212e33fcf5250da33b5" label="Mixed Materials"
+              type="box">14</container>
+            <container id="aspace_1c534ceabc42e476ff4e6cf40b591363"
+              parent="aspace_8974fbec96bbf212e33fcf5250da33b5" type="folder">159</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref191_chs" level="file">
+          <did>
+            <unittitle>North Carolina Council of Women in Education, 1930-1932, undated</unittitle>
+            <container id="aspace_7b33960ddbddce545ef1f09923da7ff2" label="Mixed Materials"
+              type="box">14</container>
+            <container id="aspace_6baff9ba4627b581caa756cc9c060cc5"
+              parent="aspace_7b33960ddbddce545ef1f09923da7ff2" type="folder">160</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref192_f4x" level="file">
+          <did>
+            <unittitle>North Carolina Education Association, 1942</unittitle>
+            <container id="aspace_c85928b849a3e886b430478d6cbe67a7" label="Mixed Materials"
+              type="box">14</container>
+            <container id="aspace_732925a7310b44cd3475dfe3e246940c"
+              parent="aspace_c85928b849a3e886b430478d6cbe67a7" type="folder">161</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref193_dqd" level="file">
+          <did>
+            <unittitle>North Carolina State Art Society, 1942-1949</unittitle>
+            <container id="aspace_e268b846f5a69ce32219e1cc94956e94" label="Mixed Materials"
+              type="box">14</container>
+            <container id="aspace_47e8f30597f10bbc2df347954e837dd6"
+              parent="aspace_e268b846f5a69ce32219e1cc94956e94" type="folder">162</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref194_q24" level="file">
+          <did>
+            <unittitle>North Carolina State Forum Committee, 1938-1939, undated</unittitle>
+            <container id="aspace_53a658e0895ea2b61690c6e78b5934b4" label="Mixed Materials"
+              type="box">14</container>
+            <container id="aspace_22bc53e48a637a310f6edba80299e602"
+              parent="aspace_53a658e0895ea2b61690c6e78b5934b4" type="folder">163</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref195_a2q" level="file">
+          <did>
+            <unittitle>North Carolina Unemployment Compensation Commission, 1941-1943,
+              undated</unittitle>
+            <container id="aspace_f87961b99380d76b3f64fc9a4a3dd467" label="Mixed Materials"
+              type="box">14</container>
+            <container id="aspace_924102f0a4c332701489960505083335"
+              parent="aspace_f87961b99380d76b3f64fc9a4a3dd467" type="folder">164</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref196_9c8" level="subseries">
+          <did>
+            <unittitle>North Carolina Vocational Guidance Association</unittitle>
+          </did>
+          <c03 id="aspace_ref197_utl" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1937/1937"
+                type="inclusive">1937</unitdate>
+              <container id="aspace_d7b5097410702b31d603ac05632580c8" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_a7159f0084ffdfa727720a73261be02d"
+                parent="aspace_d7b5097410702b31d603ac05632580c8" type="folder">165</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref198_wdd" level="file">
+            <did>
+              <unittitle>January, 1938-April, 1938</unittitle>
+              <container id="aspace_4f6c23f5ff56bf7d072b6c68973de5d9" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_1d5672f025717a2ce56a61e59bc88498"
+                parent="aspace_4f6c23f5ff56bf7d072b6c68973de5d9" type="folder">166</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref199_tql" level="file">
+            <did>
+              <unittitle>May, 1938-December, 1938</unittitle>
+              <container id="aspace_7df4439a21ec60e087ce9d57ec608615" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_326902b2737d141cf0d8ff2c42f8be68"
+                parent="aspace_7df4439a21ec60e087ce9d57ec608615" type="folder">167</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref200_h35" level="file">
+            <did>
+              <unittitle>January, 1939-May, 1939</unittitle>
+              <container id="aspace_bd624ea928e1917644765bd2db3c6060" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_6f3b0e73f3b8b2f5efbd2b49e8edf6c0"
+                parent="aspace_bd624ea928e1917644765bd2db3c6060" type="folder">168</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref201_ab6" level="file">
+            <did>
+              <unittitle>June, 1938-December, 1938</unittitle>
+              <container id="aspace_c89e4aff89afbfdeec6fa9df83d65999" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_2ade910bc41cc37799fbaac6b21c04eb"
+                parent="aspace_c89e4aff89afbfdeec6fa9df83d65999" type="folder">169</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref202_ypi" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1940/1947"
+                type="inclusive">1940-1947</unitdate>
+              <container id="aspace_36e88c6977ce6a67fab435a46a334729" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_922c5a506fb16a46626b781ab802066e"
+                parent="aspace_36e88c6977ce6a67fab435a46a334729" type="folder">170</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref203_l1v" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_4d56665a18e500436fcd28adab9cb007" label="Mixed Materials"
+                type="box">14</container>
+              <container id="aspace_a017669e1995a68505d390c39a609c98"
+                parent="aspace_4d56665a18e500436fcd28adab9cb007" type="folder">171</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref204_3g6" level="file">
+          <did>
+            <unittitle>Nursery Schools, 1954, undated</unittitle>
+            <container id="aspace_037883f70a72ab5663175dd421a017ec" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_ae60fdf8a68902cb8ddbbce5cac26028"
+              parent="aspace_037883f70a72ab5663175dd421a017ec" type="folder">172</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref205_c2f" level="file">
+          <did>
+            <unittitle>Peoples Mandate to End War, 1939</unittitle>
+            <container id="aspace_b4ad2577688c9868f90f5dde44f8c5f4" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_524c17035e1851685dd8f4e53631dcc4"
+              parent="aspace_b4ad2577688c9868f90f5dde44f8c5f4" type="folder">173</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref206_632" level="file">
+          <did>
+            <unittitle>Personnel Associations, 1945-1946, undated</unittitle>
+            <container id="aspace_dab3b511fd8b7e4c7d047fc2e9592bdd" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_4688563e4aa6552e1af4163c4029c20c"
+              parent="aspace_dab3b511fd8b7e4c7d047fc2e9592bdd" type="folder">174</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref207_ltg" level="subseries">
+          <did>
+            <unittitle>Personnel File</unittitle>
+          </did>
+          <c03 id="aspace_ref208_yay" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1924/1939"
+                type="inclusive">1924-1939</unitdate>
+              <container id="aspace_19b24d2bc35d1502e387fec44399ac72" label="Mixed Materials"
+                type="box">15</container>
+              <container id="aspace_e523ab2850c042105ab238ebb48db04f"
+                parent="aspace_19b24d2bc35d1502e387fec44399ac72" type="folder">175</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref209_556" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1940/1947"
+                type="inclusive">1940-1947</unitdate>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_e3a0188a545b39f98170379866db3b56" label="Mixed Materials"
+                type="box">15</container>
+              <container id="aspace_90cc8a3aa4dabea45a39c060c1c2d65b"
+                parent="aspace_e3a0188a545b39f98170379866db3b56" type="folder">176</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref210_2uh" level="file">
+          <did>
+            <unittitle>Pi Gamma Mu, 1937</unittitle>
+            <container id="aspace_1cd89f92084fa058b31771c97580dc3a" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_c585acb40f920416566dd90b68b272cc"
+              parent="aspace_1cd89f92084fa058b31771c97580dc3a" type="folder">177</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref211_har" level="file">
+          <did>
+            <unittitle>Placemats and Napkins, 1939-1947 <lb/></unittitle>
+            <physloc id="aspace_fd04b5da09c309ba38132793c70a792c" label="Location note">[Note:
+              Drawings for placemats by Alice M. Baldwin are stored in oversize flat file
+              37.]</physloc>
+            <container id="aspace_53dad97ea3afe9f8b7730cc0faf81269" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_8a81c007835378517ca7b3503c7f2969"
+              parent="aspace_53dad97ea3afe9f8b7730cc0faf81269" type="folder">178</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref213_b45" level="file">
+          <did>
+            <unittitle>Presbyterian Church Circle</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_c1843afb30c82c1845c88ea8271f5ae5" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_04d4cf1e37fbb2200a767a57fe9bf517"
+              parent="aspace_c1843afb30c82c1845c88ea8271f5ae5" type="folder">179</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref214_o7y" level="file">
+          <did>
+            <unittitle>Southern Association of Colleges and Schools, 1932-1946, undated</unittitle>
+            <container id="aspace_3eb0ca613f975c8d61115c6763780779" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_687b87a7dd63d8ea23f7181840ccf814"
+              parent="aspace_3eb0ca613f975c8d61115c6763780779" type="folder">180</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref215_vmi" level="file">
+          <did>
+            <unittitle>Southern Association of Colleges for Women, 1934-1946</unittitle>
+            <container id="aspace_04942133b13a68d5350b4babbe41b321" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_fbc269fd6d023ccaa067cc703e5a0980"
+              parent="aspace_04942133b13a68d5350b4babbe41b321" type="folder">181</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref216_djh" level="file">
+          <did>
+            <unittitle>Southern Conference for Human Welfare, 1945-1946</unittitle>
+            <container id="aspace_b897709aae4f2f92911d410c6f6d413e" label="Mixed Materials"
+              type="box">15</container>
+            <container id="aspace_26a29031ea3b19b3907dc8922c54083d"
+              parent="aspace_b897709aae4f2f92911d410c6f6d413e" type="folder">182</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref217_irz" level="subseries">
+          <did>
+            <unittitle>Southern School for Workers</unittitle>
+          </did>
+          <c03 id="aspace_ref218_yju" level="subseries">
+            <did>
+              <unittitle>Correspondence</unittitle>
+            </did>
+            <c04 id="aspace_ref219_xu3" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1928/1940"
+                  type="inclusive">1928-1940</unitdate>
+                <container id="aspace_caf9836772bd92ae95b48cef43fd8295" label="Mixed Materials"
+                  type="box">15</container>
+                <container id="aspace_00409a16756c643b7f3b13ad784e47fd"
+                  parent="aspace_caf9836772bd92ae95b48cef43fd8295" type="folder">183</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref220_3s8" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1941/1947"
+                  type="inclusive">1941-1947</unitdate>
+                <container id="aspace_dd6292c38004072a4c0daae735983cd3" label="Mixed Materials"
+                  type="box">16</container>
+                <container id="aspace_17fb156c48c89d7dd1ef79847d4a3eb3"
+                  parent="aspace_dd6292c38004072a4c0daae735983cd3" type="folder">184</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref221_gvt" level="subseries">
+            <did>
+              <unittitle>Other Materials</unittitle>
+            </did>
+            <c04 id="aspace_ref222_41w" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1927/1932"
+                  type="inclusive">1927-1932</unitdate>
+                <container id="aspace_f0930afa0f7f27832ae71c5db6a266ee" label="Mixed Materials"
+                  type="box">16</container>
+                <container id="aspace_d3685dd3396547702d8dacfd393b51e4"
+                  parent="aspace_f0930afa0f7f27832ae71c5db6a266ee" type="folder">185</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref223_w9d" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1933/1935"
+                  type="inclusive">1933-1935</unitdate>
+                <container id="aspace_a5ab363ed16d9697ba15a454c269b418" label="Mixed Materials"
+                  type="box">16</container>
+                <container id="aspace_edb044fbaef5150bba0c54104a7de9ed"
+                  parent="aspace_a5ab363ed16d9697ba15a454c269b418" type="folder">186</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref224_77j" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1936/1938"
+                  type="inclusive">1936-1938</unitdate>
+                <container id="aspace_98cb657953b1dacbaabccdd55da903f3" label="Mixed Materials"
+                  type="box">16</container>
+                <container id="aspace_a9e138e02d1f886ace1df2047e4dd21b"
+                  parent="aspace_98cb657953b1dacbaabccdd55da903f3" type="folder">187</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref225_51p" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1939/1940"
+                  type="inclusive">1939-1940</unitdate>
+                <container id="aspace_3eb2b23d5c9a79a6b11c351cf5736f7f" label="Mixed Materials"
+                  type="box">16</container>
+                <container id="aspace_ac258e8a8173dfa250768398fb07776b"
+                  parent="aspace_3eb2b23d5c9a79a6b11c351cf5736f7f" type="folder">188</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref226_efb" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1941/1942"
+                  type="inclusive">1941-1942</unitdate>
+                <container id="aspace_dd037c43984f6fbd964ececbe1aef91f" label="Mixed Materials"
+                  type="box">16</container>
+                <container id="aspace_e5dbb2fe80e3cc5b396fa7a65a957c12"
+                  parent="aspace_dd037c43984f6fbd964ececbe1aef91f" type="folder">189</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref227_xyc" level="file">
+              <did>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1944/1948"
+                  type="inclusive">1944-1948</unitdate>
+                <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                  >undated</unitdate>
+                <container id="aspace_025063d079a7d29b106ba9e80e690f61" label="Mixed Materials"
+                  type="box">17</container>
+                <container id="aspace_3c85b30c8f516b97e611768a29a15274"
+                  parent="aspace_025063d079a7d29b106ba9e80e690f61" type="folder">190</container>
+              </did>
+            </c04>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref228_n20" level="file">
+          <did>
+            <unittitle>State Literary and Historical Association of North Carolina, 1944-1948,
+              undated</unittitle>
+            <container id="aspace_ffcdb4393c0cb0f89abb1b32840e3b9a" label="Mixed Materials"
+              type="box">17</container>
+            <container id="aspace_90df7f7d463459f94bf4f679bf6612cd"
+              parent="aspace_ffcdb4393c0cb0f89abb1b32840e3b9a" type="folder">191</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref229_q4z" level="subseries">
+          <did>
+            <unittitle>Student Term Papers</unittitle>
+          </did>
+          <c03 id="aspace_ref230_xgu" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1929/1930"
+                type="inclusive">1929-1930</unitdate>
+              <container id="aspace_134ba0224dab90e155dab7f2674dfbe6" label="Mixed Materials"
+                type="box">17</container>
+              <container id="aspace_fa5cd9884485fdccf2ca4961c15d35d2"
+                parent="aspace_134ba0224dab90e155dab7f2674dfbe6" type="folder">192</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref231_s6g" level="file">
+            <did>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1932/1932"
+                type="inclusive">1932</unitdate>
+              <unitdate datechar="creation" normal="1939/1939" type="inclusive">1939</unitdate>
+              <container id="aspace_adff604518148b4bc5b6f7dbbf328752" label="Mixed Materials"
+                type="box">17</container>
+              <container id="aspace_d816caefa3218fa81de52dd085b72028"
+                parent="aspace_adff604518148b4bc5b6f7dbbf328752" type="folder">193</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref232_bv8" level="file">
+          <did>
+            <unittitle>United Services Organizations, Durham, N.C., 1944-1946, undated</unittitle>
+            <container id="aspace_d80db4402700679a38846a6009afeb4c" label="Mixed Materials"
+              type="box">17</container>
+            <container id="aspace_58857a66dad7a66b1723664fa3e2b73e"
+              parent="aspace_d80db4402700679a38846a6009afeb4c" type="folder">194</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref233_qim" level="file">
+          <did>
+            <unittitle>U.S. Federal Works Agency, Works Projects Administration, 1940-1942,
+              undated</unittitle>
+            <container id="aspace_19ab480ca5d918bdde7087b14edea1c9" label="Mixed Materials"
+              type="box">17</container>
+            <container id="aspace_b811169b64333d74db5d0599f6a56dd9"
+              parent="aspace_19ab480ca5d918bdde7087b14edea1c9" type="folder">195</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref234_rnj" level="subseries">
+          <did>
+            <unittitle>U.S. Navy Waves</unittitle>
+          </did>
+          <c03 id="aspace_ref235_mj9" level="subseries">
+            <did>
+              <unittitle>Correspondence</unittitle>
+            </did>
+            <c04 id="aspace_ref236_c4n" level="file">
+              <did>
+                <unittitle>June, 1942-August, 1942</unittitle>
+                <container id="aspace_0a965e71cc8607f7a66fdea9d7b66844" label="Mixed Materials"
+                  type="box">17</container>
+                <container id="aspace_b27c569e864633e4463074233b690957"
+                  parent="aspace_0a965e71cc8607f7a66fdea9d7b66844" type="folder">196</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref237_mrd" level="file">
+              <did>
+                <unittitle>September, 1942-June, 1943</unittitle>
+                <container id="aspace_6b309fef0e522ea2fe86f8ebf27a69d8" label="Mixed Materials"
+                  type="box">17</container>
+                <container id="aspace_eb39ecf6d6bf9bbf13f33054fe6bd644"
+                  parent="aspace_6b309fef0e522ea2fe86f8ebf27a69d8" type="folder">197</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref238_u1b" level="file">
+              <did>
+                <unittitle>July, 1943-April, 1944</unittitle>
+                <container id="aspace_09381a5c2dd86ce904d0d1c50a5628de" label="Mixed Materials"
+                  type="box">17</container>
+                <container id="aspace_8a017fd7e8d532f8bfca35601febd00e"
+                  parent="aspace_09381a5c2dd86ce904d0d1c50a5628de" type="folder">198</container>
+              </did>
+            </c04>
+            <c04 id="aspace_ref239_nz8" level="file">
+              <did>
+                <unittitle>May, 1944-February, 1947</unittitle>
+                <container id="aspace_8c231adcb4aa6911a4eb74294ec23b41" label="Mixed Materials"
+                  type="box">17</container>
+                <container id="aspace_eb9593846f30e197d6995af9b74b6b67"
+                  parent="aspace_8c231adcb4aa6911a4eb74294ec23b41" type="folder">199</container>
+              </did>
+            </c04>
+          </c03>
+          <c03 id="aspace_ref240_xow" level="file">
+            <did>
+              <unittitle>Photographs, circa 1940s</unittitle>
+              <container id="aspace_99cd7eb39ac011f1a8d8d14085ff789c" label="Mixed Materials"
+                type="box">18</container>
+              <container id="aspace_d6d458047f0775182e7fc7ef0364ad02"
+                parent="aspace_99cd7eb39ac011f1a8d8d14085ff789c" type="folder">200</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref241_c5r" level="file">
+            <did>
+              <unittitle>Photograph album, circa 1940s</unittitle>
+              <container id="aspace_a9a2464a31cbc9ccdc677aff71d6037e" label="Mixed Materials"
+                type="box">18</container>
+              <container id="aspace_98c0f0c54ffd5564ec0cabcc110ea0ce"
+                parent="aspace_a9a2464a31cbc9ccdc677aff71d6037e" type="folder">201</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref242_3nj" level="file">
+            <did>
+              <unittitle>Print Materials, circa 1940s</unittitle>
+              <container id="aspace_b59a9be650f49d53589cdb07e93eec52" label="Mixed Materials"
+                type="box">18</container>
+              <container id="aspace_58785b6bafc4e5d964d3ff44a4a06b5a"
+                parent="aspace_b59a9be650f49d53589cdb07e93eec52" type="folder">202</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref243_dak" level="file">
+            <did>
+              <unittitle>Clippings, circa 1940s</unittitle>
+              <container id="aspace_8c5613b72472240f7325ca02ad2a1c99" label="Mixed Materials"
+                type="box">18</container>
+              <container id="aspace_e5185963b945970d1294cb1dbc07e040"
+                parent="aspace_8c5613b72472240f7325ca02ad2a1c99" type="folder">203</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref244_2bq" level="file">
+            <did>
+              <unittitle>Other Materials, circa 1940s</unittitle>
+              <container id="aspace_0bcfbf4abee50fca9ba97b2a4746e457" label="Mixed Materials"
+                type="box">18</container>
+              <container id="aspace_791c3a34a28cbb30e7d38f1985663acf"
+                parent="aspace_0bcfbf4abee50fca9ba97b2a4746e457" type="folder">204-205</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref245_eet" level="file">
+          <did>
+            <unittitle>Women's Action Committee for Victory and Lasting Peace, 1943-1944</unittitle>
+            <container id="aspace_e91c1672c59ed12eca3a57352911c68f" label="Mixed Materials"
+              type="box">18</container>
+            <container id="aspace_9e6542ec388beba92edc3b902fc116f9"
+              parent="aspace_e91c1672c59ed12eca3a57352911c68f" type="folder">206</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref246_nex" level="file">
+          <did>
+            <unittitle>World Center for Women's Archives, 1938-1939</unittitle>
+            <container id="aspace_a99c38f9c6136de18c9517e85bfa0a28" label="Mixed Materials"
+              type="box">18</container>
+            <container id="aspace_20968f54a64880151d8fcf86bb108ed9"
+              parent="aspace_a99c38f9c6136de18c9517e85bfa0a28" type="folder">207</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref247_slv" level="file">
+          <did>
+            <unittitle>World Federalists of North Carolina, 1947</unittitle>
+            <container id="aspace_1bed5d0e3081b0f211b5218b3325e581" label="Mixed Materials"
+              type="box">18</container>
+            <container id="aspace_4297df4033ff852340b3264216190fcd"
+              parent="aspace_1bed5d0e3081b0f211b5218b3325e581" type="folder">208</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref248_o96" level="file">
+          <did>
+            <unittitle>Young Women's Christian Association, 1939-1947</unittitle>
+            <container id="aspace_b01c72c482cb2a76e5bc2a84c205b68a" label="Mixed Materials"
+              type="box">18</container>
+            <container id="aspace_7ed79220d605258743018992863c4ba2"
+              parent="aspace_b01c72c482cb2a76e5bc2a84c205b68a" type="folder">209</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref250_8jy" level="series">
+        <did>
+          <unittitle>Writings, 1902-1960</unittitle>
+        </did>
+        <scopecontent id="aspace_6e196336a9e168c8105e1ffdadf44dd5">
+          <head>Scope and Contents note</head>
+          <p>The Writings series consists of Baldwin's own articles and essays, as well as her
+            notes, drafts, and related materials. Most of her writings focused on the colonial
+            United States, especially colonial clergy, and higher education for women. Her
+            ninety-page essay, "The Woman's College As I Remember It," documents Baldwin's
+            challenges in administering Duke's Woman's College. The series begins with individual
+            essays and articles, organized alphabetically, followed by other writing-related
+            materials, organized alphabetically by type (i.e. notes, book reviews, etc.).</p>
+        </scopecontent>
+        <c02 id="aspace_ref251_1ht" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Development and Place of the Co-Ordinate
+                College</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_6819796b91fca09bc197a099b1545bc3" label="Mixed Materials"
+              type="box">18</container>
+            <container id="aspace_4671e7bbe480588814e50c5cc4e7da06"
+              parent="aspace_6819796b91fca09bc197a099b1545bc3" type="folder">210</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref252_ut0" level="file">
+          <did>
+            <unittitle>"Gustavus III of Sweden: a Study of the Enlightened Despotism of the
+              Eighteenth Century in Europe," [draft of Masters Thesis, with notes], 1902</unittitle>
+            <container id="aspace_6cbe02804a7ff6a6c1beae75bb5228fc" label="Mixed Materials"
+              type="box">18</container>
+            <container id="aspace_0b294adec4a68cdbcd5d41bbdbb2a18b"
+              parent="aspace_6cbe02804a7ff6a6c1beae75bb5228fc" type="folder">211</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref253_p50" level="file">
+          <did>
+            <unittitle><title render="doublequote">Gustavus III of Sweden</title>, [,
+              undated]</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_edb5febe84d4d389aa3b270c6341d004" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_52a9a4b0b456ddcb656bc7aa56d442f1"
+              parent="aspace_edb5febe84d4d389aa3b270c6341d004" type="folder">212</container>
+          </did>
+          <scopecontent id="aspace_744d487a94b249d7910e489a09e6b7e8">
+            <head>Scope and Contents</head>
+            <p>Draft of master's thesis.</p>
+          </scopecontent>
+        </c02>
+        <c02 id="aspace_ref254_ny6" level="file">
+          <did>
+            <unittitle>"History of the North Carolina Division of the American Association of
+              University Women, 1947-1957," undated</unittitle>
+            <container id="aspace_553d0c14c753a55650d123f4c1aaa4a3" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_2b9c615e0b6e23af3516de001cf87ad2"
+              parent="aspace_553d0c14c753a55650d123f4c1aaa4a3" type="folder">213</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref255_yan" level="file">
+          <did>
+            <unittitle>"The Influence of Religious Liberalism on the American Revolution," December,
+              1921</unittitle>
+            <container id="aspace_2b3f0d0ebc219ca8aef1a9264a34086e" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_782fb359b00586d801409411e4b01ab8"
+              parent="aspace_2b3f0d0ebc219ca8aef1a9264a34086e" type="folder">214</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref256_0wa" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Influence of the New England Clergy upon
+                American Constitutional Doctrine</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_927dc4ce9708971625aff05ddf8eaa09" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_56c6c3269062f8eb663d5af4a870c4eb"
+              parent="aspace_927dc4ce9708971625aff05ddf8eaa09" type="folder">215</container>
+          </did>
+          <scopecontent id="aspace_d2148b2009d17c8eb06b6ccdfc75f758">
+            <head>Scope and Contents</head>
+            <p>Abstract of Ph.D. dissertation.</p>
+          </scopecontent>
+        </c02>
+        <c02 id="aspace_ref257_jc9" level="file">
+          <did>
+            <unittitle>"The Ministers of the Gospel in Revolutionary Days," August, 1922</unittitle>
+            <container id="aspace_deb66687c358cc874a3b1f62612f18ad" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_e958bc075a0f606d9e244b47f9197d80"
+              parent="aspace_deb66687c358cc874a3b1f62612f18ad" type="folder">216</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref258_5tp" level="file">
+          <did>
+            <unittitle>"My Retirement" undated</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_20798d442f0def2d0fff66cde6c1a02b" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_a1c0705e44e27c9d91e4e0461e4c1e21"
+              parent="aspace_20798d442f0def2d0fff66cde6c1a02b" type="folder">217</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref259_lni" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Political Theories of Some of the 'New
+                Lights': Presbyterian Clergy of Virginia and North Carolina</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <physdesc id="aspace_39ba580dbbed7784f8ef41f5ce86423c">handwritten</physdesc>
+            <container id="aspace_eaa35e085daa55cbacc38ab2dbf2c1c7" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_a158374235a759553ead0fff0778c7fc"
+              parent="aspace_eaa35e085daa55cbacc38ab2dbf2c1c7" type="folder">218</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref260_f6u" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Political Theories of Some of the 'New
+                Lights': Presbyterian Clergy of Virginia and North Carolina</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <physdesc id="aspace_228b44e97b9e53c8215248adcc7f17dd">typescript</physdesc>
+            <container id="aspace_bbed8cae9db7d9368ae2315bd699135a" label="Mixed Materials"
+              type="box">19</container>
+            <container id="aspace_bf8d64826a4acbab5748e6021c9a010c"
+              parent="aspace_bbed8cae9db7d9368ae2315bd699135a" type="folder">219</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref261_fux" level="subseries">
+          <did>
+            <unittitle>"The Reading of Women in the Colonies Before 1750"</unittitle>
+          </did>
+          <c03 id="aspace_ref262_q7r" level="file">
+            <did>
+              <unittitle>Draft</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+                >undated</unitdate>
+              <container id="aspace_b95230d07061a3ee0c78dfad23725471" label="Mixed Materials"
+                type="box">19</container>
+              <container id="aspace_7e9f69edbce719b4d98fb352948ccde5"
+                parent="aspace_b95230d07061a3ee0c78dfad23725471" type="folder">220</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref263_hru" level="file">
+            <did>
+              <unittitle>Draft</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1960/1960"
+                type="inclusive">1960</unitdate>
+              <physdesc id="aspace_d6db7d1820e9885f71486195837ae3a9">folder 1 of 2,
+                oversize</physdesc>
+              <container id="aspace_1c1bc125334c359ccdd0765bf2c3755a" label="Mixed Materials"
+                type="box">24</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref264_xrb" level="file">
+            <did>
+              <unittitle>Draft</unittitle>
+              <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1960/1960"
+                type="inclusive">1960</unitdate>
+              <physdesc id="aspace_60376a7d0df455673d43c36e5d194956">folder 2 of 2</physdesc>
+              <container id="aspace_c8bdb445069bd1b5e0707205b50ae0f5" label="Mixed Materials"
+                type="box">19</container>
+              <container id="aspace_d28236d4042fcd42d04a426a29981e28"
+                parent="aspace_c8bdb445069bd1b5e0707205b50ae0f5" type="folder">221</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref265_he3" level="file">
+            <did>
+              <unittitle>Notes, 1960</unittitle>
+              <container id="aspace_54bc6eb8cfb3bbb4e9d883e716252276" label="Mixed Materials"
+                type="box">19</container>
+              <container id="aspace_e1aed53070f7d0c90fd9ffbb2eaf58ee"
+                parent="aspace_54bc6eb8cfb3bbb4e9d883e716252276" type="folder">222-223</container>
+            </did>
+          </c03>
+          <c03 id="aspace_ref266_xfd" level="file">
+            <did>
+              <unittitle>Notes, 1960</unittitle>
+              <container id="aspace_c195499e85a608d3d8f90c69b250b69e" label="Mixed Materials"
+                type="box">20</container>
+              <container id="aspace_e4d6f742265335390cdb29ceacf8beaf"
+                parent="aspace_c195499e85a608d3d8f90c69b250b69e" type="folder">224-226</container>
+            </did>
+          </c03>
+        </c02>
+        <c02 id="aspace_ref267_2gr" level="file">
+          <did>
+            <unittitle><title render="doublequote">Twenty-Five Years of the Woman's College at Duke
+                University</title> (multiple drafts)</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_823c256e25617061061d2f75617b7ed1" label="Mixed Materials"
+              type="box">20</container>
+            <container id="aspace_4a88d02b174b0e6e086cf79ae83fbebe"
+              parent="aspace_823c256e25617061061d2f75617b7ed1" type="folder">227</container>
+          </did>
+          <scopecontent id="aspace_1a58b0a11a6ba9c2c46d9eac5075a47b">
+            <head>Scope and Contents</head>
+            <p>Includes multiple drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 id="aspace_ref268_81i" level="file">
+          <did>
+            <unittitle>Untitled paper (draft of <title render="doublequote">Two Sisters of Old
+                Boston</title>?)</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_a51f68d80d2d476db264104835e22edc" label="Mixed Materials"
+              type="box">20</container>
+            <container id="aspace_60915db10f209284b9cc2b6e98813572"
+              parent="aspace_a51f68d80d2d476db264104835e22edc" type="folder">228</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref269_kiy" level="file">
+          <did>
+            <unittitle><title render="doublequote">Two Sisters of Old Boston</title>, with
+              notes</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_d3302a28b94cb779a40f5a7be3ac51b0" label="Mixed Materials"
+              type="box">20</container>
+            <container id="aspace_c8f2591ed50c781f796ec9e45927c22a"
+              parent="aspace_d3302a28b94cb779a40f5a7be3ac51b0" type="folder">229</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref270_ci7" level="file">
+          <did>
+            <unittitle><title render="doublequote">Two Sisters of Old Boston</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_bdb7ed79cb61c1424a52443596077006" label="Mixed Materials"
+              type="box">20</container>
+            <container id="aspace_09b0870f16cdd613c6bd3c468bed022a"
+              parent="aspace_bdb7ed79cb61c1424a52443596077006" type="folder">230</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref271_ifj" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Woman's College as I Remember It,</title>
+              1959</unittitle>
+            <container id="aspace_afb0c1f60ebc5bf558c8463416dba802" label="Mixed Materials"
+              type="box">20</container>
+            <container id="aspace_b4e3acee6b679e9718fec6ecc7c96f69"
+              parent="aspace_afb0c1f60ebc5bf558c8463416dba802" type="folder">231</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref272_hj1" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Woman's College as I Remember It</title>
+              (draft)</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_2a0b21881f40bd8209fbee854d4104de" label="Mixed Materials"
+              type="box">20</container>
+            <container id="aspace_d147a37c63be55eb3ee747afc2296cf8"
+              parent="aspace_2a0b21881f40bd8209fbee854d4104de" type="folder">232</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref273_zjr" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Woman's College as I Remember It</title>
+              (draft)</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_64d47fe39c862b0afcc99d718e2c3313" label="Mixed Materials"
+              type="box">24</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref274_y09" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Woman's College as I Remember It,</title>
+              notes, preface, 1960</unittitle>
+            <container id="aspace_e718d8cc694bf0a387210d78b0af8e17" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_f31dc2f5fdfd7e52226dcdb417823717"
+              parent="aspace_e718d8cc694bf0a387210d78b0af8e17" type="folder">233</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref275_my3" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Woman's College as I Remember It</title>
+              notes</unittitle>
+            <physdesc id="aspace_88b2fdea24ba038daa9e911afecca06a">oversize</physdesc>
+            <container id="aspace_492d3c177e0e477282b5bab75d5c48fd" label="Mixed Materials"
+              type="box">24</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref276_qio" level="file">
+          <did>
+            <unittitle>Articles, 1934, 1936, undated</unittitle>
+            <container id="aspace_b66795dd4022ff8c2e509eaff1b0d8ed" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_5a7b06c7da4131ade5f245a92d438f8c"
+              parent="aspace_b66795dd4022ff8c2e509eaff1b0d8ed" type="folder">234</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref277_4ud" level="file">
+          <did>
+            <unittitle>Articles</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_4dd45d0044a2ee2b43607280b580bdba" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_63b2b79870d68717b788a1df2ca2bbc8"
+              parent="aspace_4dd45d0044a2ee2b43607280b580bdba" type="folder">235</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref278_6s4" level="file">
+          <did>
+            <unittitle>Book Reviews and Articles, circa 1920s-1940s</unittitle>
+            <container id="aspace_1b47dd149e079845e418fd7ab7f4e20e" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_6267185aa308a49f11945ffd00b8b7bc"
+              parent="aspace_1b47dd149e079845e418fd7ab7f4e20e" type="folder">236</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref279_dwq" level="file">
+          <did>
+            <unittitle>Book Reviews, circa 1940s-1950s</unittitle>
+            <container id="aspace_4553c6ae78152b2878d179f700ca382d" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_c036d117121f0dc1dbce7ba0ec32fcac"
+              parent="aspace_4553c6ae78152b2878d179f700ca382d" type="folder">237</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref280_ljr" level="file">
+          <did>
+            <unittitle>Notes</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_b09246fac90ed3dbd9b1ba01e6c45068" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_018eed80df98985860df325d518a5f04"
+              parent="aspace_b09246fac90ed3dbd9b1ba01e6c45068" type="folder">238-239</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref281_37x" level="file">
+          <did>
+            <unittitle>Outline for Course</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_5e01473473b9cc420f643a63044fdde6" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_a1c0b600b358ebb082a0fa08ddb45e30"
+              parent="aspace_5e01473473b9cc420f643a63044fdde6" type="folder">240</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref282_2zl" level="file">
+          <did>
+            <unittitle>Poems</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_d26de9e5d2061a7001271b58982a8e4d" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_dc999f6e59276e9c9c1e13522fe56f5b"
+              parent="aspace_d26de9e5d2061a7001271b58982a8e4d" type="folder">241</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref283_7vd" level="file">
+          <did>
+            <unittitle>Untitled</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1921/1921"
+              type="inclusive">1921</unitdate>
+            <physdesc id="aspace_90855ce20e1822a8cd287d78bf2c4c51">oversize</physdesc>
+            <container id="aspace_3f05d16848475f5040d271e4ba45c384" label="Mixed Materials"
+              type="box">24</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref285_4lw" level="series">
+        <did>
+          <unittitle>Speeches and Addresses</unittitle>
+        </did>
+        <scopecontent id="aspace_89f051824a3c863aad4d42a8a810b884">
+          <head>Scope and Contents note</head>
+          <p>The Speeches and Addresses series consists of the notecards Baldwin used when making
+            presentations. Most of the cards are undated.</p>
+        </scopecontent>
+        <c02 id="aspace_ref286_j3w" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1921/1926"
+              type="inclusive">1921-1926</unitdate>
+            <container id="aspace_8e30cb90513e408219843240249161d1" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_f27ec442d53a0d0cddb6e7492ff3d178"
+              parent="aspace_8e30cb90513e408219843240249161d1" type="folder">242</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref287_e8w" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1930/1932"
+              type="inclusive">1930-1932</unitdate>
+            <container id="aspace_991c66cc40ee4d3efbce386d37bd14cc" label="Mixed Materials"
+              type="box">21</container>
+            <container id="aspace_0828918bcab3d75fd38a09e9bbcfdf43"
+              parent="aspace_991c66cc40ee4d3efbce386d37bd14cc" type="folder">243</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref288_687" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1933/1935"
+              type="inclusive">1933-1935</unitdate>
+            <container id="aspace_1c93a4c26e99d8c2c0a6a37fcbe1f748" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_01a2cc1cadaa092735ecf3c31ec6730c"
+              parent="aspace_1c93a4c26e99d8c2c0a6a37fcbe1f748" type="folder">244</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref289_6wl" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1936/1939"
+              type="inclusive">1936-1939</unitdate>
+            <container id="aspace_47998de08b35dfdaddfd2325bbd8c871" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_a49fd43d6c57ab96db24c742e00948e5"
+              parent="aspace_47998de08b35dfdaddfd2325bbd8c871" type="folder">245</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref290_xgr" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1940/1941"
+              type="inclusive">1940-1941</unitdate>
+            <container id="aspace_939f9a856e3b391cc5507bb52b31ece0" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_ebedbfe7a7b4ad64d80a853bda3a20d1"
+              parent="aspace_939f9a856e3b391cc5507bb52b31ece0" type="folder">246</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref291_zfc" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1942/1946"
+              type="inclusive">1942-1946</unitdate>
+            <container id="aspace_ef249a25b08c240b47980982fa3f5b24" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_803a09dbf6a6892c9062eebcad35e62a"
+              parent="aspace_ef249a25b08c240b47980982fa3f5b24" type="folder">247</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref292_q4h" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1950/1954"
+              type="inclusive">1950-1954</unitdate>
+            <container id="aspace_4f59dec8d0efae6226354ed0bbec2a00" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_b5e4c6252f3cd873ec777fa55851abe5"
+              parent="aspace_4f59dec8d0efae6226354ed0bbec2a00" type="folder">248</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref293_9cf" level="file">
+          <did>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <container id="aspace_ed25da876421eb9ea393d5d4519f2a68" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_fbe89fd7c49dc8df4dd2af5ee9f2f707"
+              parent="aspace_ed25da876421eb9ea393d5d4519f2a68" type="folder">249-253</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref295_nq6" level="series">
+        <did>
+          <unittitle>Printed Material</unittitle>
+        </did>
+        <scopecontent id="aspace_b4b01402e2aa54cbdc7bbc18c3cd38bd">
+          <head>Scope and Contents note</head>
+          <p>The Printed Material series contains both personal and professional bound volumes and
+            pamphlets. Several items are dedicated to Baldwin, and others were simply materials used
+            by Baldwin in her administrative work or research. Materials are organized
+            alphabetically.</p>
+        </scopecontent>
+        <c02 id="aspace_ref296_9rc" level="file">
+          <did>
+            <unittitle><title render="doublequote">The Baldwin Annual</title> of the Baldwin School,
+              dedicated to Alice M. Baldwin</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" normal="1913/1913"
+              type="inclusive">1913</unitdate>
+            <physdesc id="aspace_5ff9b8a0926e0c01872fe2fd583c2b33">oversize</physdesc>
+            <container id="aspace_5ae4137f7e9af3fe9e66e90899989297" label="Mixed Materials"
+              type="box">25</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref297_wan" level="file">
+          <did>
+            <unittitle>Book Review Reprints, 1949-1950, undated</unittitle>
+            <container id="aspace_f9a90f1ed100656ed72cf03e698b0113" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_1044a59eaef04d3896b0363210d7e4fb"
+              parent="aspace_f9a90f1ed100656ed72cf03e698b0113" type="folder">254</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref298_ghi" level="file">
+          <did>
+            <unittitle><title render="doublequote">Concerning Sororities</title>, 1938,
+              1941</unittitle>
+            <container id="aspace_c5c8e5d3f6daf876c8c3e66ff59596f3" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_a4d0d02d0f085e543418d0773be6cdab"
+              parent="aspace_c5c8e5d3f6daf876c8c3e66ff59596f3" type="folder">255</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref299_t6s" level="file">
+          <did>
+            <unittitle><title render="doublequote">Illiterature Part Two</title> by George and Helen
+              Young, 1943</unittitle>
+            <container id="aspace_bf72cf7d80bdcd80b05772042b77870d" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_98e959a2ec69c9488bd8dba8deccdfc4"
+              parent="aspace_bf72cf7d80bdcd80b05772042b77870d" type="folder">256</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref300_8ce" level="file">
+          <did>
+            <unittitle>National Panhellenic Congress booklets, 1925-1938</unittitle>
+            <container id="aspace_e7e369d3bbcd20a5e30700bb5fdfe85c" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_2f3e3abece3d233922f5a418610b4501"
+              parent="aspace_e7e369d3bbcd20a5e30700bb5fdfe85c" type="folder">257</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref301_raj" level="file">
+          <did>
+            <unittitle><title render="italic">New World of the Mind</title>, by J.B. Rhine, signed
+              by the author to Dr. Alice Baldwin, 1953</unittitle>
+            <container id="aspace_fa0c33a8db9fddcf634a5b5ef9cb1c58" label="Mixed Materials"
+              type="box">22</container>
+            <container id="aspace_3c58ae328577f7e50758a6bd711343b5"
+              parent="aspace_fa0c33a8db9fddcf634a5b5ef9cb1c58" type="folder">258</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref302_4vs" level="file">
+          <did>
+            <unittitle><title render="italic">Old Testament Stories, Comically Illustrated</title>,
+              inscribed to Miss Alice M. Baldwin from Samuel F. Mordecai on March 17, 1924, and
+              later sent to Dr. Flowers by Baldwin</unittitle>
+            <container id="aspace_28f57a051a86569d9639b59114eff955" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_b125144d01def3ac4c8341a5c1166aa8"
+              parent="aspace_28f57a051a86569d9639b59114eff955" type="folder">259</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref303_ajz" level="file">
+          <did>
+            <unittitle>Documentation accompanying <title render="italic">Old Testament
+                Stories</title>, 1965</unittitle>
+            <container id="aspace_334568867c5c1278b8e439418e6f433b" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_8bf050aec583f6baa7c2f2692efb7f96"
+              parent="aspace_334568867c5c1278b8e439418e6f433b" type="folder">260</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref304_r9w" level="file">
+          <did>
+            <unittitle><title render="doublequote">Prelude to Independence: the International
+                Significance of the Bill of Rights</title>, an address by Dag Hammarskjold, May 15,
+              1956</unittitle>
+            <container id="aspace_418febbd89f795d09a81a0862dd54bb9" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_a339083c101b2285d96d0618d62ed4a0"
+              parent="aspace_418febbd89f795d09a81a0862dd54bb9" type="folder">261</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref305_ij6" level="file">
+          <did>
+            <unittitle><title render="doublequote">The United States and the Far East</title>,
+              regional conference by the Duke American Assembly, 1957</unittitle>
+            <container id="aspace_1978a5d89182eb2d874f8983b511d412" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_250fbd2430d2d82ac98803d17dfd0f59"
+              parent="aspace_1978a5d89182eb2d874f8983b511d412" type="folder">262</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref306_imx" level="file">
+          <did>
+            <unittitle>Placemat drawings of East Campus scenes</unittitle>
+            <container id="aspace_5a9b6563479e8844ed80d7300f4f1c6c" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_603c9af015466a5fed1bc457fce8958b"
+              parent="aspace_5a9b6563479e8844ed80d7300f4f1c6c" type="folder">272</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref335_4c8" level="file">
+          <did>
+            <unittitle>Placemat drawings of East Campus scenes</unittitle>
+            <container id="aspace_e594039e607adf55b8f2f13f3077dc61" label="Mixed Materials"
+              type="oversize-folder">1</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref308_2y3" level="series">
+        <did>
+          <unittitle>Photographs</unittitle>
+        </did>
+        <scopecontent id="aspace_8144f69388a4131178b2e8fb35792a9c">
+          <head>Scope and Contents note</head>
+          <p>The Photographs series consists of Baldwin's personal photos. Many appear to have been
+            taken during vacations in New England and on other holidays.</p>
+        </scopecontent>
+        <c02 id="aspace_ref309_vfn" level="file">
+          <did>
+            <unittitle>Circa 1920s</unittitle>
+            <container id="aspace_63980849a49f7a2c437867e65e997e08" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_f11b1f5aeae6b0b7286f6497f52cfa1e"
+              parent="aspace_63980849a49f7a2c437867e65e997e08" type="folder">263-264</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref310_h6l" level="file">
+          <did>
+            <unittitle>Circa 1937-1938</unittitle>
+            <container id="aspace_00668b64d208323a3959188ffb1adfa1" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_9afdbcbddc846b3be2ec5c6ced2e00f2"
+              parent="aspace_00668b64d208323a3959188ffb1adfa1" type="folder">265</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref311_wod" level="file">
+          <did>
+            <unittitle>Photograph album</unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <physdesc id="aspace_aa2517339a17f294cb7c87724dcf5c38">oversize</physdesc>
+            <container id="aspace_1ab36d4edcddf980f816c6dc7d166695" label="Mixed Materials"
+              type="box">25</container>
+          </did>
+          <scopecontent id="aspace_7c447b6f136b498807e773d0bf711136">
+            <head>Scope and Contents</head>
+            <p>Photographs appear to be of family, friends, and vacations.</p>
+          </scopecontent>
+        </c02>
+        <c02 id="aspace_ref312_bm2" level="file">
+          <did>
+            <unittitle>Album, <title render="doublequote">Photographs from England, Scotland,
+                France, Switzerland, and Germany</title></unittitle>
+            <unitdate calendar="gregorian" datechar="creation" era="ce" type="inclusive"
+              >undated</unitdate>
+            <physdesc id="aspace_833d16900df275cb9a020ca673e22d0e">oversize</physdesc>
+            <container id="aspace_bc480ad5ddb66332aad6f8b4be190aa0" label="Mixed Materials"
+              type="box">25</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref314_r1d" level="series">
+        <did>
+          <unittitle>Clippings, circa 1920s-1950s</unittitle>
+        </did>
+        <scopecontent id="aspace_9c558ff1b2ccfeb705ff3a8bed3ea3b4">
+          <head>Scope and Contents note</head>
+          <p>This brief series consists of clippings about Baldwin herself as well as about major
+            topics of interest to Baldwin, such as church, labor, and prohibition. Many clippings
+            are undated.</p>
+        </scopecontent>
+        <c02 id="aspace_ref315_vzp" level="file">
+          <did>
+            <unittitle>Alice Mary Baldwin, circa 1920s-1940s</unittitle>
+            <container id="aspace_c8602b8f404550c7160c8b2840e2bfaa" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_e7315040f1655c0c1dda5c603c9269c0"
+              parent="aspace_c8602b8f404550c7160c8b2840e2bfaa" type="folder">266</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref316_kop" level="file">
+          <did>
+            <unittitle>Alice Mary Baldwin, circa 1940s-1950s</unittitle>
+            <container id="aspace_41f3675e7e4336e773f6baa2dff1243a" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_710d4ec75cc2767a6888659917a12141"
+              parent="aspace_41f3675e7e4336e773f6baa2dff1243a" type="folder">267</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref317_7hc" level="file">
+          <did>
+            <unittitle>Church, circa 1929-1933</unittitle>
+            <container id="aspace_134c9b68afd78e5aa99fcb2215b485aa" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_366ef35ddedf0299a1270d207d4a2cb4"
+              parent="aspace_134c9b68afd78e5aa99fcb2215b485aa" type="folder">268</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref318_u6b" level="file">
+          <did>
+            <unittitle>Labor, 1929</unittitle>
+            <container id="aspace_20b63d0d9a0671d7cb54b0eff91b086a" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_9d18c0bc80a32afa6e2251f285359224"
+              parent="aspace_20b63d0d9a0671d7cb54b0eff91b086a" type="folder">269</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref319_548" level="file">
+          <did>
+            <unittitle>Prohibition, circa 1929-1933</unittitle>
+            <container id="aspace_5a0475c80723039e0032238f7676500f" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_d95b8388d7db3931165b5f75bc347663"
+              parent="aspace_5a0475c80723039e0032238f7676500f" type="folder">270</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref320_qbw" level="file">
+          <did>
+            <unittitle>General, circa 1920s-1930s</unittitle>
+            <container id="aspace_89159cf9d29a7ef6586cc80bb9c104b8" label="Mixed Materials"
+              type="box">23</container>
+            <container id="aspace_529b0d647e67961d6989e676255eec71"
+              parent="aspace_89159cf9d29a7ef6586cc80bb9c104b8" type="folder">271</container>
+          </did>
+        </c02>
+      </c01>
+      <c01 id="aspace_ref322_5ih" level="series">
+        <did>
+          <unittitle>Artifacts</unittitle>
+        </did>
+        <scopecontent id="aspace_d2dfcb718bbeef1501b9d9742317898c">
+          <head>Scope and Contents note</head>
+          <p>The Artifacts series contains three small items, two of which are pins from Baldwin's
+            memberships in honors societies, Phi Beta Kappa and Delta Kappa Gamma. The third item is
+            a key presented to Baldwin by the White Duchy, a Duke secret society for women.</p>
+        </scopecontent>
+        <c02 id="aspace_ref323_ppw" level="file">
+          <did>
+            <unittitle>Delta Kappa Gamma pin</unittitle>
+            <container id="aspace_1c62a1a3b7104d4168925e6e820aad80" label="Mixed Materials"
+              type="box">24</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref324_pig" level="file">
+          <did>
+            <unittitle>Phi Beta Kappa pin</unittitle>
+            <container id="aspace_ff41101ebe38d61cdb7b8414f4ef96c9" label="Mixed Materials"
+              type="box">24</container>
+          </did>
+        </c02>
+        <c02 id="aspace_ref325_eh2" level="file">
+          <did>
+            <unittitle>White Duchy key</unittitle>
+            <container id="aspace_2e17ca790748ff1c17de47c479a062ae" label="Mixed Materials"
+              type="box">24</container>
+          </did>
+        </c02>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
